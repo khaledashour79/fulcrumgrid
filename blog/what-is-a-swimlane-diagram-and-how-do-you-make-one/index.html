@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>What Is a Swimlane Diagram and How Do You Make One? (With Example) — FulcrumGrid</title>
+  <meta name="description" content="A swimlane diagram maps a process with one lane per role, so handoffs and delays become visible. Learn when to use one and how to build it step by step." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="What Is a Swimlane Diagram and How Do You Make One? (With Example)" />
+  <meta property="og:description" content="A swimlane diagram maps a process with one lane per role, so handoffs and delays become visible. Learn when to use one and how to build it step by step." />
+  <meta property="og:url" content="https://fulcrumgrid.com/blog/what-is-a-swimlane-diagram-and-how-do-you-make-one/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-11-29" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Command Center — operations at a glance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="What Is a Swimlane Diagram and How Do You Make One? (With Example)" />
+  <meta name="twitter:description" content="A swimlane diagram maps a process with one lane per role, so handoffs and delays become visible. Learn when to use one and how to build it step by step." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/blog/what-is-a-swimlane-diagram-and-how-do-you-make-one/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-a-swimlane-diagram-and-how-do-you-make-one/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-a-swimlane-diagram-and-how-do-you-make-one/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-a-swimlane-diagram-and-how-do-you-make-one/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-a-swimlane-diagram-and-how-do-you-make-one/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-a-swimlane-diagram-and-how-do-you-make-one/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-a-swimlane-diagram-and-how-do-you-make-one/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-a-swimlane-diagram-and-how-do-you-make-one/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-a-swimlane-diagram-and-how-do-you-make-one/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "What Is a Swimlane Diagram and How Do You Make One? (With Example)",
+    "description": "A swimlane diagram maps a process with one lane per role, so handoffs and delays become visible. Learn when to use one and how to build it step by step.",
+    "datePublished": "2026-11-29",
+    "dateModified": "2026-11-29",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/blog/what-is-a-swimlane-diagram-and-how-do-you-make-one/"
+    },
+    "inLanguage": "en"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://fulcrumgrid.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Swimlane Diagram Guide",
+        "item": "https://fulcrumgrid.com/blog/what-is-a-swimlane-diagram-and-how-do-you-make-one/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the difference between a swimlane diagram and a flowchart?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A swimlane diagram is a flowchart divided into lanes, one for each role or team. The lanes show who does each step and where work is handed over, which a plain flowchart does not show."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should swimlanes be horizontal or vertical?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Either works. Horizontal lanes suit wide screens and long processes, while vertical lanes can be easier to print on a page. Pick one and keep it consistent across your maps."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What software can I use to make a swimlane diagram?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Any diagramming or whiteboard tool with swimlane templates will do, and so will sticky notes on a wall. Start on paper or a whiteboard with the team, then tidy it up digitally afterwards."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does it take to make a swimlane diagram?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For a typical small-business process, a first version takes one to two hours with the right people in the room. Plan a short follow-up session to check the map against a few more real cases."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/" aria-label="FulcrumGrid home">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/products/">Products</a>
+        <a href="/features/">Grid</a>
+        <a href="/pricing/">Pricing</a>
+        <a href="/regions/">Regions</a>
+        <a href="/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <div class="head-cta">
+        <details class="lang-dd">
+          <summary aria-label="Language">EN ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/blog/" class="active" hreflang="en" lang="en">English</a>
+            <a href="/ar/blog/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/blog/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/blog/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/blog/" hreflang="es" lang="es">Español</a>
+            <a href="/it/blog/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/blog/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/contact/">Request a demo</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/">Home</a> / <a href="/blog/">Blog</a> / Swimlane Diagram Guide</p>
+        <span class="tag tag-accent">Operations</span>
+        <h1>What Is a Swimlane Diagram and How Do You Make One? (With Example)</h1>
+        <p class="hero-intro">A swimlane diagram maps a process with one lane per role, so handoffs and delays become visible. Learn when to use one and how to build it step by step.</p>
+        <p class="mono"><time datetime="2026-11-29">November 29, 2026</time> · 6 min read</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>Most process problems in a small business do not happen inside one person's work. They happen between people: the order that sits in someone's inbox, the invoice that waits for a missing purchase number, the question that goes back and forth three times. A swimlane diagram is a simple way to make those gaps visible, because it shows not only what happens but who does it and where work changes hands.</p><h2>What is a swimlane diagram?</h2><p>A swimlane diagram is a process map divided into horizontal or vertical lanes, one for each role, team or system involved. Every step sits in the lane of whoever performs it, and arrows show the flow from step to step. When an arrow crosses from one lane into another, that is a handoff.</p><p>The name comes from a swimming pool: each swimmer stays in their own lane. The format is also called a cross-functional flowchart or a deployment flowchart.</p><p>A basic diagram uses only a few shapes:</p><ul><li><strong>Rectangles</strong> for steps, written as a verb and an object, such as “Check stock”.</li><li><strong>Diamonds</strong> for decisions with two or more exits, such as “In stock?”.</li><li><strong>Arrows</strong> for the flow, including handoffs between lanes.</li><li><strong>Ovals</strong> for the start and end points.</li></ul><h2>When should you use one instead of another process tool?</h2><ul><li><strong>Simple flowchart.</strong> Fine when one person or team does the whole process. Once three or more roles are involved, lanes add the information a flowchart leaves out: who owns each step.</li><li><strong>SIPOC diagram.</strong> A one-page, high-level view of suppliers, inputs, process, outputs and customers. Use it first to agree on scope, then draw the swimlane to see the detail.</li><li><strong>Value stream map.</strong> Focuses on flow, inventory and lead time across a whole product or service, with timing data for each step. Choose it when speed and waste are the main questions. Choose a swimlane when the problem is confusion over roles and handoffs.</li></ul><h2>How do you make a swimlane diagram, step by step?</h2><h3>1. Pick one process with a clear start and end</h3><p>Name the trigger and the finish line, for example “from customer order received to payment received”. Avoid vague scopes like “sales” or “onboarding”, which hide several processes.</p><h3>2. List the roles as lanes</h3><p>Write down every role, team or system that touches the process, and give each one a lane. Use roles, not names, so the map still makes sense when people change jobs. Include the customer as a lane if they take part.</p><h3>3. Walk the real process with the people who do it</h3><p>Get one person from each lane in a room, or on a call with a shared whiteboard, and trace a recent real case from start to end.</p><h3>4. Add steps, decisions and handoffs</h3><p>Place each step in the right lane, in order. Add a decision diamond wherever the path splits, and follow every exit, including the exceptions that “hardly ever happen” but take most of the time.</p><h3>5. Mark wait times</h3><p>Between steps, note how long work typically waits: two hours in a queue, a day for approval, a week for a reply. Waiting is often far longer than the work itself.</p><h2>A worked example: from customer order to payment</h2><p>A small wholesale business maps its order process with four lanes: customer, sales, warehouse and finance. The customer emails an order. Sales enters it into the system and checks the customer's credit limit. If the customer is over the limit, sales sends the order to finance for approval, finance replies, and sales passes it on to the warehouse. The warehouse picks and packs, but if an item is out of stock it sends the order back to sales, who contacts the customer and then returns it to the warehouse. After dispatch, the warehouse tells finance, and finance raises the invoice.</p><p>Once drawn, the problems are obvious. A single order can cross lanes eight times. Credit approval adds an average of one day, and stock questions bounce between sales and warehouse twice. Nobody owns the step “tell finance the order has shipped”, so invoices are sometimes raised days late.</p><h2>What should you look for in a finished diagram?</h2><ul><li><strong>Handoffs that bounce back and forth.</strong> Arrows zigzagging between the same two lanes usually mean missing information at the start.</li><li><strong>Steps nobody owns.</strong> If the team argues about which lane a step belongs in, that step is probably being dropped in real life.</li><li><strong>Approval loops.</strong> Every approval adds a handoff and a wait. Ask whether a clear rule or a spending threshold could replace it.</li><li><strong>Waiting.</strong> The longest wait times are usually the best first targets.</li></ul><h2>What are the most common mistakes?</h2><ul><li><strong>Too many lanes.</strong> More than six or seven lanes becomes unreadable. Group minor roles or split the process in two.</li><li><strong>Mapping the ideal, not the actual.</strong> Draw what really happens today, including workarounds. The ideal version comes later.</li><li><strong>Too much detail.</strong> “Open the email” and “click save” are not steps. Aim for 15 to 30 boxes for a typical process.</li></ul><h2>How do you turn the diagram into action?</h2><p>Circle the three biggest problems, such as the longest wait, the worst loop and the ownerless step. For each, agree on one change, one owner and a date. In the example, the business set a credit rule so sales could approve small orders, checked stock before confirming orders, and made dispatch automatically notify finance. Then draw the new version, try it for a few weeks and compare lead times with the old one.</p>
+
+        <h2>Frequently asked questions</h2>
+        <details class="faq-item"><summary>What is the difference between a swimlane diagram and a flowchart?</summary><p>A swimlane diagram is a flowchart divided into lanes, one for each role or team. The lanes show who does each step and where work is handed over, which a plain flowchart does not show.</p></details>
+        <details class="faq-item"><summary>Should swimlanes be horizontal or vertical?</summary><p>Either works. Horizontal lanes suit wide screens and long processes, while vertical lanes can be easier to print on a page. Pick one and keep it consistent across your maps.</p></details>
+        <details class="faq-item"><summary>What software can I use to make a swimlane diagram?</summary><p>Any diagramming or whiteboard tool with swimlane templates will do, and so will sticky notes on a wall. Start on paper or a whiteboard with the team, then tidy it up digitally afterwards.</p></details>
+        <details class="faq-item"><summary>How long does it take to make a swimlane diagram?</summary><p>For a typical small-business process, a first version takes one to two hours with the right people in the room. Plan a short follow-up session to check the map against a few more real cases.</p></details>
+
+        <p style="margin-top:32px"><a href="/blog/"><span aria-hidden="true">←</span> Back to the blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Command Center</p>
+        <h2>Turn process fixes into tracked actions</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Command Center keeps your improvement actions, owners, deadlines and KPIs in one view, so fixes from a mapping session actually get done.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/products/command-center/">Explore Command Center</a>
+          <a class="btn btn-secondary" href="/blog/">Back to the blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>The operational backbone for modern teams.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Products</h5>
+          <a href="/products/">All products</a>
+          <a href="/products/hr-suite/">HR Suite</a>
+          <a href="/products/command-center/">Command Center</a>
+          <a href="/products/collection/">Collection</a>
+          <a href="/products/tms/">TMS</a>
+          <a href="/products/assure/">Assure</a>
+          <a href="/products/close/">Close</a>
+          <a href="/products/consolidate/">Consolidate</a>
+          <a href="/custom-apps/">Custom apps</a>
+        </div>
+        <div class="foot-col">
+          <h5>Grid</h5>
+          <a href="/features/">Features</a>
+          <a href="/integrations/">Integrations</a>
+          <a href="/how-it-works/">How it works</a>
+          <a href="/pricing/">Pricing</a>
+          <a href="/regions/">Regions</a>
+          <a href="/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Company</h5>
+          <a href="/about/">About</a>
+          <a href="/faq/">FAQ</a>
+          <a href="/contact/">Contact</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. All rights reserved.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>
