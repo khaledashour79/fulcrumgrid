@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>Che cos’è l’OTIF (On-Time In-Full) e come si misura? — FulcrumGrid</title>
+  <meta name="description" content="L’OTIF misura la quota di ordini consegnati puntuali e completi. Formula, esempio numerico, livello ordine o riga, valori di riferimento e come migliorarlo." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Che cos’è l’OTIF (On-Time In-Full) e come si misura?" />
+  <meta property="og:description" content="L’OTIF misura la quota di ordini consegnati puntuali e completi. Formula, esempio numerico, livello ordine o riga, valori di riferimento e come migliorarlo." />
+  <meta property="og:url" content="https://fulcrumgrid.com/it/blog/what-is-on-time-in-full-otif-and-how-do-you-measure-it/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="it_IT" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-03" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Command Center — operations at a glance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Che cos’è l’OTIF (On-Time In-Full) e come si misura?" />
+  <meta name="twitter:description" content="L’OTIF misura la quota di ordini consegnati puntuali e completi. Formula, esempio numerico, livello ordine o riga, valori di riferimento e come migliorarlo." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/it/blog/what-is-on-time-in-full-otif-and-how-do-you-measure-it/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-on-time-in-full-otif-and-how-do-you-measure-it/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-on-time-in-full-otif-and-how-do-you-measure-it/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-on-time-in-full-otif-and-how-do-you-measure-it/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-on-time-in-full-otif-and-how-do-you-measure-it/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-on-time-in-full-otif-and-how-do-you-measure-it/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-on-time-in-full-otif-and-how-do-you-measure-it/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-on-time-in-full-otif-and-how-do-you-measure-it/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-on-time-in-full-otif-and-how-do-you-measure-it/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Che cos’è l’OTIF (On-Time In-Full) e come si misura?",
+    "description": "L’OTIF misura la quota di ordini consegnati puntuali e completi. Formula, esempio numerico, livello ordine o riga, valori di riferimento e come migliorarlo.",
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/it/blog/what-is-on-time-in-full-otif-and-how-do-you-measure-it/"
+    },
+    "inLanguage": "it"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://fulcrumgrid.com/it/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/it/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Guida all’OTIF",
+        "item": "https://fulcrumgrid.com/it/blog/what-is-on-time-in-full-otif-and-how-do-you-measure-it/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "L’OTIF è la stessa cosa della consegna puntuale?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. La consegna puntuale verifica solo i tempi. L’OTIF richiede anche che l’ordine sia completo, quindi è sempre uguale o inferiore al tasso di puntualità."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Posso calcolare l’OTIF moltiplicando il tasso di puntualità per quello di completezza?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No, così si ottiene solo una stima. Alcuni ordini sono sia in ritardo sia incompleti, quindi bisogna verificare ogni ordine con entrambe le condizioni e contare quelli che le soddisfano tutte e due."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Una consegna in anticipo conta come puntuale?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Dipende da ciò che hai concordato con il cliente. Molte aziende la considerano puntuale, ma i clienti con orari di ricevimento stretti possono trattarla come un errore. Metti la regola per iscritto e applicala sempre allo stesso modo."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Ogni quanto una piccola impresa dovrebbe misurare l’OTIF?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Una cadenza settimanale è ideale per individuare presto i problemi, con un riepilogo mensile per l’andamento. Esamina sempre anche i motivi dei mancati obiettivi, non solo la percentuale complessiva."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/it/" aria-label="Home di FulcrumGrid">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/it/products/">Prodotti</a>
+        <a href="/it/features/">Griglia</a>
+        <a href="/it/pricing/">Prezzi</a>
+        <a href="/it/regions/">Regioni</a>
+        <a href="/it/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/it/contact/">Contatti</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Lingua">IT ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" hreflang="es" lang="es">Español</a>
+            <a href="/it/" class="active" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/it/contact/">Richiedi una demo</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/it/">Home</a> / <a href="/it/blog/">Blog</a> / Guida all’OTIF</p>
+        <span class="tag tag-accent">Operazioni</span>
+        <h1>Che cos’è l’OTIF (On-Time In-Full) e come si misura?</h1>
+        <p class="hero-intro">L’OTIF misura la quota di ordini consegnati puntuali e completi. Formula, esempio numerico, livello ordine o riga, valori di riferimento e come migliorarlo.</p>
+        <p class="mono"><time datetime="2026-12-03">3 dicembre 2026</time> · 6 min di lettura</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>Un cliente raramente ricorda l’ordine arrivato senza intoppi. Ricorda quello arrivato con due giorni di ritardo, o quello arrivato in tempo ma con tre articoli in meno. On-Time In-Full, di solito abbreviato in OTIF, è l’indicatore che racchiude entrambi gli errori in un solo numero. È semplice da spiegare, sorprendentemente facile da calcolare male ed è uno degli indicatori più utili per qualsiasi piccola impresa che spedisce, consegna o evade ordini.</p><h2>Che cos’è l’OTIF?</h2><p>L’OTIF è la percentuale di ordini consegnati <strong>puntuali</strong> e <strong>completi</strong>, cioè nella finestra concordata, con i prodotti giusti nelle quantità giuste. Un ordine conta come riuscito solo se supera entrambe le verifiche. Un ordine arrivato in anticipo ma incompleto è un mancato obiettivo. Lo è anche un ordine completo arrivato con un giorno di ritardo.</p><p>Proprio questo rigore è il suo valore. Misurare solo la puntualità nasconde le mancanze, e misurare solo il tasso di evasione nasconde i ritardi. L’OTIF rispecchia ciò che il cliente ha vissuto davvero.</p><h2>Come si calcola l’OTIF?</h2><p>La formula è:</p><p><strong>OTIF % = ordini consegnati puntuali e completi ÷ totale degli ordini consegnati × 100</strong></p><p>Un esempio numerico: il mese scorso hai consegnato 200 ordini. 184 sono arrivati nella finestra concordata e 190 erano completi. Però alcuni ordini in ritardo erano anche incompleti e alcuni ordini completi erano in ritardo, quindi verifichi ogni ordine con entrambi i criteri e scopri che 176 li hanno superati tutti e due.</p><ul><li>Tasso di puntualità: 184 ÷ 200 = 92%</li><li>Tasso di completezza: 190 ÷ 200 = 95%</li><li><strong>OTIF: 176 ÷ 200 = 88%</strong></li></ul><p>Nota che l’OTIF è più basso di ciascuna delle due componenti e che non si ottiene moltiplicando i due tassi (92% × 95% = 87,4%). Bisogna verificare ogni ordine rispetto a entrambe le condizioni.</p><h2>Meglio misurare l’OTIF per ordine o per riga?</h2><ul><li><strong>Per ordine.</strong> L’intero ordine deve essere puntuale e completo. Basta un articolo mancante su venti perché fallisca tutto l’ordine. È la visione più severa e la più vicina alla percezione del cliente.</li><li><strong>Per riga.</strong> Ogni riga d’ordine viene valutata separatamente. Se quei 200 ordini contenevano 900 righe e 862 erano puntuali e complete, l’OTIF per riga è circa del 95,8%. È utile per capire quali prodotti creano problemi.</li></ul><p>I valori per riga risultano quasi sempre migliori di quelli per ordine, quindi non confrontare mai i due direttamente. Scegline uno come indicatore principale, di solito quello per ordine, e usa l’altro per la diagnosi.</p><h2>Come si definiscono «puntuale» e «completo»?</h2><p>Gran parte delle discussioni sull’OTIF sono in realtà discussioni sulle definizioni, quindi mettile per iscritto prima di misurare.</p><ul><li><strong>Puntuale.</strong> Concorda una finestra di consegna, non solo una data: per esempio il giorno promesso o una fascia di due ore per le consegne locali. Decidi se una consegna in anticipo conta come puntuale; alcuni clienti, soprattutto quelli con poco spazio in ricevimento merci, la considerano un errore. Misura rispetto alla data promessa al cliente, non a una data rivista in seguito.</li><li><strong>Completo.</strong> Di norma il 100% della quantità ordinata per ogni riga. Alcune aziende ammettono una piccola tolleranza per i prodotti venduti a peso o a metro. Decidi anche come trattare le sostituzioni e gli articoli danneggiati; la regola più onesta è considerarli entrambi non completi.</li></ul><h2>Qual è un buon valore di OTIF?</h2><p>Dipende molto dal settore e dai clienti, quindi prendi qualsiasi cifra come un’indicazione di massima. La grande distribuzione fissa spesso ai fornitori obiettivi oltre il 95%, e alcune catene applicano penali al di sotto. Molte piccole imprese che misurano l’OTIF per la prima volta si collocano tra il 75% e il 90%. Il riferimento più utile è il tuo andamento: salire con costanza dall’82% al 92% conta più che raggiungere il numero di qualcun altro.</p><h2>Quali sono le cause dei mancati obiettivi OTIF?</h2><ul><li><strong>Giacenze inaffidabili.</strong> Il sistema dice dieci pezzi, sullo scaffale ce ne sono sei.</li><li><strong>Date promesse troppo ottimistiche.</strong> Le vendite si impegnano su date senza verificare capacità o tempi di approvvigionamento.</li><li><strong>Ritardi dei fornitori.</strong> La merce che entra in ritardo diventa merce che esce in ritardo.</li><li><strong>Errori di prelievo e imballaggio.</strong> Articolo sbagliato, quantità sbagliata, articolo dimenticato.</li><li><strong>Problemi con il corriere.</strong> Ritiri saltati, consegne non riuscite, indirizzi sbagliati.</li><li><strong>Errori di inserimento dell’ordine.</strong> Un refuso sulla quantità o sull’indirizzo all’inizio compromette tutto ciò che segue.</li></ul><h2>Come si può migliorare l’OTIF?</h2><ul><li><strong>Registra un motivo per ogni mancato obiettivo.</strong> Un breve elenco di codici motivo mostra in fretta quali due o tre cause spiegano la maggior parte degli errori.</li><li><strong>Prometti ciò che puoi mantenere.</strong> Basa le date sulle giacenze reali e sui tempi reali, con un margine per i periodi di punta.</li><li><strong>Rendi affidabili le giacenze.</strong> Inventari a rotazione regolari sugli articoli ad alta rotazione evitano la maggior parte delle consegne incomplete.</li><li><strong>Aggiungi un controllo prima della spedizione.</strong> Un rapido conteggio o una scansione rispetto all’ordine intercetta gli errori quando costano ancora poco da correggere.</li><li><strong>Avvisa presto i clienti.</strong> Se un ordine sarà incompleto o in ritardo, dirlo prima della spedizione protegge il rapporto, anche se resta un mancato obiettivo.</li><li><strong>Affida l’OTIF a un responsabile.</strong> Una persona esamina i mancati obiettivi ogni settimana e porta avanti le correzioni.</li></ul><h2>Come si rendiconta l’OTIF?</h2><p>Rendicontalo ogni settimana e ogni mese, affiancando i tassi di puntualità e di completezza, così da vedere quale dei due abbassa il risultato. Suddividilo per cliente, linea di prodotto, magazzino o corriere, e mostra i principali motivi dei mancati obiettivi accanto al valore complessivo. Una linea di tendenza su almeno tre mesi dice molto più di una singola istantanea.</p><p>Se segui già le tue operazioni in FulcrumGrid Command Center, puoi mostrare l’OTIF in una dashboard accanto alle sue due componenti e ai motivi dei mancati obiettivi, così la revisione settimanale parte dagli stessi numeri per tutti.</p><p>Comincia questa settimana: scrivi le tue definizioni, valuta a mano gli ordini del mese scorso se necessario e annota il motivo di ogni mancato obiettivo. Questo semplice esercizio di solito mostra esattamente da dove partire.</p>
+
+        <h2>Domande frequenti</h2>
+        <details class="faq-item"><summary>L’OTIF è la stessa cosa della consegna puntuale?</summary><p>No. La consegna puntuale verifica solo i tempi. L’OTIF richiede anche che l’ordine sia completo, quindi è sempre uguale o inferiore al tasso di puntualità.</p></details>
+        <details class="faq-item"><summary>Posso calcolare l’OTIF moltiplicando il tasso di puntualità per quello di completezza?</summary><p>No, così si ottiene solo una stima. Alcuni ordini sono sia in ritardo sia incompleti, quindi bisogna verificare ogni ordine con entrambe le condizioni e contare quelli che le soddisfano tutte e due.</p></details>
+        <details class="faq-item"><summary>Una consegna in anticipo conta come puntuale?</summary><p>Dipende da ciò che hai concordato con il cliente. Molte aziende la considerano puntuale, ma i clienti con orari di ricevimento stretti possono trattarla come un errore. Metti la regola per iscritto e applicala sempre allo stesso modo.</p></details>
+        <details class="faq-item"><summary>Ogni quanto una piccola impresa dovrebbe misurare l’OTIF?</summary><p>Una cadenza settimanale è ideale per individuare presto i problemi, con un riepilogo mensile per l’andamento. Esamina sempre anche i motivi dei mancati obiettivi, non solo la percentuale complessiva.</p></details>
+
+        <p style="margin-top:32px"><a href="/it/blog/"><span aria-hidden="true">←</span> Torna al blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Command Center</p>
+        <h2>Monitora l’OTIF in un unico posto</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Command Center ti permette di mostrare l’OTIF, le sue componenti di puntualità e completezza e i motivi degli errori in una dashboard visibile a tutto il team.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/it/products/command-center/">Esplora Command Center</a>
+          <a class="btn btn-secondary" href="/it/blog/">Torna al blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>La spina dorsale operativa dei team moderni.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Prodotti</h5>
+          <a href="/it/products/">Tutti i prodotti</a>
+          <a href="/it/products/hr-suite/">HR Suite</a>
+          <a href="/it/products/command-center/">Command Center</a>
+          <a href="/it/products/collection/">Collection</a>
+          <a href="/it/products/tms/">TMS</a>
+          <a href="/it/products/assure/">Assure</a>
+          <a href="/it/products/close/">Close</a>
+          <a href="/it/products/consolidate/">Consolidate</a>
+          <a href="/it/custom-apps/">App su misura</a>
+        </div>
+        <div class="foot-col">
+          <h5>Griglia</h5>
+          <a href="/it/features/">Funzionalità</a>
+          <a href="/it/integrations/">Integrazioni</a>
+          <a href="/it/how-it-works/">Come funziona</a>
+          <a href="/it/pricing/">Prezzi</a>
+          <a href="/it/regions/">Regioni</a>
+          <a href="/it/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Azienda</h5>
+          <a href="/it/about/">Chi siamo</a>
+          <a href="/it/faq/">FAQ</a>
+          <a href="/it/contact/">Contatti</a>
+          <a href="/it/privacy/">Privacy</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Tutti i diritti riservati.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>
