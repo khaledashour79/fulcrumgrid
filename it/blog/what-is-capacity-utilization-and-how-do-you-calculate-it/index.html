@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>Cos’è l’utilizzo della capacità e come si calcola? — FulcrumGrid</title>
+  <meta name="description" content="L’utilizzo della capacità indica quanta parte della capacità disponibile usi davvero. Formula, esempio pratico, valori sani e perché il 100% non è l’obiettivo." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Cos’è l’utilizzo della capacità e come si calcola?" />
+  <meta property="og:description" content="L’utilizzo della capacità indica quanta parte della capacità disponibile usi davvero. Formula, esempio pratico, valori sani e perché il 100% non è l’obiettivo." />
+  <meta property="og:url" content="https://fulcrumgrid.com/it/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="it_IT" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-04" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Command Center — operations at a glance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Cos’è l’utilizzo della capacità e come si calcola?" />
+  <meta name="twitter:description" content="L’utilizzo della capacità indica quanta parte della capacità disponibile usi davvero. Formula, esempio pratico, valori sani e perché il 100% non è l’obiettivo." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/it/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Cos’è l’utilizzo della capacità e come si calcola?",
+    "description": "L’utilizzo della capacità indica quanta parte della capacità disponibile usi davvero. Formula, esempio pratico, valori sani e perché il 100% non è l’obiettivo.",
+    "datePublished": "2026-12-04",
+    "dateModified": "2026-12-04",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/it/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/"
+    },
+    "inLanguage": "it"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://fulcrumgrid.com/it/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/it/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Utilizzo della capacità",
+        "item": "https://fulcrumgrid.com/it/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Qual è un buon tasso di utilizzo della capacità per una piccola impresa?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Come indicazione di massima, tra il 70 e l’85% è un livello sano per la maggior parte dei piccoli team e delle officine. Sotto il 60% circa c’è capacità inutilizzata, mentre restare oltre l’85–90% a lungo porta di solito ad attese più lunghe, straordinari ed esaurimento."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Nella formula devo usare la capacità teorica o quella disponibile?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Di solito è più utile la capacità disponibile, perché esclude i tempi programmati come pause, riunioni e manutenzione. La cosa più importante è scegliere una definizione e mantenerla, così gli andamenti restano confrontabili."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "L’utilizzo della capacità è la stessa cosa dell’OEE?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. L’utilizzo mostra quanta capacità è stata impiegata. L’OEE riguarda le attrezzature e considera anche le perdite di velocità e la qualità, quindi misura quanto bene è stato sfruttato il tempo di funzionamento."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Ogni quanto devo misurare l’utilizzo della capacità?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Una misurazione settimanale va bene per la maggior parte delle piccole imprese, con una vista mensile per gli andamenti. Controlla anche a parte le risorse collo di bottiglia, perché una media sana può nascondere una persona o una macchina sovraccarica."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/it/" aria-label="Home di FulcrumGrid">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/it/products/">Prodotti</a>
+        <a href="/it/features/">Griglia</a>
+        <a href="/it/pricing/">Prezzi</a>
+        <a href="/it/regions/">Regioni</a>
+        <a href="/it/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/it/contact/">Contatti</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Lingua">IT ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" hreflang="es" lang="es">Español</a>
+            <a href="/it/" class="active" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/it/contact/">Richiedi una demo</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/it/">Home</a> / <a href="/it/blog/">Blog</a> / Utilizzo della capacità</p>
+        <span class="tag tag-accent">Operazioni</span>
+        <h1>Cos’è l’utilizzo della capacità e come si calcola?</h1>
+        <p class="hero-intro">L’utilizzo della capacità indica quanta parte della capacità disponibile usi davvero. Formula, esempio pratico, valori sani e perché il 100% non è l’obiettivo.</p>
+        <p class="mono"><time datetime="2026-12-04">4 dicembre 2026</time> · 6 min di lettura</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>Ogni piccola impresa ha un limite al lavoro che può svolgere in una settimana: un certo numero di ore macchina, di ore tecnico o di coperti. L’utilizzo della capacità ti dice quanta parte di quel limite stai sfruttando davvero. Risponde a una domanda semplice che orienta assunzioni, prezzi e pianificazione: siamo al limite, tranquilli o sottoutilizzati?</p><h2>Cos’è l’utilizzo della capacità?</h2><p>È la quota della capacità disponibile effettivamente impiegata per produrre o svolgere lavoro in un dato periodo. Se un team poteva erogare 100 ore di lavoro e ne ha erogate 75, l’utilizzo è del 75%. Vale per macchine, sale, veicoli e persone, a patto di misurare capacità e produzione nella stessa unità.</p><h2>Come si calcola l’utilizzo della capacità?</h2><p>La formula è:</p><p><strong>Utilizzo della capacità (%) = produzione effettiva ÷ capacità disponibile × 100</strong></p><p>Un esempio pratico: un’officina di riparazioni ha quattro tecnici con contratto da 40 ore settimanali, per un totale di 160 ore. Riunioni di team, formazione e manutenzione degli attrezzi occupano 20 ore programmate, quindi restano 140 ore disponibili. La settimana scorsa i tecnici hanno registrato 112 ore su lavori per i clienti.</p><ul><li>Utilizzo rispetto alla capacità disponibile: 112 ÷ 140 = <strong>80%</strong></li><li>Utilizzo rispetto alla capacità teorica: 112 ÷ 160 = 70%</li></ul><p>Entrambi i numeri sono corretti. Rispondono solo a domande diverse, ed è per questo che il denominatore va definito con chiarezza.</p><h2>Capacità teorica e capacità disponibile</h2><p>La <strong>capacità teorica</strong> è il massimo ideale: ogni ora di ogni turno, ogni macchina sempre al massimo. La <strong>capacità disponibile</strong>, detta anche capacità effettiva, è ciò che resta dopo aver tolto i tempi programmati e inevitabili, come pause, riunioni, manutenzione pianificata e cambi di produzione. Per la maggior parte delle piccole imprese la capacità disponibile è più utile, perché riflette ciò che il team può realisticamente fare. Qualunque scelta tu faccia, mettila per iscritto e applicala sempre allo stesso modo, altrimenti l’andamento cambierà per i motivi sbagliati.</p><h2>Perché il 100% non è l’obiettivo</h2><p>Viene spontaneo considerare il 100% di utilizzo come l’efficienza perfetta. In realtà è un campanello d’allarme. Il lavoro arriva di rado in modo regolare e le attività durano di rado esattamente quanto previsto. Quando un team o una macchina lavora quasi al massimo, non c’è margine per assorbire queste variazioni e si formano code. La teoria delle code mostra che i tempi di attesa crescono lentamente a livelli moderati e poi salgono bruscamente oltre l’80–85% circa. I clienti aspettano di più, le urgenze non trovano spazio, la qualità cala e le persone si logorano.</p><h2>Qual è un tasso di utilizzo sano?</h2><p>Non esiste un parametro universale, ma queste indicazioni di massima sono un buon punto di partenza:</p><ul><li><strong>Sotto il 60%:</strong> molta capacità inutilizzata. I costi fissi gravano su troppa poca produzione.</li><li><strong>Tra il 70 e l’85%:</strong> una fascia sana per la maggior parte dei piccoli team e delle officine, con margine per urgenze e imprevisti.</li><li><strong>Oltre l’85–90% per settimane:</strong> aspettati tempi di consegna più lunghi, straordinari e stress.</li></ul><p>I processi molto prevedibili e automatizzati possono stare più in alto. I team che gestiscono richieste imprevedibili di solito devono restare più in basso.</p><h2>In cosa differisce da OEE e throughput?</h2><p>L’utilizzo della capacità chiede quanta capacità è stata usata. L’<strong>OEE</strong> (efficienza complessiva dell’impianto) va oltre per le attrezzature e combina disponibilità, prestazioni e qualità per mostrare quanto bene è stato sfruttato il tempo di funzionamento. Il <strong>throughput</strong> è il ritmo della produzione completata, ad esempio i lavori chiusi a settimana. Un team può essere molto occupato e avere comunque un throughput basso se gran parte del tempo se ne va in rilavorazioni o in lavori fermi a metà.</p><h2>Come misurarlo nei team di persone</h2><p>Nelle aziende di servizi la produzione si misura di solito in ore produttive o fatturabili. Dividi le ore dedicate a clienti o produzione per le ore disponibili, al netto di ferie, malattie e tempo interno pianificato. Usa categorie semplici, come produttivo, interno e non disponibile, così che tutti registrino il tempo allo stesso modo. Ricorda che il lavoro interno utile, come formazione e miglioramento dei processi, non è uno spreco, e un obiettivo del 100% fatturabile non gli lascia spazio.</p><h2>Cosa fare quando l’utilizzo è troppo basso o troppo alto</h2><p>Quando è <strong>troppo basso</strong>:</p><ul><li>Verifica se è calata la domanda o se il lavoro semplicemente non arriva al team per buchi nella pianificazione.</li><li>Riempi i tempi morti con attività commerciali, manutenzione, formazione o lavoro che si può anticipare.</li><li>Valuta di condividere capacità tra team o di ridurre i costi fissi se il divario persiste.</li></ul><p>Quando è <strong>troppo alto</strong>:</p><ul><li>Guarda tempi di consegna e straordinari prima di concludere che servono più persone.</li><li>Elimina rilavorazioni e attività a basso valore per liberare ore.</li><li>Distribuisci meglio la domanda con finestre di prenotazione o leve di prezzo, e pianifica assunzioni o turni extra se la pressione dura.</li></ul><h2>Errori comuni</h2><ul><li><strong>Cambiare denominatore:</strong> passare dalla capacità teorica a quella disponibile da un mese all’altro.</li><li><strong>Scambiare l’essere occupati per produzione:</strong> le ore passate ad aspettare ricambi o a rifare lavori gonfiano il dato.</li><li><strong>Nascondere i colli di bottiglia nella media:</strong> un reparto al 70% può celare una macchina o uno specialista critico al 98%.</li><li><strong>Inseguire il numero:</strong> spingere l’utilizzo verso l’alto mentre tempi di consegna e qualità peggiorano.</li></ul><h2>Monitoralo accanto agli indicatori che lo spiegano</h2><p>L’utilizzo della capacità è più utile quando lo vedi insieme a tempi di consegna, throughput e puntualità. In FulcrumGrid Command Center puoi inserirlo nella stessa dashboard operativa di questi KPI, così un aumento verso la zona di rischio emerge insieme al suo effetto sui clienti.</p><p>Comincia concordando come definisci la tua capacità, misura ogni settimana e punta a un livello che mantenga il lavoro fluido, non a uno che faccia bella figura solo sulla carta.</p>
+
+        <h2>Domande frequenti</h2>
+        <details class="faq-item"><summary>Qual è un buon tasso di utilizzo della capacità per una piccola impresa?</summary><p>Come indicazione di massima, tra il 70 e l’85% è un livello sano per la maggior parte dei piccoli team e delle officine. Sotto il 60% circa c’è capacità inutilizzata, mentre restare oltre l’85–90% a lungo porta di solito ad attese più lunghe, straordinari ed esaurimento.</p></details>
+        <details class="faq-item"><summary>Nella formula devo usare la capacità teorica o quella disponibile?</summary><p>Di solito è più utile la capacità disponibile, perché esclude i tempi programmati come pause, riunioni e manutenzione. La cosa più importante è scegliere una definizione e mantenerla, così gli andamenti restano confrontabili.</p></details>
+        <details class="faq-item"><summary>L’utilizzo della capacità è la stessa cosa dell’OEE?</summary><p>No. L’utilizzo mostra quanta capacità è stata impiegata. L’OEE riguarda le attrezzature e considera anche le perdite di velocità e la qualità, quindi misura quanto bene è stato sfruttato il tempo di funzionamento.</p></details>
+        <details class="faq-item"><summary>Ogni quanto devo misurare l’utilizzo della capacità?</summary><p>Una misurazione settimanale va bene per la maggior parte delle piccole imprese, con una vista mensile per gli andamenti. Controlla anche a parte le risorse collo di bottiglia, perché una media sana può nascondere una persona o una macchina sovraccarica.</p></details>
+
+        <p style="margin-top:32px"><a href="/it/blog/"><span aria-hidden="true">←</span> Torna al blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Command Center</p>
+        <h2>Guarda l’utilizzo accanto agli altri KPI operativi</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Command Center riunisce utilizzo della capacità, tempi di consegna e throughput in un’unica dashboard operativa che il tuo team può consultare ogni giorno.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/it/products/command-center/">Esplora Command Center</a>
+          <a class="btn btn-secondary" href="/it/blog/">Torna al blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>La spina dorsale operativa dei team moderni.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Prodotti</h5>
+          <a href="/it/products/">Tutti i prodotti</a>
+          <a href="/it/products/hr-suite/">HR Suite</a>
+          <a href="/it/products/command-center/">Command Center</a>
+          <a href="/it/products/collection/">Collection</a>
+          <a href="/it/products/tms/">TMS</a>
+          <a href="/it/products/assure/">Assure</a>
+          <a href="/it/products/close/">Close</a>
+          <a href="/it/products/consolidate/">Consolidate</a>
+          <a href="/it/custom-apps/">App su misura</a>
+        </div>
+        <div class="foot-col">
+          <h5>Griglia</h5>
+          <a href="/it/features/">Funzionalità</a>
+          <a href="/it/integrations/">Integrazioni</a>
+          <a href="/it/how-it-works/">Come funziona</a>
+          <a href="/it/pricing/">Prezzi</a>
+          <a href="/it/regions/">Regioni</a>
+          <a href="/it/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Azienda</h5>
+          <a href="/it/about/">Chi siamo</a>
+          <a href="/it/faq/">FAQ</a>
+          <a href="/it/contact/">Contatti</a>
+          <a href="/it/privacy/">Privacy</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Tutti i diritti riservati.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>What Is Capacity Utilization and How Do You Calculate It? — FulcrumGrid</title>
+  <meta name="description" content="Capacity utilization shows how much of your available capacity you use. Learn the formula, a worked example, healthy ranges and why 100% is not the goal." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="What Is Capacity Utilization and How Do You Calculate It?" />
+  <meta property="og:description" content="Capacity utilization shows how much of your available capacity you use. Learn the formula, a worked example, healthy ranges and why 100% is not the goal." />
+  <meta property="og:url" content="https://fulcrumgrid.com/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-04" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Command Center — operations at a glance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="What Is Capacity Utilization and How Do You Calculate It?" />
+  <meta name="twitter:description" content="Capacity utilization shows how much of your available capacity you use. Learn the formula, a worked example, healthy ranges and why 100% is not the goal." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "What Is Capacity Utilization and How Do You Calculate It?",
+    "description": "Capacity utilization shows how much of your available capacity you use. Learn the formula, a worked example, healthy ranges and why 100% is not the goal.",
+    "datePublished": "2026-12-04",
+    "dateModified": "2026-12-04",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/"
+    },
+    "inLanguage": "en"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://fulcrumgrid.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Capacity Utilization",
+        "item": "https://fulcrumgrid.com/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is a good capacity utilization rate for a small business?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "As a rough guide, 70 to 85% is healthy for most small teams and workshops. Below about 60% suggests idle capacity, while running above 85 to 90% for long periods usually leads to longer waits, overtime and burnout."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should I use designed or available capacity in the formula?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Available capacity is usually more useful because it removes planned time such as breaks, meetings and maintenance. What matters most is choosing one definition and sticking to it so trends are comparable."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is capacity utilization the same as OEE?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Utilization shows how much of your capacity was used. OEE applies to equipment and also accounts for speed losses and quality, so it shows how effectively the running time was used."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How often should I measure capacity utilization?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Weekly works well for most small businesses, with a monthly view for trends. Also check bottleneck resources separately, because a healthy average can hide one overloaded person or machine."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/" aria-label="FulcrumGrid home">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/products/">Products</a>
+        <a href="/features/">Grid</a>
+        <a href="/pricing/">Pricing</a>
+        <a href="/regions/">Regions</a>
+        <a href="/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <div class="head-cta">
+        <details class="lang-dd">
+          <summary aria-label="Language">EN ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/blog/" class="active" hreflang="en" lang="en">English</a>
+            <a href="/ar/blog/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/blog/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/blog/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/blog/" hreflang="es" lang="es">Español</a>
+            <a href="/it/blog/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/blog/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/contact/">Request a demo</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/">Home</a> / <a href="/blog/">Blog</a> / Capacity Utilization</p>
+        <span class="tag tag-accent">Operations</span>
+        <h1>What Is Capacity Utilization and How Do You Calculate It?</h1>
+        <p class="hero-intro">Capacity utilization shows how much of your available capacity you use. Learn the formula, a worked example, healthy ranges and why 100% is not the goal.</p>
+        <p class="mono"><time datetime="2026-12-04">December 4, 2026</time> · 6 min read</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>Every small business has a limit on how much work it can do in a week: a number of machine hours, technician hours or kitchen covers. Capacity utilization tells you how much of that limit you are actually using. It answers a simple question that drives hiring, pricing and scheduling decisions: are we stretched, comfortable or underused?</p><h2>What is capacity utilization?</h2><p>Capacity utilization is the share of your available capacity that is used to produce output or deliver work in a given period. If a team could deliver 100 hours of work and delivered 75, utilization is 75%. It works for machines, rooms, vehicles and people, as long as you measure capacity and output in the same unit.</p><h2>How do you calculate capacity utilization?</h2><p>The formula is:</p><p><strong>Capacity utilization % = actual output ÷ available capacity × 100</strong></p><p>A worked example: a repair workshop has four technicians, each contracted for 40 hours a week, so 160 hours in total. Team meetings, training and tool maintenance take a planned 20 hours, leaving 140 available hours. Last week the technicians logged 112 hours on customer jobs.</p><ul><li>Utilization against available capacity: 112 ÷ 140 = <strong>80%</strong></li><li>Utilization against designed capacity: 112 ÷ 160 = 70%</li></ul><p>Both numbers are correct. They simply answer different questions, which is why you need to be clear about the denominator.</p><h2>Designed vs available capacity</h2><p><strong>Designed capacity</strong> is the theoretical maximum: every hour of every shift, every machine running flat out. <strong>Available capacity</strong> (often called effective capacity) is what remains after planned, unavoidable time is removed, such as breaks, meetings, scheduled maintenance and changeovers. Most small businesses get more useful insight from available capacity, because it reflects what the team could realistically deliver. Whichever you choose, write it down and use it consistently, or your trend line will move for the wrong reasons.</p><h2>Why 100% is not the goal</h2><p>It is tempting to treat 100% utilization as perfect efficiency. In practice it is a warning sign. Work rarely arrives evenly, and jobs rarely take exactly as long as planned. When a team or machine runs close to full, there is no slack to absorb that variation, so queues build up. Queueing theory shows that waiting times rise slowly at moderate utilization and then climb sharply once you pass roughly 80 to 85%. Customers wait longer, urgent jobs cannot be squeezed in, quality slips and people burn out.</p><h2>What is a healthy capacity utilization rate?</h2><p>There is no universal benchmark, but these rough guides are a reasonable starting point:</p><ul><li><strong>Below 60%:</strong> significant idle capacity. Fixed costs are spread over too little output.</li><li><strong>70 to 85%:</strong> a healthy range for most small teams and workshops, with room for urgent work and variation.</li><li><strong>Above 85 to 90% for weeks at a time:</strong> expect growing lead times, overtime and stress.</li></ul><p>Highly predictable, automated processes can run higher. Teams handling unpredictable requests usually need to run lower.</p><h2>How is it different from OEE and throughput?</h2><p>Capacity utilization asks how much of your capacity was used. <strong>OEE</strong> (Overall Equipment Effectiveness) goes further for equipment, combining availability, performance and quality to show how well the running time was used. <strong>Throughput</strong> is the rate of finished output, such as jobs completed per week. A team can be highly utilized yet have poor throughput if much of its time goes into rework or jobs that stall halfway.</p><h2>How to measure utilization for people-based teams</h2><p>For service businesses, output is usually measured in productive or billable hours. Divide the hours spent on client or production work by the available hours after holidays, sick leave and planned internal time. Keep the categories simple, such as productive, internal and unavailable, so that people log time consistently. Remember that useful internal work like training and process improvement is not waste, and a target of 100% billable leaves no room for it.</p><h2>What to do when utilization is too low or too high</h2><p>When it is <strong>too low</strong>:</p><ul><li>Check whether demand is down or work is simply not reaching the team because of scheduling gaps.</li><li>Fill idle time with sales, maintenance, training or work that can be produced ahead.</li><li>Consider sharing capacity across teams or reducing fixed costs if the gap persists.</li></ul><p>When it is <strong>too high</strong>:</p><ul><li>Look at lead times and overtime before assuming you need more people.</li><li>Remove rework and low-value tasks to free up hours.</li><li>Smooth demand with booking windows or pricing, and plan hiring or extra shifts if the pressure lasts.</li></ul><h2>Common mistakes</h2><ul><li><strong>Mixing denominators:</strong> switching between designed and available capacity from month to month.</li><li><strong>Counting busy time as output:</strong> hours spent waiting for parts or redoing work inflate the number.</li><li><strong>Averaging away bottlenecks:</strong> a site at 70% can hide one critical machine or specialist running at 98%.</li><li><strong>Chasing the number:</strong> pushing utilization up while lead times and quality get worse.</li></ul><h2>Track it next to the metrics that explain it</h2><p>Capacity utilization is most useful when you can see it alongside lead time, throughput and on-time delivery. In FulcrumGrid Command Center you can place utilization on the same operations dashboard as those KPIs, so a rise toward the danger zone shows up together with its effect on customers.</p><p>Start by agreeing on your capacity definition, measure weekly, and aim for a level that keeps work flowing rather than one that looks impressive on paper.</p>
+
+        <h2>Frequently asked questions</h2>
+        <details class="faq-item"><summary>What is a good capacity utilization rate for a small business?</summary><p>As a rough guide, 70 to 85% is healthy for most small teams and workshops. Below about 60% suggests idle capacity, while running above 85 to 90% for long periods usually leads to longer waits, overtime and burnout.</p></details>
+        <details class="faq-item"><summary>Should I use designed or available capacity in the formula?</summary><p>Available capacity is usually more useful because it removes planned time such as breaks, meetings and maintenance. What matters most is choosing one definition and sticking to it so trends are comparable.</p></details>
+        <details class="faq-item"><summary>Is capacity utilization the same as OEE?</summary><p>No. Utilization shows how much of your capacity was used. OEE applies to equipment and also accounts for speed losses and quality, so it shows how effectively the running time was used.</p></details>
+        <details class="faq-item"><summary>How often should I measure capacity utilization?</summary><p>Weekly works well for most small businesses, with a monthly view for trends. Also check bottleneck resources separately, because a healthy average can hide one overloaded person or machine.</p></details>
+
+        <p style="margin-top:32px"><a href="/blog/"><span aria-hidden="true">←</span> Back to the blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Command Center</p>
+        <h2>See utilization next to your other ops KPIs</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Command Center brings capacity utilization, lead times and throughput together on one operations dashboard your team can check every day.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/products/command-center/">Explore Command Center</a>
+          <a class="btn btn-secondary" href="/blog/">Back to the blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>The operational backbone for modern teams.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Products</h5>
+          <a href="/products/">All products</a>
+          <a href="/products/hr-suite/">HR Suite</a>
+          <a href="/products/command-center/">Command Center</a>
+          <a href="/products/collection/">Collection</a>
+          <a href="/products/tms/">TMS</a>
+          <a href="/products/assure/">Assure</a>
+          <a href="/products/close/">Close</a>
+          <a href="/products/consolidate/">Consolidate</a>
+          <a href="/custom-apps/">Custom apps</a>
+        </div>
+        <div class="foot-col">
+          <h5>Grid</h5>
+          <a href="/features/">Features</a>
+          <a href="/integrations/">Integrations</a>
+          <a href="/how-it-works/">How it works</a>
+          <a href="/pricing/">Pricing</a>
+          <a href="/regions/">Regions</a>
+          <a href="/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Company</h5>
+          <a href="/about/">About</a>
+          <a href="/faq/">FAQ</a>
+          <a href="/contact/">Contact</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. All rights reserved.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>

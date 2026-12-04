@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>Was ist Kapazitätsauslastung und wie berechnet man sie? — FulcrumGrid</title>
+  <meta name="description" content="Die Kapazitätsauslastung zeigt, wie viel Ihrer verfügbaren Kapazität Sie tatsächlich nutzen. Formel, Rechenbeispiel, gesunde Werte und warum 100 % kein Ziel ist." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Was ist Kapazitätsauslastung und wie berechnet man sie?" />
+  <meta property="og:description" content="Die Kapazitätsauslastung zeigt, wie viel Ihrer verfügbaren Kapazität Sie tatsächlich nutzen. Formel, Rechenbeispiel, gesunde Werte und warum 100 % kein Ziel ist." />
+  <meta property="og:url" content="https://fulcrumgrid.com/de/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-04" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Command Center — operations at a glance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Was ist Kapazitätsauslastung und wie berechnet man sie?" />
+  <meta name="twitter:description" content="Die Kapazitätsauslastung zeigt, wie viel Ihrer verfügbaren Kapazität Sie tatsächlich nutzen. Formel, Rechenbeispiel, gesunde Werte und warum 100 % kein Ziel ist." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/de/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Was ist Kapazitätsauslastung und wie berechnet man sie?",
+    "description": "Die Kapazitätsauslastung zeigt, wie viel Ihrer verfügbaren Kapazität Sie tatsächlich nutzen. Formel, Rechenbeispiel, gesunde Werte und warum 100 % kein Ziel ist.",
+    "datePublished": "2026-12-04",
+    "dateModified": "2026-12-04",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/de/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/"
+    },
+    "inLanguage": "de"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Startseite",
+        "item": "https://fulcrumgrid.com/de/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/de/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Kapazitätsauslastung",
+        "item": "https://fulcrumgrid.com/de/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Welche Kapazitätsauslastung ist für ein kleines Unternehmen gut?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Als grobe Orientierung sind 70 bis 85 % für die meisten kleinen Teams und Werkstätten gesund. Unter etwa 60 % deutet auf ungenutzte Kapazität hin, während dauerhaft über 85 bis 90 % meist zu längeren Wartezeiten, Überstunden und Erschöpfung führt."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Sollte ich in der Formel die theoretische oder die verfügbare Kapazität verwenden?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Die verfügbare Kapazität ist meist nützlicher, weil sie geplante Zeiten wie Pausen, Besprechungen und Wartung herausrechnet. Entscheidend ist, eine Definition zu wählen und dabei zu bleiben, damit Trends vergleichbar sind."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Ist Kapazitätsauslastung dasselbe wie OEE?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nein. Die Auslastung zeigt, wie viel Ihrer Kapazität genutzt wurde. Die OEE bezieht sich auf Anlagen und berücksichtigt zusätzlich Geschwindigkeitsverluste und Qualität, also wie wirksam die Laufzeit genutzt wurde."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Wie oft sollte ich die Kapazitätsauslastung messen?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Wöchentlich passt für die meisten kleinen Unternehmen, ergänzt um eine Monatsansicht für Trends. Prüfen Sie Engpassressourcen zusätzlich separat, denn ein gesunder Durchschnitt kann eine überlastete Person oder Maschine verdecken."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/de/" aria-label="FulcrumGrid Startseite">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/de/products/">Produkte</a>
+        <a href="/de/features/">Grid</a>
+        <a href="/de/pricing/">Preise</a>
+        <a href="/de/regions/">Regionen</a>
+        <a href="/de/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/de/contact/">Kontakt</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Sprache">DE ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" class="active" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" hreflang="es" lang="es">Español</a>
+            <a href="/it/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/de/contact/">Demo anfragen</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/de/">Startseite</a> / <a href="/de/blog/">Blog</a> / Kapazitätsauslastung</p>
+        <span class="tag tag-accent">Betrieb</span>
+        <h1>Was ist Kapazitätsauslastung und wie berechnet man sie?</h1>
+        <p class="hero-intro">Die Kapazitätsauslastung zeigt, wie viel Ihrer verfügbaren Kapazität Sie tatsächlich nutzen. Formel, Rechenbeispiel, gesunde Werte und warum 100 % kein Ziel ist.</p>
+        <p class="mono"><time datetime="2026-12-04">4. Dezember 2026</time> · 6 Min. Lesezeit</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>Jedes kleine Unternehmen kann pro Woche nur eine begrenzte Menge Arbeit leisten: eine bestimmte Zahl an Maschinenstunden, Technikerstunden oder Gedecken. Die Kapazitätsauslastung zeigt, welchen Teil dieser Grenze Sie tatsächlich nutzen. Sie beantwortet eine einfache Frage, die Entscheidungen zu Personal, Preisen und Planung prägt: Sind wir am Limit, gut ausgelastet oder unterbeschäftigt?</p><h2>Was ist Kapazitätsauslastung?</h2><p>Die Kapazitätsauslastung ist der Anteil der verfügbaren Kapazität, der in einem Zeitraum tatsächlich für Leistung oder Produktion genutzt wird. Könnte ein Team 100 Arbeitsstunden leisten und leistet 75, liegt die Auslastung bei 75 %. Die Kennzahl funktioniert für Maschinen, Räume, Fahrzeuge und Menschen, solange Kapazität und Leistung in derselben Einheit gemessen werden.</p><h2>Wie berechnet man die Kapazitätsauslastung?</h2><p>Die Formel lautet:</p><p><strong>Kapazitätsauslastung (%) = tatsächliche Leistung ÷ verfügbare Kapazität × 100</strong></p><p>Ein Rechenbeispiel: Eine Reparaturwerkstatt beschäftigt vier Techniker mit je 40 Wochenstunden, insgesamt also 160 Stunden. Teambesprechungen, Schulungen und Werkzeugwartung sind mit 20 Stunden eingeplant, es bleiben 140 verfügbare Stunden. Letzte Woche haben die Techniker 112 Stunden auf Kundenaufträge gebucht.</p><ul><li>Auslastung bezogen auf die verfügbare Kapazität: 112 ÷ 140 = <strong>80 %</strong></li><li>Auslastung bezogen auf die theoretische Kapazität: 112 ÷ 160 = 70 %</li></ul><p>Beide Werte stimmen. Sie beantworten nur unterschiedliche Fragen, deshalb muss der Nenner klar definiert sein.</p><h2>Theoretische vs. verfügbare Kapazität</h2><p>Die <strong>theoretische Kapazität</strong> ist das rechnerische Maximum: jede Stunde jeder Schicht, jede Maschine unter Volllast. Die <strong>verfügbare Kapazität</strong>, oft auch effektive Kapazität genannt, ist das, was nach Abzug geplanter, unvermeidbarer Zeiten bleibt, etwa Pausen, Besprechungen, geplante Wartung und Rüstzeiten. Für die meisten kleinen Unternehmen ist die verfügbare Kapazität aussagekräftiger, weil sie zeigt, was das Team realistisch leisten kann. Egal wofür Sie sich entscheiden: Halten Sie die Definition schriftlich fest und bleiben Sie dabei, sonst bewegt sich Ihre Kurve aus den falschen Gründen.</p><h2>Warum 100 % nicht das Ziel ist</h2><p>Es liegt nahe, 100 % Auslastung als perfekte Effizienz zu sehen. In der Praxis ist sie ein Warnsignal. Arbeit kommt selten gleichmäßig herein, und Aufträge dauern selten genau so lange wie geplant. Läuft ein Team oder eine Maschine fast am Anschlag, fehlt der Puffer für diese Schwankungen, und es bilden sich Warteschlangen. Die Warteschlangentheorie zeigt: Bei mittlerer Auslastung steigen die Wartezeiten langsam, ab etwa 80 bis 85 % aber steil an. Kunden warten länger, Eilaufträge passen nicht mehr dazwischen, die Qualität leidet und Mitarbeitende brennen aus.</p><h2>Welche Kapazitätsauslastung ist gesund?</h2><p>Einen allgemeingültigen Richtwert gibt es nicht, doch diese groben Orientierungswerte sind ein guter Ausgangspunkt:</p><ul><li><strong>Unter 60 %:</strong> deutlich ungenutzte Kapazität. Die Fixkosten verteilen sich auf zu wenig Leistung.</li><li><strong>70 bis 85 %:</strong> ein gesunder Bereich für die meisten kleinen Teams und Werkstätten, mit Luft für Eilaufträge und Schwankungen.</li><li><strong>Über 85 bis 90 % über Wochen:</strong> Rechnen Sie mit längeren Durchlaufzeiten, Überstunden und Stress.</li></ul><p>Sehr planbare, automatisierte Prozesse vertragen höhere Werte. Teams mit unvorhersehbaren Anfragen sollten meist darunter bleiben.</p><h2>Wie unterscheidet sie sich von OEE und Durchsatz?</h2><p>Die Kapazitätsauslastung fragt, wie viel Ihrer Kapazität genutzt wurde. Die <strong>OEE</strong> (Gesamtanlageneffektivität) geht bei Anlagen weiter und verbindet Verfügbarkeit, Leistung und Qualität, um zu zeigen, wie gut die Laufzeit genutzt wurde. Der <strong>Durchsatz</strong> ist die Rate fertiger Leistung, etwa abgeschlossene Aufträge pro Woche. Ein Team kann hoch ausgelastet sein und trotzdem wenig Durchsatz haben, wenn viel Zeit in Nacharbeit oder halb fertige, liegengebliebene Aufträge fließt.</p><h2>Auslastung in personalbasierten Teams messen</h2><p>In Dienstleistungsbetrieben wird Leistung meist in produktiven oder abrechenbaren Stunden gemessen. Teilen Sie die Stunden für Kunden- oder Produktionsarbeit durch die verfügbaren Stunden nach Abzug von Urlaub, Krankheit und eingeplanter interner Zeit. Halten Sie die Kategorien einfach, etwa produktiv, intern und nicht verfügbar, damit alle ihre Zeit einheitlich erfassen. Denken Sie daran: Sinnvolle interne Arbeit wie Schulung und Prozessverbesserung ist keine Verschwendung, und ein Ziel von 100 % abrechenbar lässt dafür keinen Raum.</p><h2>Was tun bei zu niedriger oder zu hoher Auslastung?</h2><p>Ist sie <strong>zu niedrig</strong>:</p><ul><li>Prüfen Sie, ob die Nachfrage gesunken ist oder ob Arbeit wegen Planungslücken schlicht nicht beim Team ankommt.</li><li>Füllen Sie Leerlauf mit Vertrieb, Wartung, Schulung oder Arbeit, die sich vorproduzieren lässt.</li><li>Erwägen Sie, Kapazität teamübergreifend zu teilen oder Fixkosten zu senken, wenn die Lücke bleibt.</li></ul><p>Ist sie <strong>zu hoch</strong>:</p><ul><li>Schauen Sie auf Durchlaufzeiten und Überstunden, bevor Sie annehmen, dass Sie mehr Personal brauchen.</li><li>Beseitigen Sie Nacharbeit und Aufgaben mit geringem Wert, um Stunden freizuspielen.</li><li>Glätten Sie die Nachfrage über Buchungsfenster oder Preise, und planen Sie Einstellungen oder Zusatzschichten, wenn der Druck anhält.</li></ul><h2>Häufige Fehler</h2><ul><li><strong>Wechselnde Nenner:</strong> Von Monat zu Monat zwischen theoretischer und verfügbarer Kapazität springen.</li><li><strong>Beschäftigung als Leistung zählen:</strong> Stunden, in denen auf Teile gewartet oder Arbeit wiederholt wird, blähen die Zahl auf.</li><li><strong>Engpässe wegmitteln:</strong> Ein Standort mit 70 % kann eine kritische Maschine oder Fachkraft mit 98 % verbergen.</li><li><strong>Der Zahl hinterherjagen:</strong> Die Auslastung hochtreiben, während Durchlaufzeiten und Qualität schlechter werden.</li></ul><h2>Neben den Kennzahlen verfolgen, die sie erklären</h2><p>Die Kapazitätsauslastung ist am nützlichsten, wenn Sie sie zusammen mit Durchlaufzeit, Durchsatz und Liefertreue sehen. Im FulcrumGrid Command Center können Sie die Auslastung auf dasselbe Operations-Dashboard legen wie diese KPIs. So erkennen Sie einen Anstieg in Richtung Gefahrenzone gemeinsam mit seiner Wirkung auf die Kunden.</p><p>Einigen Sie sich zuerst auf Ihre Kapazitätsdefinition, messen Sie wöchentlich und streben Sie ein Niveau an, bei dem die Arbeit im Fluss bleibt, statt eines Werts, der nur auf dem Papier beeindruckt.</p>
+
+        <h2>Häufige Fragen</h2>
+        <details class="faq-item"><summary>Welche Kapazitätsauslastung ist für ein kleines Unternehmen gut?</summary><p>Als grobe Orientierung sind 70 bis 85 % für die meisten kleinen Teams und Werkstätten gesund. Unter etwa 60 % deutet auf ungenutzte Kapazität hin, während dauerhaft über 85 bis 90 % meist zu längeren Wartezeiten, Überstunden und Erschöpfung führt.</p></details>
+        <details class="faq-item"><summary>Sollte ich in der Formel die theoretische oder die verfügbare Kapazität verwenden?</summary><p>Die verfügbare Kapazität ist meist nützlicher, weil sie geplante Zeiten wie Pausen, Besprechungen und Wartung herausrechnet. Entscheidend ist, eine Definition zu wählen und dabei zu bleiben, damit Trends vergleichbar sind.</p></details>
+        <details class="faq-item"><summary>Ist Kapazitätsauslastung dasselbe wie OEE?</summary><p>Nein. Die Auslastung zeigt, wie viel Ihrer Kapazität genutzt wurde. Die OEE bezieht sich auf Anlagen und berücksichtigt zusätzlich Geschwindigkeitsverluste und Qualität, also wie wirksam die Laufzeit genutzt wurde.</p></details>
+        <details class="faq-item"><summary>Wie oft sollte ich die Kapazitätsauslastung messen?</summary><p>Wöchentlich passt für die meisten kleinen Unternehmen, ergänzt um eine Monatsansicht für Trends. Prüfen Sie Engpassressourcen zusätzlich separat, denn ein gesunder Durchschnitt kann eine überlastete Person oder Maschine verdecken.</p></details>
+
+        <p style="margin-top:32px"><a href="/de/blog/"><span aria-hidden="true">←</span> Zurück zum Blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Command Center</p>
+        <h2>Auslastung neben Ihren anderen Betriebs-KPIs</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Command Center bündelt Kapazitätsauslastung, Durchlaufzeiten und Durchsatz auf einem Operations-Dashboard, das Ihr Team täglich im Blick hat.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/de/products/command-center/">Entdecken Command Center</a>
+          <a class="btn btn-secondary" href="/de/blog/">Zurück zum Blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>Das operative Rückgrat für moderne Teams.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Produkte</h5>
+          <a href="/de/products/">Alle Produkte</a>
+          <a href="/de/products/hr-suite/">HR Suite</a>
+          <a href="/de/products/command-center/">Command Center</a>
+          <a href="/de/products/collection/">Collection</a>
+          <a href="/de/products/tms/">TMS</a>
+          <a href="/de/products/assure/">Assure</a>
+          <a href="/de/products/close/">Close</a>
+          <a href="/de/products/consolidate/">Consolidate</a>
+          <a href="/de/custom-apps/">Individuelle Apps</a>
+        </div>
+        <div class="foot-col">
+          <h5>Grid</h5>
+          <a href="/de/features/">Funktionen</a>
+          <a href="/de/integrations/">Integrationen</a>
+          <a href="/de/how-it-works/">So funktioniert's</a>
+          <a href="/de/pricing/">Preise</a>
+          <a href="/de/regions/">Regionen</a>
+          <a href="/de/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Unternehmen</h5>
+          <a href="/de/about/">Über uns</a>
+          <a href="/de/faq/">FAQ</a>
+          <a href="/de/contact/">Kontakt</a>
+          <a href="/de/privacy/">Datenschutz</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Alle Rechte vorbehalten.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>

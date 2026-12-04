@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>Wat is capaciteitsbenutting en hoe bereken je die? — FulcrumGrid</title>
+  <meta name="description" content="Capaciteitsbenutting laat zien hoeveel van je beschikbare capaciteit je echt gebruikt. Formule, rekenvoorbeeld, gezonde waarden en waarom 100% geen doel is." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Wat is capaciteitsbenutting en hoe bereken je die?" />
+  <meta property="og:description" content="Capaciteitsbenutting laat zien hoeveel van je beschikbare capaciteit je echt gebruikt. Formule, rekenvoorbeeld, gezonde waarden en waarom 100% geen doel is." />
+  <meta property="og:url" content="https://fulcrumgrid.com/nl/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="nl_NL" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="article:published_time" content="2026-12-04" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Command Center — operations at a glance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Wat is capaciteitsbenutting en hoe bereken je die?" />
+  <meta name="twitter:description" content="Capaciteitsbenutting laat zien hoeveel van je beschikbare capaciteit je echt gebruikt. Formule, rekenvoorbeeld, gezonde waarden en waarom 100% geen doel is." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/nl/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Wat is capaciteitsbenutting en hoe bereken je die?",
+    "description": "Capaciteitsbenutting laat zien hoeveel van je beschikbare capaciteit je echt gebruikt. Formule, rekenvoorbeeld, gezonde waarden en waarom 100% geen doel is.",
+    "datePublished": "2026-12-04",
+    "dateModified": "2026-12-04",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/nl/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/"
+    },
+    "inLanguage": "nl"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://fulcrumgrid.com/nl/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/nl/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Capaciteitsbenutting",
+        "item": "https://fulcrumgrid.com/nl/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Wat is een goede capaciteitsbenutting voor een klein bedrijf?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Als grove richtlijn is 70 tot 85% gezond voor de meeste kleine teams en werkplaatsen. Onder ongeveer 60% wijst op onbenutte capaciteit, terwijl langdurig boven 85 tot 90% meestal leidt tot langere wachttijden, overuren en uitputting."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Gebruik ik theoretische of beschikbare capaciteit in de formule?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Beschikbare capaciteit is meestal nuttiger, omdat geplande tijd zoals pauzes, overleg en onderhoud eruit is gehaald. Het belangrijkste is één definitie kiezen en daaraan vasthouden, zodat trends vergelijkbaar blijven."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is capaciteitsbenutting hetzelfde als OEE?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nee. Benutting laat zien hoeveel van je capaciteit is gebruikt. OEE geldt voor machines en houdt ook rekening met snelheidsverlies en kwaliteit, dus hoe effectief de draaitijd is benut."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Hoe vaak moet ik capaciteitsbenutting meten?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Wekelijks werkt goed voor de meeste kleine bedrijven, met een maandoverzicht voor trends. Bekijk knelpuntmiddelen ook apart, want een gezond gemiddelde kan één overbelaste persoon of machine verbergen."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/nl/" aria-label="FulcrumGrid home">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/nl/products/">Producten</a>
+        <a href="/nl/features/">Grid</a>
+        <a href="/nl/pricing/">Prijzen</a>
+        <a href="/nl/regions/">Regio's</a>
+        <a href="/nl/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/nl/contact/">Contact</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Taal">NL ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" hreflang="es" lang="es">Español</a>
+            <a href="/it/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" class="active" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/nl/contact/">Vraag een demo aan</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/nl/">Home</a> / <a href="/nl/blog/">Blog</a> / Capaciteitsbenutting</p>
+        <span class="tag tag-accent">Operaties</span>
+        <h1>Wat is capaciteitsbenutting en hoe bereken je die?</h1>
+        <p class="hero-intro">Capaciteitsbenutting laat zien hoeveel van je beschikbare capaciteit je echt gebruikt. Formule, rekenvoorbeeld, gezonde waarden en waarom 100% geen doel is.</p>
+        <p class="mono"><time datetime="2026-12-04">4 december 2026</time> · 6 min lezen</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>Elk klein bedrijf kan per week maar een bepaalde hoeveelheid werk aan: een aantal machine-uren, monteursuren of couverts. Capaciteitsbenutting vertelt je welk deel van die grens je echt gebruikt. Ze beantwoordt een eenvoudige vraag die bepalend is voor beslissingen over personeel, prijzen en planning: zitten we aan ons max, gaat het comfortabel of benutten we te weinig?</p><h2>Wat is capaciteitsbenutting?</h2><p>Capaciteitsbenutting is het deel van je beschikbare capaciteit dat in een bepaalde periode wordt gebruikt om te produceren of werk te leveren. Kon een team 100 uur werk leveren en leverde het er 75, dan is de benutting 75%. Het werkt voor machines, ruimtes, voertuigen en mensen, zolang je capaciteit en output in dezelfde eenheid meet.</p><h2>Hoe bereken je capaciteitsbenutting?</h2><p>De formule is:</p><p><strong>Capaciteitsbenutting (%) = werkelijke output ÷ beschikbare capaciteit × 100</strong></p><p>Een rekenvoorbeeld: een reparatiewerkplaats heeft vier monteurs met elk een contract van 40 uur per week, samen 160 uur. Teamoverleg, training en gereedschapsonderhoud kosten 20 geplande uren, dus blijven er 140 beschikbare uren over. Vorige week schreven de monteurs 112 uur op klantopdrachten.</p><ul><li>Benutting ten opzichte van beschikbare capaciteit: 112 ÷ 140 = <strong>80%</strong></li><li>Benutting ten opzichte van theoretische capaciteit: 112 ÷ 160 = 70%</li></ul><p>Beide getallen kloppen. Ze beantwoorden alleen een andere vraag, en daarom moet je duidelijk zijn over de noemer.</p><h2>Theoretische vs. beschikbare capaciteit</h2><p><strong>Theoretische capaciteit</strong> is het maximum op papier: elk uur van elke dienst, elke machine op volle toeren. <strong>Beschikbare capaciteit</strong>, ook wel effectieve capaciteit genoemd, is wat overblijft na aftrek van geplande, onvermijdelijke tijd, zoals pauzes, overleg, gepland onderhoud en omsteltijd. Voor de meeste kleine bedrijven zegt beschikbare capaciteit meer, omdat die laat zien wat het team realistisch kan leveren. Welke je ook kiest: leg het vast en pas het consequent toe, anders beweegt je trendlijn om de verkeerde redenen.</p><h2>Waarom 100% niet het doel is</h2><p>Het is verleidelijk om 100% benutting te zien als perfecte efficiëntie. In de praktijk is het een waarschuwingssignaal. Werk komt zelden gelijkmatig binnen en klussen duren zelden precies zo lang als gepland. Draait een team of machine bijna op het maximum, dan is er geen ruimte om die schommelingen op te vangen en ontstaan er wachtrijen. De wachtrijtheorie laat zien dat wachttijden bij gemiddelde benutting langzaam stijgen en boven ongeveer 80 tot 85% hard oplopen. Klanten wachten langer, spoedklussen passen er niet meer tussen, de kwaliteit zakt en mensen raken opgebrand.</p><h2>Wat is een gezonde capaciteitsbenutting?</h2><p>Een universele norm bestaat niet, maar deze grove richtwaarden zijn een goed vertrekpunt:</p><ul><li><strong>Onder 60%:</strong> veel onbenutte capaciteit. De vaste kosten worden over te weinig output verdeeld.</li><li><strong>70 tot 85%:</strong> een gezonde bandbreedte voor de meeste kleine teams en werkplaatsen, met ruimte voor spoedwerk en schommelingen.</li><li><strong>Weken achter elkaar boven 85 tot 90%:</strong> reken op langere doorlooptijden, overuren en stress.</li></ul><p>Zeer voorspelbare, geautomatiseerde processen kunnen hoger draaien. Teams met onvoorspelbare aanvragen moeten meestal lager blijven.</p><h2>Wat is het verschil met OEE en doorzet?</h2><p>Capaciteitsbenutting vraagt hoeveel van je capaciteit is gebruikt. <strong>OEE</strong> (Overall Equipment Effectiveness) gaat bij machines verder en combineert beschikbaarheid, prestatie en kwaliteit om te laten zien hoe goed de draaitijd is benut. <strong>Doorzet</strong> (throughput) is het tempo van afgerond werk, bijvoorbeeld het aantal afgeronde opdrachten per week. Een team kan sterk benut zijn en toch weinig doorzet hebben als veel tijd opgaat aan herstelwerk of klussen die halverwege blijven hangen.</p><h2>Benutting meten in teams van mensen</h2><p>In dienstverlenende bedrijven meet je output meestal in productieve of declarabele uren. Deel de uren besteed aan klant- of productiewerk door de beschikbare uren na aftrek van vakantie, ziekte en geplande interne tijd. Houd de categorieën simpel, zoals productief, intern en niet beschikbaar, zodat iedereen zijn tijd op dezelfde manier registreert. Bedenk dat nuttig intern werk zoals training en procesverbetering geen verspilling is, en dat een doel van 100% declarabel daar geen ruimte voor laat.</p><h2>Wat te doen als de benutting te laag of te hoog is</h2><p>Is ze <strong>te laag</strong>:</p><ul><li>Controleer of de vraag is gedaald of dat werk door gaten in de planning simpelweg niet bij het team terechtkomt.</li><li>Vul lege tijd met verkoop, onderhoud, training of werk dat je vooruit kunt maken.</li><li>Overweeg capaciteit tussen teams te delen of vaste kosten te verlagen als het gat blijft.</li></ul><p>Is ze <strong>te hoog</strong>:</p><ul><li>Kijk naar doorlooptijden en overuren voordat je aanneemt dat je meer mensen nodig hebt.</li><li>Schrap herstelwerk en taken met weinig waarde om uren vrij te maken.</li><li>Spreid de vraag met boekingsvensters of prijzen, en plan extra mensen of diensten als de druk aanhoudt.</li></ul><h2>Veelgemaakte fouten</h2><ul><li><strong>Wisselende noemers:</strong> van maand tot maand schakelen tussen theoretische en beschikbare capaciteit.</li><li><strong>Bezig zijn als output tellen:</strong> uren wachten op onderdelen of werk overdoen blazen het getal op.</li><li><strong>Knelpunten wegmiddelen:</strong> een vestiging op 70% kan één cruciale machine of specialist op 98% verbergen.</li><li><strong>Achter het getal aan jagen:</strong> de benutting opvoeren terwijl doorlooptijden en kwaliteit verslechteren.</li></ul><h2>Volg haar naast de cijfers die haar verklaren</h2><p>Capaciteitsbenutting is het nuttigst als je haar naast doorlooptijd, doorzet en leverbetrouwbaarheid ziet. In FulcrumGrid Command Center zet je benutting op hetzelfde operationele dashboard als die KPI’s, zodat een stijging richting de gevarenzone samen met het effect op klanten zichtbaar wordt.</p><p>Spreek eerst af hoe je capaciteit definieert, meet wekelijks en mik op een niveau waarbij het werk blijft doorstromen, niet op een getal dat alleen op papier indruk maakt.</p>
+
+        <h2>Veelgestelde vragen</h2>
+        <details class="faq-item"><summary>Wat is een goede capaciteitsbenutting voor een klein bedrijf?</summary><p>Als grove richtlijn is 70 tot 85% gezond voor de meeste kleine teams en werkplaatsen. Onder ongeveer 60% wijst op onbenutte capaciteit, terwijl langdurig boven 85 tot 90% meestal leidt tot langere wachttijden, overuren en uitputting.</p></details>
+        <details class="faq-item"><summary>Gebruik ik theoretische of beschikbare capaciteit in de formule?</summary><p>Beschikbare capaciteit is meestal nuttiger, omdat geplande tijd zoals pauzes, overleg en onderhoud eruit is gehaald. Het belangrijkste is één definitie kiezen en daaraan vasthouden, zodat trends vergelijkbaar blijven.</p></details>
+        <details class="faq-item"><summary>Is capaciteitsbenutting hetzelfde als OEE?</summary><p>Nee. Benutting laat zien hoeveel van je capaciteit is gebruikt. OEE geldt voor machines en houdt ook rekening met snelheidsverlies en kwaliteit, dus hoe effectief de draaitijd is benut.</p></details>
+        <details class="faq-item"><summary>Hoe vaak moet ik capaciteitsbenutting meten?</summary><p>Wekelijks werkt goed voor de meeste kleine bedrijven, met een maandoverzicht voor trends. Bekijk knelpuntmiddelen ook apart, want een gezond gemiddelde kan één overbelaste persoon of machine verbergen.</p></details>
+
+        <p style="margin-top:32px"><a href="/nl/blog/"><span aria-hidden="true">←</span> Terug naar de blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Command Center</p>
+        <h2>Zie benutting naast je andere operationele KPI’s</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Command Center brengt capaciteitsbenutting, doorlooptijden en doorzet samen op één operationeel dashboard dat je team elke dag kan bekijken.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/nl/products/command-center/">Ontdek Command Center</a>
+          <a class="btn btn-secondary" href="/nl/blog/">Terug naar de blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>De operationele ruggengraat voor moderne teams.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Producten</h5>
+          <a href="/nl/products/">Alle producten</a>
+          <a href="/nl/products/hr-suite/">HR Suite</a>
+          <a href="/nl/products/command-center/">Command Center</a>
+          <a href="/nl/products/collection/">Collection</a>
+          <a href="/nl/products/tms/">TMS</a>
+          <a href="/nl/products/assure/">Assure</a>
+          <a href="/nl/products/close/">Close</a>
+          <a href="/nl/products/consolidate/">Consolidate</a>
+          <a href="/nl/custom-apps/">Apps op maat</a>
+        </div>
+        <div class="foot-col">
+          <h5>Grid</h5>
+          <a href="/nl/features/">Functies</a>
+          <a href="/nl/integrations/">Integraties</a>
+          <a href="/nl/how-it-works/">Hoe het werkt</a>
+          <a href="/nl/pricing/">Prijzen</a>
+          <a href="/nl/regions/">Regio's</a>
+          <a href="/nl/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Bedrijf</h5>
+          <a href="/nl/about/">Over ons</a>
+          <a href="/nl/faq/">FAQ</a>
+          <a href="/nl/contact/">Contact</a>
+          <a href="/nl/privacy/">Privacy</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Alle rechten voorbehouden.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>

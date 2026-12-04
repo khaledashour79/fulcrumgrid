@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>Qu’est-ce que le taux d’utilisation et comment le calculer ? — FulcrumGrid</title>
+  <meta name="description" content="Le taux d’utilisation des capacités mesure la part de votre capacité réellement utilisée. Formule, exemple chiffré, repères et pourquoi viser 100 % est une erreur." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Qu’est-ce que le taux d’utilisation et comment le calculer ?" />
+  <meta property="og:description" content="Le taux d’utilisation des capacités mesure la part de votre capacité réellement utilisée. Formule, exemple chiffré, repères et pourquoi viser 100 % est une erreur." />
+  <meta property="og:url" content="https://fulcrumgrid.com/fr/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-04" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Command Center — operations at a glance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Qu’est-ce que le taux d’utilisation et comment le calculer ?" />
+  <meta name="twitter:description" content="Le taux d’utilisation des capacités mesure la part de votre capacité réellement utilisée. Formule, exemple chiffré, repères et pourquoi viser 100 % est une erreur." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/fr/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Qu’est-ce que le taux d’utilisation et comment le calculer ?",
+    "description": "Le taux d’utilisation des capacités mesure la part de votre capacité réellement utilisée. Formule, exemple chiffré, repères et pourquoi viser 100 % est une erreur.",
+    "datePublished": "2026-12-04",
+    "dateModified": "2026-12-04",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/fr/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/"
+    },
+    "inLanguage": "fr"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://fulcrumgrid.com/fr/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/fr/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Utilisation des capacités",
+        "item": "https://fulcrumgrid.com/fr/blog/what-is-capacity-utilization-and-how-do-you-calculate-it/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quel est un bon taux d’utilisation des capacités pour une petite entreprise ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "À titre indicatif, 70 à 85 % est un niveau sain pour la plupart des petites équipes et ateliers. En dessous d’environ 60 %, la capacité est sous-employée ; au-delà de 85 à 90 % sur la durée, on observe en général plus d’attente, d’heures supplémentaires et d’épuisement."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Faut-il utiliser la capacité théorique ou disponible dans la formule ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La capacité disponible est généralement plus utile, car elle exclut le temps planifié comme les pauses, les réunions et la maintenance. L’essentiel est de choisir une définition et de s’y tenir pour que les tendances restent comparables."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Le taux d’utilisation des capacités est-il la même chose que le TRS ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Non. Le taux d’utilisation montre quelle part de la capacité a été employée. Le TRS s’applique aux équipements et tient aussi compte des pertes de cadence et de la qualité, pour mesurer l’efficacité du temps de marche."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "À quelle fréquence mesurer le taux d’utilisation ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Une mesure hebdomadaire convient à la plupart des petites entreprises, avec une vue mensuelle pour les tendances. Suivez aussi les ressources goulots à part, car une moyenne saine peut masquer une personne ou une machine surchargée."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/fr/" aria-label="Accueil FulcrumGrid">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/fr/products/">Produits</a>
+        <a href="/fr/features/">Grille</a>
+        <a href="/fr/pricing/">Tarifs</a>
+        <a href="/fr/regions/">Régions</a>
+        <a href="/fr/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/fr/contact/">Contact</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Langue">FR ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" class="active" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" hreflang="es" lang="es">Español</a>
+            <a href="/it/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/fr/contact/">Demander une démo</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/fr/">Accueil</a> / <a href="/fr/blog/">Blog</a> / Utilisation des capacités</p>
+        <span class="tag tag-accent">Opérations</span>
+        <h1>Qu’est-ce que le taux d’utilisation et comment le calculer ?</h1>
+        <p class="hero-intro">Le taux d’utilisation des capacités mesure la part de votre capacité réellement utilisée. Formule, exemple chiffré, repères et pourquoi viser 100 % est une erreur.</p>
+        <p class="mono"><time datetime="2026-12-04">4 décembre 2026</time> · 6 min de lecture</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>Chaque petite entreprise a une limite à ce qu’elle peut produire en une semaine : un nombre d’heures machine, d’heures de technicien ou de couverts. Le taux d’utilisation des capacités indique quelle part de cette limite vous utilisez réellement. Il répond à une question simple, qui pèse sur le recrutement, les prix et la planification : sommes-nous débordés, à l’aise ou sous-employés ?</p><h2>Qu’est-ce que le taux d’utilisation des capacités ?</h2><p>C’est la part de votre capacité disponible effectivement consacrée à produire ou à réaliser du travail sur une période donnée. Si une équipe pouvait fournir 100 heures de travail et en a fourni 75, le taux est de 75 %. L’indicateur s’applique aux machines, aux salles, aux véhicules comme aux personnes, à condition de mesurer capacité et production dans la même unité.</p><h2>Comment calculer le taux d’utilisation des capacités ?</h2><p>La formule est la suivante :</p><p><strong>Taux d’utilisation des capacités (%) = production réelle ÷ capacité disponible × 100</strong></p><p>Exemple chiffré : un atelier de réparation compte quatre techniciens à 40 heures par semaine, soit 160 heures au total. Réunions d’équipe, formation et entretien de l’outillage occupent 20 heures planifiées, ce qui laisse 140 heures disponibles. La semaine dernière, les techniciens ont passé 112 heures sur des travaux clients.</p><ul><li>Taux par rapport à la capacité disponible : 112 ÷ 140 = <strong>80 %</strong></li><li>Taux par rapport à la capacité théorique : 112 ÷ 160 = 70 %</li></ul><p>Les deux chiffres sont justes. Ils répondent simplement à des questions différentes, d’où l’importance de bien définir le dénominateur.</p><h2>Capacité théorique ou capacité disponible</h2><p>La <strong>capacité théorique</strong> est le maximum absolu : chaque heure de chaque poste, chaque machine tournant à plein régime. La <strong>capacité disponible</strong>, ou capacité effective, est ce qui reste une fois retiré le temps prévu et incompressible : pauses, réunions, maintenance planifiée, changements de série. Pour la plupart des petites entreprises, la capacité disponible est plus parlante, car elle reflète ce que l’équipe peut réellement fournir. Quel que soit votre choix, notez-le et tenez-vous-y, sinon votre courbe bougera pour de mauvaises raisons.</p><h2>Pourquoi 100 % n’est pas l’objectif</h2><p>On est tenté de voir dans un taux de 100 % l’efficacité parfaite. En pratique, c’est un signal d’alerte. Le travail arrive rarement de façon régulière, et les tâches durent rarement exactement le temps prévu. Quand une équipe ou une machine tourne presque à plein, il n’y a plus de marge pour absorber ces variations et les files d’attente s’allongent. La théorie des files d’attente montre que les délais augmentent lentement à un taux modéré, puis s’envolent au-delà d’environ 80 à 85 %. Les clients attendent plus longtemps, les urgences ne trouvent plus de place, la qualité baisse et les équipes s’épuisent.</p><h2>Quel est un bon taux d’utilisation ?</h2><p>Il n’existe pas de référence universelle, mais ces repères approximatifs constituent un bon point de départ :</p><ul><li><strong>Moins de 60 % :</strong> une capacité largement inemployée. Les coûts fixes pèsent sur trop peu de production.</li><li><strong>De 70 à 85 % :</strong> une zone saine pour la plupart des petites équipes et ateliers, avec de la marge pour les urgences et les aléas.</li><li><strong>Plus de 85 à 90 % pendant des semaines :</strong> attendez-vous à des délais qui s’allongent, des heures supplémentaires et du stress.</li></ul><p>Des processus très prévisibles et automatisés peuvent tourner plus haut. Les équipes qui traitent des demandes imprévisibles doivent généralement rester plus bas.</p><h2>En quoi diffère-t-il du TRS et du débit ?</h2><p>Le taux d’utilisation indique quelle part de votre capacité a servi. Le <strong>TRS</strong> (taux de rendement synthétique, ou OEE en anglais) va plus loin pour les équipements, en combinant disponibilité, performance et qualité pour montrer comment le temps de marche a été exploité. Le <strong>débit</strong> est le rythme de production terminée, par exemple le nombre de travaux achevés par semaine. Une équipe peut être très occupée et afficher pourtant un faible débit si une grande partie de son temps part en reprises ou en travaux bloqués à mi-chemin.</p><h2>Mesurer l’utilisation dans une équipe de services</h2><p>Dans les métiers de services, la production se mesure généralement en heures productives ou facturables. Divisez les heures consacrées aux clients ou à la production par les heures disponibles, une fois retirés congés, arrêts maladie et temps interne planifié. Gardez des catégories simples, par exemple productif, interne et indisponible, pour que chacun saisisse son temps de la même façon. N’oubliez pas que le temps interne utile, comme la formation ou l’amélioration des processus, n’est pas du gaspillage, et qu’un objectif de 100 % facturable ne lui laisse aucune place.</p><h2>Que faire quand le taux est trop bas ou trop haut</h2><p>Quand il est <strong>trop bas</strong> :</p><ul><li>Vérifiez si la demande a baissé ou si le travail n’arrive tout simplement pas à l’équipe à cause de trous dans le planning.</li><li>Occupez le temps libre avec de la prospection, de la maintenance, de la formation ou de la production anticipée.</li><li>Envisagez de mutualiser la capacité entre équipes ou de réduire les coûts fixes si l’écart persiste.</li></ul><p>Quand il est <strong>trop haut</strong> :</p><ul><li>Regardez les délais et les heures supplémentaires avant de conclure qu’il faut recruter.</li><li>Éliminez les reprises et les tâches à faible valeur pour libérer des heures.</li><li>Lissez la demande avec des créneaux de réservation ou une politique tarifaire, et prévoyez des embauches ou des équipes supplémentaires si la pression dure.</li></ul><h2>Erreurs fréquentes</h2><ul><li><strong>Changer de dénominateur :</strong> alterner entre capacité théorique et disponible d’un mois à l’autre.</li><li><strong>Confondre occupation et production :</strong> les heures passées à attendre des pièces ou à refaire un travail gonflent le chiffre.</li><li><strong>Noyer les goulots dans la moyenne :</strong> un site à 70 % peut cacher une machine ou un spécialiste critique à 98 %.</li><li><strong>Courir après le chiffre :</strong> faire monter le taux pendant que les délais et la qualité se dégradent.</li></ul><h2>Suivez-le à côté des indicateurs qui l’expliquent</h2><p>Le taux d’utilisation des capacités prend tout son sens lorsqu’on le voit à côté des délais, du débit et du taux de livraison à l’heure. Dans FulcrumGrid Command Center, vous pouvez placer ce taux sur le même tableau de bord opérationnel que ces indicateurs : une montée vers la zone à risque apparaît alors en même temps que son effet sur les clients.</p><p>Commencez par vous accorder sur la définition de votre capacité, mesurez chaque semaine et visez un niveau qui garde le travail fluide plutôt qu’un chiffre flatteur sur le papier.</p>
+
+        <h2>Questions fréquentes</h2>
+        <details class="faq-item"><summary>Quel est un bon taux d’utilisation des capacités pour une petite entreprise ?</summary><p>À titre indicatif, 70 à 85 % est un niveau sain pour la plupart des petites équipes et ateliers. En dessous d’environ 60 %, la capacité est sous-employée ; au-delà de 85 à 90 % sur la durée, on observe en général plus d’attente, d’heures supplémentaires et d’épuisement.</p></details>
+        <details class="faq-item"><summary>Faut-il utiliser la capacité théorique ou disponible dans la formule ?</summary><p>La capacité disponible est généralement plus utile, car elle exclut le temps planifié comme les pauses, les réunions et la maintenance. L’essentiel est de choisir une définition et de s’y tenir pour que les tendances restent comparables.</p></details>
+        <details class="faq-item"><summary>Le taux d’utilisation des capacités est-il la même chose que le TRS ?</summary><p>Non. Le taux d’utilisation montre quelle part de la capacité a été employée. Le TRS s’applique aux équipements et tient aussi compte des pertes de cadence et de la qualité, pour mesurer l’efficacité du temps de marche.</p></details>
+        <details class="faq-item"><summary>À quelle fréquence mesurer le taux d’utilisation ?</summary><p>Une mesure hebdomadaire convient à la plupart des petites entreprises, avec une vue mensuelle pour les tendances. Suivez aussi les ressources goulots à part, car une moyenne saine peut masquer une personne ou une machine surchargée.</p></details>
+
+        <p style="margin-top:32px"><a href="/fr/blog/"><span aria-hidden="true">←</span> Retour au blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Command Center</p>
+        <h2>Suivez l’utilisation avec vos autres indicateurs</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Command Center réunit taux d’utilisation, délais et débit sur un seul tableau de bord opérationnel que votre équipe peut consulter chaque jour.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/fr/products/command-center/">Découvrir Command Center</a>
+          <a class="btn btn-secondary" href="/fr/blog/">Retour au blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>L'épine dorsale opérationnelle des équipes modernes.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Produits</h5>
+          <a href="/fr/products/">Tous les produits</a>
+          <a href="/fr/products/hr-suite/">HR Suite</a>
+          <a href="/fr/products/command-center/">Command Center</a>
+          <a href="/fr/products/collection/">Collection</a>
+          <a href="/fr/products/tms/">TMS</a>
+          <a href="/fr/products/assure/">Assure</a>
+          <a href="/fr/products/close/">Close</a>
+          <a href="/fr/products/consolidate/">Consolidate</a>
+          <a href="/fr/custom-apps/">Applications sur mesure</a>
+        </div>
+        <div class="foot-col">
+          <h5>Grille</h5>
+          <a href="/fr/features/">Fonctionnalités</a>
+          <a href="/fr/integrations/">Intégrations</a>
+          <a href="/fr/how-it-works/">Comment ça marche</a>
+          <a href="/fr/pricing/">Tarifs</a>
+          <a href="/fr/regions/">Régions</a>
+          <a href="/fr/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Entreprise</h5>
+          <a href="/fr/about/">À propos</a>
+          <a href="/fr/faq/">FAQ</a>
+          <a href="/fr/contact/">Contact</a>
+          <a href="/fr/privacy/">Confidentialité</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Tous droits réservés.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>
