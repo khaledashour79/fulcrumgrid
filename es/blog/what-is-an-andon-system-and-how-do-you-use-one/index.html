@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>¿Qué es un sistema andon y cómo se utiliza en la práctica? — FulcrumGrid</title>
+  <meta name="description" content="Un sistema andon permite que cualquiera avise de un problema en cuanto surge. Descubre su origen, cómo definir disparadores y tiempos de respuesta y cómo aplicarlo." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="¿Qué es un sistema andon y cómo se utiliza en la práctica?" />
+  <meta property="og:description" content="Un sistema andon permite que cualquiera avise de un problema en cuanto surge. Descubre su origen, cómo definir disparadores y tiempos de respuesta y cómo aplicarlo." />
+  <meta property="og:url" content="https://fulcrumgrid.com/es/blog/what-is-an-andon-system-and-how-do-you-use-one/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-05" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Command Center — operations at a glance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="¿Qué es un sistema andon y cómo se utiliza en la práctica?" />
+  <meta name="twitter:description" content="Un sistema andon permite que cualquiera avise de un problema en cuanto surge. Descubre su origen, cómo definir disparadores y tiempos de respuesta y cómo aplicarlo." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/es/blog/what-is-an-andon-system-and-how-do-you-use-one/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-an-andon-system-and-how-do-you-use-one/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-an-andon-system-and-how-do-you-use-one/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-an-andon-system-and-how-do-you-use-one/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-an-andon-system-and-how-do-you-use-one/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-an-andon-system-and-how-do-you-use-one/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-an-andon-system-and-how-do-you-use-one/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-an-andon-system-and-how-do-you-use-one/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-an-andon-system-and-how-do-you-use-one/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "¿Qué es un sistema andon y cómo se utiliza en la práctica?",
+    "description": "Un sistema andon permite que cualquiera avise de un problema en cuanto surge. Descubre su origen, cómo definir disparadores y tiempos de respuesta y cómo aplicarlo.",
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/es/blog/what-is-an-andon-system-and-how-do-you-use-one/"
+    },
+    "inLanguage": "es"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Inicio",
+        "item": "https://fulcrumgrid.com/es/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/es/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Sistema andon",
+        "item": "https://fulcrumgrid.com/es/blog/what-is-an-andon-system-and-how-do-you-use-one/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Qué significa andon?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Andon viene de la palabra japonesa para farolillo de papel. En lean management designa cualquier señal visual o sonora que alerta al equipo de un problema para que alguien responda de inmediato."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Un sistema andon siempre detiene el trabajo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. En la mayoría de los casos la señal solo pide ayuda mientras el trabajo continúa. Se para únicamente si el problema no puede resolverse rápido y seguir trasladaría defectos o riesgos de seguridad al siguiente paso."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué colores se usan en un sistema andon?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Un esquema habitual es verde para normal, amarillo para se necesita ayuda y rojo para parada o urgencia. Los colores exactos importan menos que el hecho de que todos sepan qué significa cada uno y quién responde."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿En qué se diferencia el andon de una matriz de escalado?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El andon es la señal inmediata que lanza quien ve el problema. La matriz de escalado define quién interviene, y cuándo, si el problema no se resuelve en el primer nivel. Ambos se complementan muy bien."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/es/" aria-label="Inicio de FulcrumGrid">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/es/products/">Productos</a>
+        <a href="/es/features/">Cuadrícula</a>
+        <a href="/es/pricing/">Precios</a>
+        <a href="/es/regions/">Regiones</a>
+        <a href="/es/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/es/contact/">Contacto</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Idioma">ES ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" class="active" hreflang="es" lang="es">Español</a>
+            <a href="/it/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/es/contact/">Solicitar una demo</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/es/">Inicio</a> / <a href="/es/blog/">Blog</a> / Sistema andon</p>
+        <span class="tag tag-accent">Operaciones</span>
+        <h1>¿Qué es un sistema andon y cómo se utiliza en la práctica?</h1>
+        <p class="hero-intro">Un sistema andon permite que cualquiera avise de un problema en cuanto surge. Descubre su origen, cómo definir disparadores y tiempos de respuesta y cómo aplicarlo.</p>
+        <p class="mono"><time datetime="2026-12-05">5 de diciembre de 2026</time> · 6 min de lectura</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>La mayoría de los problemas en una empresa no empiezan siendo grandes. Se atasca la impresora de etiquetas, a un expediente de cliente le falta un documento, una furgoneta de reparto va con retraso. Si alguien lo ve y no dice nada, ese pequeño problema acaba convertido en un plazo incumplido o en un cliente enfadado. Un sistema andon es una forma sencilla de evitarlo: cualquiera que detecte un problema puede avisar de inmediato, y hay alguien preparado para responder.</p><h2>¿Qué es un sistema andon?</h2><p>El andon es una herramienta del lean management que hace visibles los problemas en el momento en que aparecen. La palabra japonesa significa farolillo de papel y, en la práctica, se refiere a una señal: un cordón, un botón, una luz o un tablero que indica al equipo que algo necesita atención ahora mismo. La señal va siempre unida a una respuesta clara, de modo que dar la alarma conduce siempre a que alguien ayude a resolver el problema.</p><h2>¿De dónde viene el andon?</h2><p>El andon se hizo famoso con el Sistema de Producción Toyota. En la línea de montaje, los operarios podían tirar de un cordón tendido a lo largo de la línea en cuanto detectaban un defecto o se retrasaban. Se encendía una luz sobre su puesto, un jefe de equipo acudía en segundos y, si el problema no se resolvía dentro del tiempo de ciclo, la línea se detenía. La lógica: parar un minuto para corregir un problema en su origen cuesta mucho menos que fabricar cientos de coches defectuosos y repararlos después. El principio de fondo, llamado jidoka o calidad integrada, es que nadie debe pasar un problema conocido al siguiente paso.</p><h2>¿Por qué importa el andon en una pequeña empresa?</h2><ul><li><strong>Los problemas salen a la luz pronto</strong>, cuando aún son baratos y fáciles de corregir.</li><li><strong>La ayuda llega rápido</strong>, porque la respuesta está acordada de antemano y no se improvisa.</li><li><strong>El desperdicio oculto se hace visible</strong>, ya que cada señal indica dónde se atasca el trabajo.</li><li><strong>Crece una cultura de parar y corregir</strong>, en la que levantar la mano se ve como hacer bien el trabajo, no como quejarse.</li></ul><h2>¿Hace falta una fábrica para usar el andon?</h2><p>No. No necesitas cordones ni luces colgando del techo. Lo importante es una señal que todos vean y una respuesta que todos entiendan. Algunas opciones sencillas:</p><ul><li><strong>Almacén o taller:</strong> banderas o tarjetas rojas, amarillas y verdes en cada puesto o mesa de embalaje.</li><li><strong>Oficina o equipo administrativo:</strong> un canal de chat específico donde un mensaje breve y estándar significa «estoy bloqueado y necesito ayuda».</li><li><strong>Equipo de servicio técnico:</strong> un tablero de estado, físico o digital, donde los técnicos marcan un trabajo como atascado.</li></ul><p>Elige la señal más sencilla que la gente vaya a usar de verdad. Un mensaje que recibe respuesta vale más que una luz cara que todos ignoran.</p><h2>¿Cómo se implanta un sistema andon?</h2><h3>1. Define los disparadores</h3><p>Anota qué situaciones deben activar una señal. Los buenos disparadores son concretos: un defecto de calidad, una pieza o un documento que falta, un riesgo de seguridad, un equipo averiado o un retraso respecto al plan superior a un umbral fijado. Los disparadores vagos como «cualquier cosa rara» acaban en silencio o en ruido.</p><h3>2. Asigna los responsables de respuesta</h3><p>Decide quién atiende cada tipo de señal: el encargado de turno, el jefe de equipo, la persona de mantenimiento o el responsable de guardia. Nombra un suplente para cuando el primero esté ocupado o ausente.</p><h3>3. Fija tiempos de respuesta</h3><p>Acordad en cuánto tiempo alguien debe confirmar la señal y acudir o contestar, por ejemplo dos minutos en una línea de embalaje o quince minutos para una petición de oficina. Un objetivo hace que la respuesta sea medible.</p><h3>4. Planifica el escalado si nadie responde</h3><p>Si la señal no se confirma dentro del plazo, debe subir de nivel automáticamente: de amarillo a rojo, o del jefe de equipo al responsable de operaciones. Un andon sin respuesta enseña a la gente que avisar no sirve de nada.</p><h2>¿Cómo conseguir que sea seguro dar la alarma?</h2><p>Un sistema andon solo funciona si la gente lo usa, y solo lo usará si se siente segura al hacerlo. Los responsables deben dar las gracias a quien lanza la señal cada vez, aunque resulte ser una falsa alarma. Nunca preguntes «¿quién ha causado esto?» en el momento del aviso; pregunta «¿qué necesitas?». Los mandos pueden dar ejemplo lanzando señales ellos mismos. Si alguien recibe críticas por detener el trabajo, las señales desaparecerán y los problemas volverán a esconderse.</p><h2>¿Por qué registrar los avisos andon?</h2><p>Cada señal es una pequeña prueba. Anota la hora, el lugar, el tipo de disparador, el tiempo de respuesta y lo que lo solucionó. Al cabo de unas semanas aparecen patrones: el mismo proveedor que entrega pedidos incompletos, el mismo formulario que genera confusión, la misma máquina que se para los lunes por la mañana. Revisa el registro cada semana y elige la causa más frecuente para eliminarla de forma definitiva. Así el andon pasa de apagar fuegos a mejorar de verdad.</p><h2>Errores habituales que conviene evitar</h2><ul><li><strong>Señales sin respuesta:</strong> instalar la alerta sin asignar a nadie que la atienda.</li><li><strong>Culpar al mensajero:</strong> tratar la señal como un fallo y no como una aportación.</li><li><strong>Demasiados disparadores:</strong> saturar a los responsables hasta que empiezan a ignorar los avisos.</li><li><strong>Corregir solo síntomas:</strong> resolver cada aviso sin revisar nunca el registro en busca de causas raíz.</li><li><strong>Sin vía de escalado:</strong> dejar señales sin atender sin que nadie se dé cuenta.</li></ul><p>Empieza en pequeño: un equipo, tres disparadores claros y un responsable durante un mes. Cuando la gente comprueba que avisar de un problema hace que se resuelva rápido, el hábito se extiende solo.</p>
+
+        <h2>Preguntas frecuentes</h2>
+        <details class="faq-item"><summary>¿Qué significa andon?</summary><p>Andon viene de la palabra japonesa para farolillo de papel. En lean management designa cualquier señal visual o sonora que alerta al equipo de un problema para que alguien responda de inmediato.</p></details>
+        <details class="faq-item"><summary>¿Un sistema andon siempre detiene el trabajo?</summary><p>No. En la mayoría de los casos la señal solo pide ayuda mientras el trabajo continúa. Se para únicamente si el problema no puede resolverse rápido y seguir trasladaría defectos o riesgos de seguridad al siguiente paso.</p></details>
+        <details class="faq-item"><summary>¿Qué colores se usan en un sistema andon?</summary><p>Un esquema habitual es verde para normal, amarillo para se necesita ayuda y rojo para parada o urgencia. Los colores exactos importan menos que el hecho de que todos sepan qué significa cada uno y quién responde.</p></details>
+        <details class="faq-item"><summary>¿En qué se diferencia el andon de una matriz de escalado?</summary><p>El andon es la señal inmediata que lanza quien ve el problema. La matriz de escalado define quién interviene, y cuándo, si el problema no se resuelve en el primer nivel. Ambos se complementan muy bien.</p></details>
+
+        <p style="margin-top:32px"><a href="/es/blog/"><span aria-hidden="true">←</span> Volver al blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Command Center</p>
+        <h2>Haz visibles los avisos andon para todo el equipo</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Command Center puede mostrar incidencias abiertas, tiempos de respuesta y problemas recurrentes en un tablero de operaciones en directo, para que ninguna señal quede sin atender.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/es/products/command-center/">Explorar Command Center</a>
+          <a class="btn btn-secondary" href="/es/blog/">Volver al blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>La columna vertebral operativa de los equipos modernos.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Productos</h5>
+          <a href="/es/products/">Todos los productos</a>
+          <a href="/es/products/hr-suite/">HR Suite</a>
+          <a href="/es/products/command-center/">Command Center</a>
+          <a href="/es/products/collection/">Collection</a>
+          <a href="/es/products/tms/">TMS</a>
+          <a href="/es/products/assure/">Assure</a>
+          <a href="/es/products/close/">Close</a>
+          <a href="/es/products/consolidate/">Consolidate</a>
+          <a href="/es/custom-apps/">Apps a medida</a>
+        </div>
+        <div class="foot-col">
+          <h5>Cuadrícula</h5>
+          <a href="/es/features/">Funciones</a>
+          <a href="/es/integrations/">Integraciones</a>
+          <a href="/es/how-it-works/">Cómo funciona</a>
+          <a href="/es/pricing/">Precios</a>
+          <a href="/es/regions/">Regiones</a>
+          <a href="/es/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Empresa</h5>
+          <a href="/es/about/">Acerca de</a>
+          <a href="/es/faq/">FAQ</a>
+          <a href="/es/contact/">Contacto</a>
+          <a href="/es/privacy/">Privacidad</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Todos los derechos reservados.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>
