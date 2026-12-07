@@ -4,7 +4,7 @@ the About page, the Contact & demo-request page, and the FAQ.
 
 Conventions (see loc_catalog.py):
   * Brand / product names stay English: FulcrumGrid, Command Center, Collection,
-    HR Suite; "Blog" and "FAQ" and plan tiers (Starter, Business, Enterprise)
+    HR Suite; "Blog" and "FAQ" and plan tiers (Starter, Growth, Enterprise)
     are left untranslated. Company name "Avenlor Consulting" and email addresses
     are kept verbatim. Roadmap app names Inventory/Procurement are translated to
     match the homepage catalog; CRM stays CRM.
@@ -311,12 +311,12 @@ PAGE = {
                 'Sí. FulcrumGrid es totalmente bilingüe, con versiones completas en inglés y árabe (de derecha a izquierda) del producto y del sitio. Consulte el <a href="/ar/">sitio en árabe</a>.',
                 'Sì. FulcrumGrid è completamente bilingue, con versioni complete in inglese e arabo (da destra a sinistra) del prodotto e del sito. Vedi il <a href="/ar/">sito in arabo</a>.',
                 'Ja. FulcrumGrid is volledig tweetalig, met complete Engelse en Arabische (rechts-naar-links) versies van het product en de site. Bekijk de <a href="/ar/">Arabische site</a>.'),
-            'FulcrumGrid uses simple per-user, per-month plans — Starter, Business, and Enterprise — and every plan includes a free trial. See the <a href="/pricing/">pricing page</a> for current details.': _t(
-                'FulcrumGrid propose des formules simples par utilisateur et par mois — Starter, Business et Enterprise — et chaque formule inclut un essai gratuit. Consultez la <a href="/pricing/">page des tarifs</a> pour les détails actuels.',
-                'FulcrumGrid nutzt einfache Tarife pro Nutzer und Monat — Starter, Business und Enterprise — und jeder Tarif enthält eine kostenlose Testversion. Details finden Sie auf der <a href="/pricing/">Preisseite</a>.',
-                'FulcrumGrid usa planes sencillos por usuario y por mes — Starter, Business y Enterprise — y cada plan incluye una prueba gratuita. Consulte la <a href="/pricing/">página de precios</a> para ver los detalles actuales.',
-                'FulcrumGrid usa piani semplici per utente e al mese — Starter, Business ed Enterprise — e ogni piano include una prova gratuita. Consulta la <a href="/pricing/">pagina dei prezzi</a> per i dettagli aggiornati.',
-                'FulcrumGrid gebruikt eenvoudige abonnementen per gebruiker per maand — Starter, Business en Enterprise — en elk abonnement bevat een gratis proefperiode. Bekijk de <a href="/pricing/">prijspagina</a> voor de actuele details.'),
+            'FulcrumGrid uses simple per-user, per-month plans — Starter, Growth, and Enterprise — and every plan includes a free trial. See the <a href="/pricing/">pricing page</a> for current details.': _t(
+                'FulcrumGrid propose des formules simples par utilisateur et par mois — Starter, Growth et Enterprise — et chaque formule inclut un essai gratuit. Consultez la <a href="/pricing/">page des tarifs</a> pour les détails actuels.',
+                'FulcrumGrid nutzt einfache Tarife pro Nutzer und Monat — Starter, Growth und Enterprise — und jeder Tarif enthält eine kostenlose Testversion. Details finden Sie auf der <a href="/pricing/">Preisseite</a>.',
+                'FulcrumGrid usa planes sencillos por usuario y por mes — Starter, Growth y Enterprise — y cada plan incluye una prueba gratuita. Consulte la <a href="/pricing/">página de precios</a> para ver los detalles actuales.',
+                'FulcrumGrid usa piani semplici per utente e al mese — Starter, Growth ed Enterprise — e ogni piano include una prova gratuita. Consulta la <a href="/pricing/">pagina dei prezzi</a> per i dettagli aggiornati.',
+                'FulcrumGrid gebruikt eenvoudige abonnementen per gebruiker per maand — Starter, Growth en Enterprise — en elk abonnement bevat een gratis proefperiode. Bekijk de <a href="/pricing/">prijspagina</a> voor de actuele details.'),
             'Yes. Every plan includes a 14-day free trial with full features, and no credit card is required to start.': _t(
                 "Oui. Chaque formule inclut un essai gratuit de 14 jours avec toutes les fonctionnalités, et aucune carte bancaire n'est requise pour commencer.",
                 'Ja. Jeder Tarif enthält eine 14-tägige kostenlose Testversion mit vollem Funktionsumfang, und für den Start ist keine Kreditkarte erforderlich.',
@@ -378,12 +378,12 @@ PAGE = {
                 'Sí. FulcrumGrid es totalmente bilingüe, con versiones completas en inglés y árabe (de derecha a izquierda) del producto y del sitio.',
                 'Sì. FulcrumGrid è completamente bilingue, con versioni complete in inglese e arabo (da destra a sinistra) del prodotto e del sito.',
                 'Ja. FulcrumGrid is volledig tweetalig, met complete Engelse en Arabische (rechts-naar-links) versies van het product en de site.'),
-            'FulcrumGrid uses simple per-user, per-month plans — Starter, Business, and Enterprise — and every plan includes a free trial. See the pricing page for current details.': _t(
-                'FulcrumGrid propose des formules simples par utilisateur et par mois — Starter, Business et Enterprise — et chaque formule inclut un essai gratuit. Consultez la page des tarifs pour les détails actuels.',
-                'FulcrumGrid nutzt einfache Tarife pro Nutzer und Monat — Starter, Business und Enterprise — und jeder Tarif enthält eine kostenlose Testversion. Details finden Sie auf der Preisseite.',
-                'FulcrumGrid usa planes sencillos por usuario y por mes — Starter, Business y Enterprise — y cada plan incluye una prueba gratuita. Consulte la página de precios para ver los detalles actuales.',
-                'FulcrumGrid usa piani semplici per utente e al mese — Starter, Business ed Enterprise — e ogni piano include una prova gratuita. Consulta la pagina dei prezzi per i dettagli aggiornati.',
-                'FulcrumGrid gebruikt eenvoudige abonnementen per gebruiker per maand — Starter, Business en Enterprise — en elk abonnement bevat een gratis proefperiode. Bekijk de prijspagina voor de actuele details.'),
+            'FulcrumGrid uses simple per-user, per-month plans — Starter, Growth, and Enterprise — and every plan includes a free trial. See the pricing page for current details.': _t(
+                'FulcrumGrid propose des formules simples par utilisateur et par mois — Starter, Growth et Enterprise — et chaque formule inclut un essai gratuit. Consultez la page des tarifs pour les détails actuels.',
+                'FulcrumGrid nutzt einfache Tarife pro Nutzer und Monat — Starter, Growth und Enterprise — und jeder Tarif enthält eine kostenlose Testversion. Details finden Sie auf der Preisseite.',
+                'FulcrumGrid usa planes sencillos por usuario y por mes — Starter, Growth y Enterprise — y cada plan incluye una prueba gratuita. Consulte la página de precios para ver los detalles actuales.',
+                'FulcrumGrid usa piani semplici per utente e al mese — Starter, Growth ed Enterprise — e ogni piano include una prova gratuita. Consulta la pagina dei prezzi per i dettagli aggiornati.',
+                'FulcrumGrid gebruikt eenvoudige abonnementen per gebruiker per maand — Starter, Growth en Enterprise — en elk abonnement bevat een gratis proefperiode. Bekijk de prijspagina voor de actuele details.'),
             'Yes. Beyond the ready-made apps, we build customized business apps tailored to your specific use case, on the same secure, auditable foundation as the rest of the grid.': _t(
                 'Oui. Au-delà des apps prêtes à l\'emploi, nous créons des applications métier personnalisées adaptées à votre cas d\'usage précis, sur le même socle sécurisé et auditable que le reste de la grille.',
                 'Ja. Über die fertigen Apps hinaus entwickeln wir maßgeschneiderte Business-Apps, die auf Ihren konkreten Anwendungsfall zugeschnitten sind — auf demselben sicheren, prüfbaren Fundament wie der Rest des Grids.',

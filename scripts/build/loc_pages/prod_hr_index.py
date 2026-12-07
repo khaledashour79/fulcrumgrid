@@ -151,12 +151,12 @@ PAGE = {
                 "Kern-HR op het Starter-abonnement. 14 dagen gratis proberen, geen kaart nodig."),
             "Included": _t("Inclus", "Enthalten", "Incluido", "Incluso", "Inbegrepen"),
             "On the Starter plan": _t("Sur le forfait Starter", "Im Starter-Tarif", "En el plan Starter", "Nel piano Starter", "Op het Starter-abonnement"),
-            "From SAR 12 per active seat on Starter, up to a single-tenant Enterprise plan with SSO, SLA and data residency. 14-day free trial on Starter, no card required.": _t(
-                "À partir de 12 SAR par poste actif sur Starter, jusqu'à un forfait Enterprise mono-locataire avec SSO, SLA et résidence des données. Essai gratuit de 14 jours sur Starter, sans carte bancaire.",
-                "Ab 12 SAR pro aktivem Platz im Starter-Tarif, bis zu einem Single-Tenant-Enterprise-Tarif mit SSO, SLA und Datenresidenz. 14 Tage kostenlos testen im Starter-Tarif, keine Karte erforderlich.",
-                "Desde 12 SAR por puesto activo en Starter, hasta un plan Enterprise de inquilino único con SSO, SLA y residencia de datos. Prueba gratuita de 14 días en Starter, sin tarjeta.",
-                "Da 12 SAR per postazione attiva su Starter, fino a un piano Enterprise single-tenant con SSO, SLA e residenza dei dati. Prova gratuita di 14 giorni su Starter, senza carta.",
-                "Vanaf 12 SAR per actieve gebruiker op Starter, tot een single-tenant Enterprise-abonnement met SSO, SLA en dataresidentie. 14 dagen gratis proberen op Starter, geen kaart nodig."),
+            "From SAR 12 per active seat on Starter, up to a single-tenant Enterprise plan with SSO/SCIM and data residency. 14-day free trial on Starter, no card required.": _t(
+                "À partir de 12 SAR par poste actif sur Starter, jusqu'à un forfait Enterprise mono-locataire avec SSO/SCIM et résidence des données. Essai gratuit de 14 jours sur Starter, sans carte bancaire.",
+                "Ab 12 SAR pro aktivem Platz im Starter-Tarif, bis zu einem Single-Tenant-Enterprise-Tarif mit SSO/SCIM und Datenresidenz. 14 Tage kostenlos testen im Starter-Tarif, keine Karte erforderlich.",
+                "Desde 12 SAR por puesto activo en Starter, hasta un plan Enterprise de inquilino único con SSO/SCIM y residencia de datos. Prueba gratuita de 14 días en Starter, sin tarjeta.",
+                "Da 12 SAR per postazione attiva su Starter, fino a un piano Enterprise single-tenant con SSO/SCIM e residenza dei dati. Prova gratuita di 14 giorni su Starter, senza carta.",
+                "Vanaf 12 SAR per actieve gebruiker op Starter, tot een single-tenant Enterprise-abonnement met SSO/SCIM en dataresidentie. 14 dagen gratis proberen op Starter, geen kaart nodig."),
             "Start free trial": _t("Démarrer l'essai gratuit", "Kostenlos testen", "Iniciar prueba gratuita", "Inizia la prova gratuita", "Start gratis proefperiode"),
             "Talk to sales about Enterprise": _t(
                 "Parler à un commercial d'Enterprise",
