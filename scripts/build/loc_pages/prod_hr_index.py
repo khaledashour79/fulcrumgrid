@@ -49,18 +49,18 @@ PAGE = {
             # ---- Hero ----
             "Available now": _t("Disponible maintenant", "Jetzt verfügbar", "Ya disponible", "Ora disponibile", "Nu beschikbaar"),
             ">People ·": _t(">Personnel ·", ">Personal ·", ">Personas ·", ">Personale ·", ">Personeel ·"),
-            "People operations, handled.": _t(
-                "La gestion du personnel, maîtrisée.",
-                "Personalmanagement, gemeistert.",
-                "Gestión de personas, resuelta.",
-                "Gestione del personale, gestita.",
-                "Personeelsbeheer, geregeld."),
-            "HR Suite runs your team from hire to retire. Keep every employee record, onboard in a click, run payroll, track time and leave, and manage performance — all in one compliant, easy-to-run place.": _t(
-                "HR Suite pilote votre équipe de l'embauche au départ. Conservez chaque dossier d'employé, intégrez en un clic, gérez la paie, suivez le temps et les congés, et pilotez la performance — le tout dans un seul espace conforme et simple à administrer.",
-                "HR Suite steuert Ihr Team von der Einstellung bis zum Ruhestand. Führen Sie jede Mitarbeiterakte, onboarden Sie mit einem Klick, rechnen Sie Gehälter ab, erfassen Sie Zeit und Abwesenheiten und steuern Sie die Leistung — alles an einem konformen, einfach zu betreibenden Ort.",
-                "HR Suite gestiona su equipo de la contratación a la jubilación. Mantenga cada expediente de empleado, incorpore con un clic, ejecute nóminas, controle el tiempo y las ausencias y gestione el desempeño — todo en un único lugar conforme y fácil de usar.",
-                "HR Suite gestisce il tuo team dall'assunzione alla pensione. Conserva ogni scheda dipendente, fai l'onboarding con un clic, elabora le buste paga, monitora tempo e ferie e gestisci la performance — tutto in un unico luogo conforme e facile da usare.",
-                "HR Suite runt uw team van aanwerving tot pensioen. Bewaar elk medewerkersdossier, onboard met één klik, verwerk de loonadministratie, volg tijd en verlof en beheer prestaties — allemaal op één conforme, eenvoudig te beheren plek."),
+            "People operations, at any scale.": _t(
+                "La gestion du personnel, à toute échelle.",
+                "Personalmanagement, in jeder Größenordnung.",
+                "Gestión de personas, a cualquier escala.",
+                "Gestione del personale, a qualsiasi scala.",
+                "Personeelsbeheer, op elke schaal."),
+            "HR Suite runs your whole workforce from hire to retire — records, onboarding, payroll, time, leave, performance and offboarding — on one governed, auditable system built for multi-entity organizations and local statutory compliance in every market you run.": _t(
+                "HR Suite pilote l'ensemble de vos effectifs de l'embauche au départ — dossiers, intégration, paie, temps, congés, performance et départs — sur un système unique, gouverné et auditable, conçu pour les organisations multi-entités et la conformité réglementaire locale sur chaque marché où vous opérez.",
+                "HR Suite steuert Ihre gesamte Belegschaft von der Einstellung bis zum Ruhestand — Akten, Onboarding, Gehaltsabrechnung, Zeit, Abwesenheiten, Leistung und Offboarding — auf einem gesteuerten, prüfbaren System für Organisationen mit mehreren Rechtseinheiten und lokale gesetzliche Compliance in jedem Markt, in dem Sie tätig sind.",
+                "HR Suite gestiona toda su plantilla de la contratación a la jubilación — expedientes, incorporación, nóminas, tiempo, ausencias, desempeño y salidas — en un único sistema gobernado y auditable, diseñado para organizaciones multientidad y la conformidad legal local en cada mercado en el que opera.",
+                "HR Suite gestisce l'intera forza lavoro dall'assunzione alla pensione — schede, onboarding, buste paga, tempo, ferie, performance e offboarding — su un unico sistema governato e verificabile, progettato per organizzazioni multi-entità e la conformità normativa locale in ogni mercato in cui operi.",
+                "HR Suite runt uw hele personeelsbestand van aanwerving tot pensioen — dossiers, onboarding, loonadministratie, tijd, verlof, prestaties en offboarding — op één bestuurd, controleerbaar systeem, gebouwd voor organisaties met meerdere entiteiten en lokale wettelijke naleving in elke markt waarin u actief bent."),
             "Open HR Suite": _t("Ouvrir HR Suite", "HR Suite öffnen", "Abrir HR Suite", "Apri HR Suite", "HR Suite openen"),
             # ---- Flagship · AI Copilot & Agents ----
             "New · AI Copilot &amp; Agents": _t(
@@ -151,13 +151,19 @@ PAGE = {
                 "Kern-HR op het Starter-abonnement. 14 dagen gratis proberen, geen kaart nodig."),
             "Included": _t("Inclus", "Enthalten", "Incluido", "Incluso", "Inbegrepen"),
             "On the Starter plan": _t("Sur le forfait Starter", "Im Starter-Tarif", "En el plan Starter", "Nel piano Starter", "Op het Starter-abonnement"),
-            "Billed per active seat (Starter plan). 14-day free trial, no card required.": _t(
-                "Facturé par poste actif (forfait Starter). Essai gratuit de 14 jours, sans carte bancaire.",
-                "Abrechnung pro aktivem Platz (Starter-Tarif). 14 Tage kostenlos testen, keine Karte erforderlich.",
-                "Facturado por puesto activo (plan Starter). Prueba gratuita de 14 días, sin tarjeta.",
-                "Fatturato per postazione attiva (piano Starter). Prova gratuita di 14 giorni, senza carta.",
-                "Gefactureerd per actieve gebruiker (Starter-abonnement). 14 dagen gratis proberen, geen kaart nodig."),
+            "From SAR 12 per active seat on Starter, up to a single-tenant Enterprise plan with SSO, SLA and data residency. 14-day free trial on Starter, no card required.": _t(
+                "À partir de 12 SAR par poste actif sur Starter, jusqu'à un forfait Enterprise mono-locataire avec SSO, SLA et résidence des données. Essai gratuit de 14 jours sur Starter, sans carte bancaire.",
+                "Ab 12 SAR pro aktivem Platz im Starter-Tarif, bis zu einem Single-Tenant-Enterprise-Tarif mit SSO, SLA und Datenresidenz. 14 Tage kostenlos testen im Starter-Tarif, keine Karte erforderlich.",
+                "Desde 12 SAR por puesto activo en Starter, hasta un plan Enterprise de inquilino único con SSO, SLA y residencia de datos. Prueba gratuita de 14 días en Starter, sin tarjeta.",
+                "Da 12 SAR per postazione attiva su Starter, fino a un piano Enterprise single-tenant con SSO, SLA e residenza dei dati. Prova gratuita di 14 giorni su Starter, senza carta.",
+                "Vanaf 12 SAR per actieve gebruiker op Starter, tot een single-tenant Enterprise-abonnement met SSO, SLA en dataresidentie. 14 dagen gratis proberen op Starter, geen kaart nodig."),
             "Start free trial": _t("Démarrer l'essai gratuit", "Kostenlos testen", "Iniciar prueba gratuita", "Inizia la prova gratuita", "Start gratis proefperiode"),
+            "Talk to sales about Enterprise": _t(
+                "Parler à un commercial d'Enterprise",
+                "Mit dem Vertrieb über Enterprise sprechen",
+                "Hablar con ventas sobre Enterprise",
+                "Parla con le vendite di Enterprise",
+                "Praat met sales over Enterprise"),
             "See full pricing ↗": _t("Voir tous les tarifs ↗", "Alle Preise ansehen ↗", "Ver precios completos ↗", "Vedi tutti i prezzi ↗", "Bekijk alle prijzen ↗"),
             "Core HR &amp; time off": _t("RH de base &amp; congés", "Kern-HR &amp; Abwesenheiten", "RR. HH. esenciales &amp; ausencias", "HR di base &amp; ferie", "Kern-HR &amp; verlof"),
             "Expenses &amp; HR letters": _t("Notes de frais &amp; courriers RH", "Spesen &amp; HR-Schreiben", "Gastos &amp; cartas de RR. HH.", "Spese &amp; lettere HR", "Onkosten &amp; HR-brieven"),
@@ -509,6 +515,70 @@ PAGE = {
                 "Una API REST versionada con claves con alcance y webhooks firmados, inicio de sesión único OIDC y aprovisionamiento SCIM y su propio dominio — además de paneles de fuerza laboral, plantilla y compromiso.",
                 "Un'API REST con versioni, chiavi con ambito e webhook firmati, single sign-on OIDC e provisioning SCIM e il tuo dominio personalizzato — più dashboard su forza lavoro, organico ed engagement.",
                 "Een geversioneerde REST-API met scoped sleutels en ondertekende webhooks, OIDC-single sign-on en SCIM-provisioning en uw eigen domein — plus dashboards voor personeelsbestand, headcount en betrokkenheid."),
+            # ---- Enterprise-ready ----
+            "Enterprise-ready": _t("Prêt pour l'entreprise", "Enterprise-fähig", "Listo para la empresa", "Pronto per l'impresa", "Enterprise-klaar"),
+            "Built for complex organizations.": _t(
+                "Conçu pour les organisations complexes.",
+                "Für komplexe Organisationen gebaut.",
+                "Diseñado para organizaciones complejas.",
+                "Progettato per organizzazioni complesse.",
+                "Gebouwd voor complexe organisaties."),
+            "Multi-entity structure, governed access, and your choice of deployment — the controls large HR and finance teams require.": _t(
+                "Structure multi-entités, accès gouverné et déploiement au choix — les contrôles qu'exigent les grandes équipes RH et financières.",
+                "Multi-Entity-Struktur, gesteuerter Zugriff und Bereitstellung nach Wahl — die Kontrollen, die große HR- und Finanzteams benötigen.",
+                "Estructura multientidad, acceso gobernado y despliegue a su elección — los controles que exigen los grandes equipos de RR. HH. y finanzas.",
+                "Struttura multi-entità, accesso governato e distribuzione a scelta — i controlli richiesti dai grandi team HR e finanza.",
+                "Multi-entiteitstructuur, bestuurde toegang en implementatie naar keuze — de controles die grote HR- en financeteams vereisen."),
+            "Multi-entity &amp; multi-company": _t(
+                "Multi-entités &amp; multi-sociétés", "Mehrere Rechtseinheiten &amp; Gesellschaften",
+                "Multientidad &amp; multiempresa", "Multi-entità &amp; multi-azienda", "Meerdere entiteiten &amp; bedrijven"),
+            "One tenant across divisions, departments, sections, branches and multiple legal employers — consolidated reporting, with each entity's own payroll, statutory rules and approvals.": _t(
+                "Un seul locataire couvrant divisions, départements, sections, succursales et plusieurs employeurs juridiques — un reporting consolidé, avec la paie, les règles réglementaires et les approbations propres à chaque entité.",
+                "Ein Mandant über Bereiche, Abteilungen, Sektionen, Niederlassungen und mehrere Rechtseinheiten — konsolidiertes Reporting, mit eigener Gehaltsabrechnung, gesetzlichen Regeln und Genehmigungen je Einheit.",
+                "Un único inquilino que abarca divisiones, departamentos, secciones, sucursales y varios empleadores legales — informes consolidados, con la nómina, las reglas legales y las aprobaciones propias de cada entidad.",
+                "Un unico tenant tra divisioni, reparti, sezioni, filiali e più datori di lavoro legali — reporting consolidato, con buste paga, regole normative e approvazioni proprie di ogni entità.",
+                "Eén tenant over divisies, afdelingen, secties, vestigingen en meerdere juridische werkgevers — geconsolideerde rapportage, met per entiteit eigen loonadministratie, wettelijke regels en goedkeuringen."),
+            "SSO &amp; SCIM": _t("SSO &amp; SCIM", "SSO &amp; SCIM", "SSO &amp; SCIM", "SSO &amp; SCIM", "SSO &amp; SCIM"),
+            "OIDC single sign-on and SCIM provisioning and deprovisioning with your identity provider, a security-scoped IT-Admin role that never sees pay or personal data, and more than one role per user.": _t(
+                "Authentification unique OIDC et provisionnement et déprovisionnement SCIM avec votre fournisseur d'identité, un rôle IT-Admin à portée de sécurité limitée qui ne voit jamais la paie ni les données personnelles, et plusieurs rôles par utilisateur.",
+                "OIDC-Single-Sign-on sowie SCIM-Bereitstellung und -Aufhebung mit Ihrem Identitätsanbieter, eine sicherheitsbeschränkte IT-Admin-Rolle, die niemals Gehalt oder persönliche Daten sieht, und mehrere Rollen pro Benutzer.",
+                "Inicio de sesión único OIDC y aprovisionamiento y desaprovisionamiento SCIM con su proveedor de identidad, un rol de administrador de TI con alcance de seguridad que nunca ve la nómina ni los datos personales, y más de un rol por usuario.",
+                "Single sign-on OIDC e provisioning e deprovisioning SCIM con il tuo provider di identità, un ruolo IT-Admin con ambito di sicurezza che non vede mai retribuzioni o dati personali, e più ruoli per utente.",
+                "OIDC-single sign-on en SCIM-provisioning en -deprovisioning met uw identity provider, een security-scoped IT-Admin-rol die nooit loon of persoonsgegevens ziet, en meer dan één rol per gebruiker."),
+            "Segregation of duties &amp; audit": _t(
+                "Séparation des tâches &amp; audit", "Funktionstrennung &amp; Prüfung",
+                "Segregación de funciones &amp; auditoría", "Separazione dei compiti &amp; audit", "Functiescheiding &amp; audit"),
+            "Four-eyes control on every sensitive change, no self-approval of money, a weaker admin can't act on a stronger account, and a data-access audit log of who read pay, documents and exports.": _t(
+                "Contrôle à quatre yeux sur chaque changement sensible, aucune auto-approbation d'argent, un administrateur plus faible ne peut pas agir sur un compte plus fort, et un journal d'audit des accès indiquant qui a consulté la paie, les documents et les exports.",
+                "Vier-Augen-Kontrolle bei jeder sensiblen Änderung, keine Selbstgenehmigung von Geld, ein schwächerer Admin kann nicht auf ein stärkeres Konto einwirken, und ein Datenzugriffs-Audit-Log darüber, wer Gehalt, Dokumente und Exporte gelesen hat.",
+                "Control de cuatro ojos en cada cambio sensible, sin autoaprobación de dinero, un administrador más débil no puede actuar sobre una cuenta más fuerte, y un registro de auditoría de acceso a datos de quién leyó la nómina, los documentos y las exportaciones.",
+                "Controllo a quattro occhi su ogni modifica sensibile, nessuna auto-approvazione del denaro, un amministratore più debole non può agire su un account più forte, e un log di audit degli accessi ai dati su chi ha letto retribuzioni, documenti ed esportazioni.",
+                "Vier-ogen-controle bij elke gevoelige wijziging, geen zelfgoedkeuring van geld, een zwakkere beheerder kan niet handelen op een sterker account, en een data-toegangsauditlog van wie loon, documenten en exports las."),
+            "Your deployment": _t("Votre déploiement", "Ihre Bereitstellung", "Su despliegue", "La tua distribuzione", "Uw implementatie"),
+            "Multi-tenant cloud, or a single-tenant Enterprise instance with an on-premise / self-hosted option and data residency in your region — and bring-your-own AI model, so data never leaves your infrastructure.": _t(
+                "Cloud multi-locataire, ou une instance Enterprise mono-locataire avec une option sur site / auto-hébergée et la résidence des données dans votre région — et votre propre modèle d'IA, pour que les données ne quittent jamais votre infrastructure.",
+                "Multi-Tenant-Cloud oder eine Single-Tenant-Enterprise-Instanz mit On-Premise-/Self-Hosted-Option und Datenresidenz in Ihrer Region — sowie Ihr eigenes KI-Modell, damit Daten niemals Ihre Infrastruktur verlassen.",
+                "Nube multiinquilino, o una instancia Enterprise de inquilino único con opción on-premise / autoalojada y residencia de datos en su región — y su propio modelo de IA, para que los datos nunca salgan de su infraestructura.",
+                "Cloud multi-tenant, o un'istanza Enterprise single-tenant con opzione on-premise / self-hosted e residenza dei dati nella tua regione — e il tuo modello IA, così i dati non lasciano mai la tua infrastruttura.",
+                "Multi-tenant cloud, of een single-tenant Enterprise-instantie met een on-premise / self-hosted optie en dataresidentie in uw regio — en uw eigen AI-model, zodat data nooit uw infrastructuur verlaat."),
+            "Data protection by law": _t(
+                "Protection des données conforme à la loi", "Datenschutz nach Gesetz",
+                "Protección de datos conforme a la ley", "Protezione dei dati per legge", "Gegevensbescherming volgens de wet"),
+            "DSAR access and erasure with a retention classification and a documented legal basis for every record — built for PDPL across the Gulf and GDPR in Europe.": _t(
+                "Accès et effacement DSAR avec une classification de conservation et une base légale documentée pour chaque enregistrement — conçu pour la PDPL dans le Golfe et le RGPD en Europe.",
+                "DSAR-Zugriff und -Löschung mit einer Aufbewahrungsklassifizierung und einer dokumentierten Rechtsgrundlage für jeden Datensatz — gebaut für PDPL am Golf und DSGVO in Europa.",
+                "Acceso y supresión DSAR con una clasificación de retención y una base legal documentada para cada registro — diseñado para la PDPL en el Golfo y el RGPD en Europa.",
+                "Accesso e cancellazione DSAR con una classificazione di conservazione e una base giuridica documentata per ogni record — progettato per PDPL nel Golfo e GDPR in Europa.",
+                "DSAR-toegang en -wissing met een bewaarclassificatie en een gedocumenteerde rechtsgrond voor elk record — gebouwd voor PDPL in de Golf en AVG in Europa."),
+            "Scale &amp; integration": _t(
+                "Échelle &amp; intégration", "Skalierung &amp; Integration",
+                "Escala &amp; integración", "Scala &amp; integrazione", "Schaal &amp; integratie"),
+            "A versioned REST API, signed webhooks and ledger postings to SAP Business One, Daftara and TMS — with local statutory compliance across the Gulf, the wider Middle East, Europe and North America.": _t(
+                "Une API REST versionnée, des webhooks signés et des écritures comptables vers SAP Business One, Daftara et TMS — avec une conformité réglementaire locale dans le Golfe, le Moyen-Orient élargi, l'Europe et l'Amérique du Nord.",
+                "Eine versionierte REST-API, signierte Webhooks und Buchungen ins Hauptbuch an SAP Business One, Daftara und TMS — mit lokaler gesetzlicher Compliance am Golf, im erweiterten Nahen Osten, in Europa und Nordamerika.",
+                "Una API REST versionada, webhooks firmados y asientos contables a SAP Business One, Daftara y TMS — con conformidad legal local en el Golfo, el Oriente Medio ampliado, Europa y Norteamérica.",
+                "Un'API REST con versioni, webhook firmati e registrazioni contabili verso SAP Business One, Daftara e TMS — con conformità normativa locale nel Golfo, nel Medio Oriente allargato, in Europa e Nord America.",
+                "Een geversioneerde REST-API, ondertekende webhooks en grootboekboekingen naar SAP Business One, Daftara en TMS — met lokale wettelijke naleving in de Golf, het bredere Midden-Oosten, Europa en Noord-Amerika."),
             # ---- Built for ----
             "Built for": _t("Conçu pour", "Entwickelt für", "Diseñado para", "Pensato per", "Gebouwd voor"),
             "For the people who look after people": _t(
@@ -517,6 +587,33 @@ PAGE = {
                 "Para quienes cuidan de las personas",
                 "Per chi si prende cura delle persone",
                 "Voor de mensen die voor mensen zorgen"),
+            "People &amp; HR leaders": _t(
+                "Dirigeants People &amp; RH", "People- &amp; HR-Führungskräfte",
+                "Líderes de People &amp; RR. HH.", "Leader People &amp; HR", "People- &amp; HR-leiders"),
+            "Consolidated headcount, cost and compliance across every entity — with the governance and audit trail your board and auditors expect.": _t(
+                "Effectifs, coûts et conformité consolidés sur toutes les entités — avec la gouvernance et la piste d'audit qu'attendent votre conseil et vos auditeurs.",
+                "Konsolidierter Personalbestand, Kosten und Compliance über alle Einheiten — mit der Governance und dem Audit-Trail, die Ihr Vorstand und Ihre Prüfer erwarten.",
+                "Plantilla, costes y cumplimiento consolidados en todas las entidades — con la gobernanza y el rastro de auditoría que esperan su consejo y sus auditores.",
+                "Organico, costi e conformità consolidati su ogni entità — con la governance e la traccia di audit che il tuo consiglio e i tuoi revisori si aspettano.",
+                "Geconsolideerd personeelsbestand, kosten en compliance over elke entiteit — met de governance en audittrail die uw bestuur en auditors verwachten."),
+            "Finance &amp; payroll": _t(
+                "Finance &amp; paie", "Finanzen &amp; Gehaltsabrechnung",
+                "Finanzas &amp; nóminas", "Finanza &amp; buste paga", "Finance &amp; loonadministratie"),
+            "GOSI, EOSB and statutory computed in the pay run, four-eyes on every payment, and draft journal vouchers posted to your ERP — payroll finance can trust.": _t(
+                "GOSI, EOSB et obligations réglementaires calculés dans le cycle de paie, quatre yeux sur chaque paiement, et des écritures comptables provisoires transmises à votre ERP — une paie à laquelle la finance peut se fier.",
+                "GOSI, EOSB und gesetzliche Beträge im Abrechnungslauf berechnet, Vier-Augen-Prinzip bei jeder Zahlung und vorläufige Buchungsbelege an Ihr ERP — eine Gehaltsabrechnung, der die Finanzabteilung vertrauen kann.",
+                "GOSI, EOSB y obligaciones legales calculados en la nómina, cuatro ojos en cada pago y asientos contables provisionales enviados a su ERP — una nómina en la que las finanzas pueden confiar.",
+                "GOSI, EOSB e obblighi di legge calcolati nel ciclo paga, quattro occhi su ogni pagamento e scritture contabili provvisorie inviate al tuo ERP — buste paga di cui la finanza può fidarsi.",
+                "GOSI, EOSB en wettelijke bedragen berekend in de loonrun, vier ogen op elke betaling en concept-journaalposten naar uw ERP — loonadministratie waarop finance kan vertrouwen."),
+            "Group HR &amp; shared services": _t(
+                "RH de groupe &amp; services partagés", "Konzern-HR &amp; Shared Services",
+                "RR. HH. de grupo &amp; servicios compartidos", "HR di gruppo &amp; servizi condivisi", "Groeps-HR &amp; shared services"),
+            "Run many companies from one tenant — shared policies and workflows, per-entity statutory and approvals, and a single place to administer them all.": _t(
+                "Pilotez plusieurs sociétés depuis un seul locataire — politiques et flux de travail partagés, obligations réglementaires et approbations par entité, et un seul endroit pour tout administrer.",
+                "Führen Sie viele Gesellschaften aus einem Mandanten — gemeinsame Richtlinien und Workflows, gesetzliche Vorgaben und Genehmigungen je Einheit, und ein einziger Ort zur Verwaltung aller.",
+                "Gestione muchas empresas desde un solo inquilino — políticas y flujos de trabajo compartidos, obligaciones legales y aprobaciones por entidad, y un único lugar para administrarlas todas.",
+                "Gestisci molte aziende da un unico tenant — policy e flussi di lavoro condivisi, obblighi di legge e approvazioni per entità, e un unico posto per amministrarle tutte.",
+                "Run veel bedrijven vanuit één tenant — gedeelde beleidsregels en workflows, wettelijke vereisten en goedkeuringen per entiteit, en één plek om ze allemaal te beheren."),
             "HR &amp; People teams": _t("Équipes RH &amp; People", "HR- &amp; People-Teams", "Equipos de RR. HH. &amp; People", "Team HR &amp; People", "HR- &amp; People-teams"),
             "Run the whole function from one system instead of stitching together five separate tools.": _t(
                 "Pilotez toute la fonction depuis un seul système au lieu d'assembler cinq outils distincts.",
