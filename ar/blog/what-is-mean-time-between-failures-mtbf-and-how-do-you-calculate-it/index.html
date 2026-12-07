@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>ما هو متوسط الوقت بين الأعطال وكيف تحسبه خطوة بخطوة؟ — FulcrumGrid</title>
+  <meta name="description" content="يبيّن متوسط الوقت بين الأعطال كم تعمل المعدات أو الأنظمة بين عطل وآخر. تعرّف إلى المعادلة ومثال محسوب وعلاقته بزمن الإصلاح والجاهزية وطرق تحسينه." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="ما هو متوسط الوقت بين الأعطال وكيف تحسبه خطوة بخطوة؟" />
+  <meta property="og:description" content="يبيّن متوسط الوقت بين الأعطال كم تعمل المعدات أو الأنظمة بين عطل وآخر. تعرّف إلى المعادلة ومثال محسوب وعلاقته بزمن الإصلاح والجاهزية وطرق تحسينه." />
+  <meta property="og:url" content="https://fulcrumgrid.com/ar/blog/what-is-mean-time-between-failures-mtbf-and-how-do-you-calculate-it/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="ar_AR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-07" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="لوحة التحكم للتنفيذيين من FulcrumGrid — العمليات في لمحة" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ما هو متوسط الوقت بين الأعطال وكيف تحسبه خطوة بخطوة؟" />
+  <meta name="twitter:description" content="يبيّن متوسط الوقت بين الأعطال كم تعمل المعدات أو الأنظمة بين عطل وآخر. تعرّف إلى المعادلة ومثال محسوب وعلاقته بزمن الإصلاح والجاهزية وطرق تحسينه." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/ar/blog/what-is-mean-time-between-failures-mtbf-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-mean-time-between-failures-mtbf-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-mean-time-between-failures-mtbf-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-mean-time-between-failures-mtbf-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-mean-time-between-failures-mtbf-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-mean-time-between-failures-mtbf-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-mean-time-between-failures-mtbf-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-mean-time-between-failures-mtbf-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-mean-time-between-failures-mtbf-and-how-do-you-calculate-it/" />
+
+  <link rel="preload" href="/assets/fonts/cairo-600-arabic.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/cairo-400-arabic.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "ما هو متوسط الوقت بين الأعطال وكيف تحسبه خطوة بخطوة؟",
+    "description": "يبيّن متوسط الوقت بين الأعطال كم تعمل المعدات أو الأنظمة بين عطل وآخر. تعرّف إلى المعادلة ومثال محسوب وعلاقته بزمن الإصلاح والجاهزية وطرق تحسينه.",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/ar/blog/what-is-mean-time-between-failures-mtbf-and-how-do-you-calculate-it/"
+    },
+    "inLanguage": "ar"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "الرئيسية",
+        "item": "https://fulcrumgrid.com/ar/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "المدوّنة",
+        "item": "https://fulcrumgrid.com/ar/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "دليل متوسط الوقت بين الأعطال",
+        "item": "https://fulcrumgrid.com/ar/blog/what-is-mean-time-between-failures-mtbf-and-how-do-you-calculate-it/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "ما القيمة الجيدة لمتوسط الوقت بين الأعطال؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "لا يوجد رقم عام يصلح للجميع. فالمؤشر يعتمد على نوع الأصل وعمره وشدة استخدامه. وأنفع معيار للمقارنة هو اتجاهك أنت للأصل نفسه، إلى جانب القيمة التي تنشرها الجهة المصنّعة إن وُجدت."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "هل تدخل الصيانة المخططة ضمن وقت التشغيل؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "لا. استبعد التوقفات المخططة مثل الصيانة المجدولة وتغيير المنتجات وأيام الإغلاق، واستبعد كذلك وقت الإصلاح. فوقت التشغيل يشمل فقط الساعات التي عمل فيها الأصل فعلًا."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ما الفرق بين متوسط الوقت بين الأعطال ومتوسط الوقت حتى العطل؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "الأول يُستخدم للأصول القابلة للإصلاح التي تتعطل ثم تُصلح وتعود للعمل. أما الثاني فيُستخدم للقطع التي تُستبدل بعد عطلها، مثل المصابيح وأجهزة الاستشعار، ويقيس متوسط عمرها."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "كم عطلًا أحتاج حتى يصبح المؤشر موثوقًا؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "كلما زاد العدد كان أفضل. فمع عطل أو عطلين فقط قد يتذبذب الرقم كثيرًا. استخدم فترة أطول، كربع سنة أو سنة متحركة، وتعامل مع الأرقام الأولى على أنها مؤشر تقريبي."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/ar/" aria-label="FulcrumGrid الصفحة الرئيسية">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="التنقّل الرئيسي">
+        <a href="/ar/products/">المنتجات</a>
+        <a href="/ar/features/">الشبكة</a>
+        <a href="/ar/pricing/">الأسعار</a>
+        <a href="/ar/regions/">المناطق</a>
+        <a href="/ar/blog/" class="active" aria-current="page">المدوّنة</a>
+        <a href="/ar/contact/">اتصل بنا</a>
+      </nav>
+      <div class="head-cta">
+        <details class="lang-dd">
+          <summary aria-label="اللغة">ع ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/blog/" hreflang="en" lang="en">English</a>
+            <a href="/ar/blog/" class="active" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/blog/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/blog/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/blog/" hreflang="es" lang="es">Español</a>
+            <a href="/it/blog/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/blog/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/ar/contact/">اطلب عرضًا توضيحيًا</a>
+      </div>
+      <button class="nav-toggle" aria-label="القائمة"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/ar/">الرئيسية</a> / <a href="/ar/blog/">المدوّنة</a> / دليل متوسط الوقت بين الأعطال</p>
+        <span class="tag tag-accent">العمليات</span>
+        <h1>ما هو متوسط الوقت بين الأعطال وكيف تحسبه خطوة بخطوة؟</h1>
+        <p class="hero-intro">يبيّن متوسط الوقت بين الأعطال كم تعمل المعدات أو الأنظمة بين عطل وآخر. تعرّف إلى المعادلة ومثال محسوب وعلاقته بزمن الإصلاح والجاهزية وطرق تحسينه.</p>
+        <p class="mono"><time datetime="2026-12-07">٧ ديسمبر ٢٠٢٦</time> · ٦ دقائق للقراءة</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>لدى كل شركة شيء لا تحتمل توقفه: آلة تغليف، أو شاحنة توصيل، أو غرفة تبريد، أو الخادم الذي يشغّل المتجر الإلكتروني. وعندما يتعطل، يكون السؤال الأول: كم سيستغرق الإصلاح؟ لكن السؤال الأقل وضوحًا، والأهم في كثير من الأحيان، هو: كم مرة يتعطل أصلًا؟ يجيب مؤشر <strong>متوسط الوقت بين الأعطال</strong>، المعروف اختصارًا بـ MTBF، عن هذا السؤال برقم واحد يمكنك متابعته شهرًا بعد شهر.</p><h2>ما هو متوسط الوقت بين الأعطال؟</h2><p>هو متوسط المدة التي يعمل فيها أصل قابل للإصلاح بين عطل غير مخطط له والعطل الذي يليه. وكلما ارتفع هذا المتوسط كان الأصل أكثر موثوقية، إذ يستمر في العمل مدة أطول قبل أن يحدث خلل. ويُقاس عادةً بساعات التشغيل، لكن يمكن قياسه بالدورات أو الكيلومترات أو الأيام، بشرط الالتزام بوحدة واحدة.</p><h2>كيف تحسب متوسط الوقت بين الأعطال؟</h2><p>المعادلة هي:</p><p><strong>متوسط الوقت بين الأعطال = إجمالي وقت التشغيل ÷ عدد الأعطال</strong></p><p>مثال محسوب: خط تعبئة مجدول للعمل ١٦ ساعة يوميًا على مدى ٦٦ يوم عمل في الربع، أي ١٬٠٥٦ ساعة مجدولة. وخلال هذه الفترة خضع لصيانة مخططة وتغيير للمنتجات مدة ٣٦ ساعة، وتوقف ٢٠ ساعة لإصلاح ٥ أعطال.</p><ul><li>وقت التشغيل: ١٬٠٥٦ − ٣٦ − ٢٠ = ١٬٠٠٠ ساعة</li><li>عدد الأعطال: ٥</li><li><strong>متوسط الوقت بين الأعطال: ١٬٠٠٠ ÷ ٥ = ٢٠٠ ساعة</strong></li></ul><p>بعبارة بسيطة، يعمل الخط نحو ٢٠٠ ساعة، أي قرابة أسبوعين ونصف من الإنتاج، بين عطل وآخر.</p><h2>ما الذي يُعدّ عطلًا وما الذي يُحتسب وقت تشغيل؟</h2><p>معظم الخلافات حول هذا المؤشر هي في الحقيقة خلافات حول التعريفات، لذا اتفقوا عليها قبل البدء في العدّ.</p><ul><li><strong>العطل</strong> هو أي حدث غير مخطط له يمنع الأصل من أداء وظيفته أو يجبره على العمل دون مستوى متفق عليه. فالانحشار الذي يُزال في ثلاثين ثانية قد لا يُحتسب، أما التوقف الذي يستدعي فنيًا فيُحتسب في الغالب. دوّن هذا الحد كتابةً.</li><li><strong>وقت التشغيل</strong> هو الوقت الذي كان يُفترض أن يعمل فيه الأصل وكان يعمل فعلًا. استبعد التوقفات المخططة مثل الصيانة المجدولة وتغيير المنتجات وعطلات نهاية الأسبوع والأعياد، واستبعد كذلك وقت الإصلاح نفسه. فإدخال أوقات الخمول يضخّم المؤشر ويُظهر الأصل أكثر موثوقية مما هو عليه.</li></ul><h2>ما الفرق بينه وبين متوسط زمن الإصلاح ومتوسط الوقت حتى العطل؟</h2><ul><li><strong>متوسط زمن الإصلاح</strong> يقيس الوقت الذي تحتاجه في المتوسط لإعادة أصل معطّل إلى العمل. فمتوسط الوقت بين الأعطال يخبرك كم مرة تتعطل، ومتوسط زمن الإصلاح يخبرك كم يكلّفك كل عطل من وقت.</li><li><strong>متوسط الوقت حتى العطل</strong> يُستخدم للقطع التي تُستبدل ولا تُصلح، مثل المصابيح والسيور وأجهزة الاستشعار، وهو متوسط عمرها حتى عطلها الوحيد.</li></ul><p>وبالجمع بين المؤشرين الأولين تحصل على الجاهزية، أي نسبة الوقت الذي يكون فيه الأصل مستعدًا للعمل:</p><p><strong>الجاهزية = متوسط الوقت بين الأعطال ÷ (متوسط الوقت بين الأعطال + متوسط زمن الإصلاح)</strong></p><p>في مثالنا، متوسط زمن الإصلاح هو ٢٠ ساعة ÷ ٥ إصلاحات = ٤ ساعات، فتكون الجاهزية ٢٠٠ ÷ (٢٠٠ + ٤) ≈ ٩٨٪. أي أنك تستطيع تحسين الجاهزية بطريقتين: أن تقلّ الأعطال، أو أن تتعافى منها أسرع.</p><h2>هل يقتصر المؤشر على الآلات؟</h2><p>لا. كل ما يعمل ويتعطل ثم يُصلح يمكن أن يكون له متوسط وقت بين الأعطال. تستخدمه فرق تقنية المعلومات للخوادم والشبكات والتطبيقات، ويطبّقه مديرو الأساطيل على المركبات لكل كيلومتر أو لكل يوم خدمة. بل يمكن لشركات الخدمات أن تطبّقه على عملية ما، مثل متوسط عدد الأيام بين دورتي رواتب فيهما أخطاء، أو بين توقفين لنظام الحجز. والمنطق واحد: عرّف العطل، وقِس وقت التشغيل، ثم اقسم.</p><h2>ما أكثر الأخطاء شيوعًا؟</h2><ul><li><strong>العيّنات الصغيرة.</strong> عطلان في شهر لا يقولان الكثير. استخدم فترة أطول، كربع سنة أو اثني عشر شهرًا متحركة، قبل أن تستخلص النتائج.</li><li><strong>خلط أصول مختلفة.</strong> حساب متوسط واحد لرافعة شوكية جديدة وأخرى عمرها خمسة عشر عامًا يُخفي المشكلة. احسب المؤشر لكل أصل أو لكل مجموعة أصول متشابهة.</li><li><strong>اعتبار المؤشر عمرًا مضمونًا.</strong> إذا كان المتوسط ٢٠٠ ساعة فهذا لا يعني أن العطل التالي سيقع عند الساعة ٢٠٠. إنه متوسط، وقد يأتي العطل قبل ذلك بكثير أو بعده بكثير.</li><li><strong>احتساب المشكلة نفسها مرتين.</strong> إذا تعطلت آلة ثم عادت للعمل ثم تعطلت بعد دقائق للسبب نفسه، فقرّر هل هذا عطل واحد أم عطلان، وطبّق القاعدة باتساق.</li></ul><h2>كيف تحسّن متوسط الوقت بين الأعطال؟</h2><ul><li><strong>الصيانة الوقائية.</strong> التشحيم والفحوص الدورية واستبدال القطع وفق جدول تكشف التآكل قبل أن يتحول إلى عطل.</li><li><strong>تحليل السبب الجذري.</strong> اسأل لماذا وقع كل عطل، لا كيف تصلحه فقط. فالأعطال المتكررة الناتجة عن السبب نفسه هي أسرع المكاسب.</li><li><strong>قطع الغيار الحرجة.</strong> الاحتفاظ بالقطع الأكثر تعطلًا لا يقلل الأعطال مباشرة، لكنه يتيح لك استبدال القطع المتآكلة مبكرًا بدل الانتظار.</li><li><strong>تدريب المشغّلين.</strong> كثير من الأعطال يبدأ بسوء الاستخدام أو التحميل الزائد أو إهمال الفحص اليومي. والمشغّل المدرَّب يلتقط إشارات الإنذار مبكرًا.</li><li><strong>قرارات شراء أفضل.</strong> عندما يحين وقت استبدال أصل ما، استعن بسجل المؤشر للمقارنة بين الخيارات.</li></ul><h2>كيف تتابع المؤشر وتعرضه في التقارير؟</h2><p>سجّل كل عطل مع اسم الأصل والتاريخ ووقت بدء التوقف وانتهائه ووصف موجز للسبب. ومن هذا السجل تحسب متوسط الوقت بين الأعطال ومتوسط زمن الإصلاح والجاهزية معًا. اعرض تقريرًا شهريًا لكل أصل حرج، وأظهر الاتجاه على مدى ستة أشهر على الأقل، وضع أبرز أسباب الأعطال بجانب الرقم الرئيسي حتى تتحول الأرقام إلى إجراءات.</p><p>وإذا كنت تدير عملياتك بالفعل عبر مركز القيادة من FulcrumGrid، فيمكنك تسجيل الأعطال كمهام وعرض متوسط الوقت بين الأعطال ومتوسط زمن الإصلاح والجاهزية لكل أصل على لوحة متابعة واحدة يراجعها فريقك معًا.</p><p>ابدأ ببساطة: اختر أهم ثلاثة أصول لديك، واتفقوا على ما يُعدّ عطلًا، وسجّل كل توقف خلال الشهر المقبل. غالبًا ما يكون أول رقم حقيقي تحسبه أقل مما توقعه الجميع، وهذا بالضبط ما يجعله جديرًا بالمعرفة.</p>
+
+        <h2>الأسئلة الشائعة</h2>
+        <details class="faq-item"><summary>ما القيمة الجيدة لمتوسط الوقت بين الأعطال؟</summary><p>لا يوجد رقم عام يصلح للجميع. فالمؤشر يعتمد على نوع الأصل وعمره وشدة استخدامه. وأنفع معيار للمقارنة هو اتجاهك أنت للأصل نفسه، إلى جانب القيمة التي تنشرها الجهة المصنّعة إن وُجدت.</p></details>
+        <details class="faq-item"><summary>هل تدخل الصيانة المخططة ضمن وقت التشغيل؟</summary><p>لا. استبعد التوقفات المخططة مثل الصيانة المجدولة وتغيير المنتجات وأيام الإغلاق، واستبعد كذلك وقت الإصلاح. فوقت التشغيل يشمل فقط الساعات التي عمل فيها الأصل فعلًا.</p></details>
+        <details class="faq-item"><summary>ما الفرق بين متوسط الوقت بين الأعطال ومتوسط الوقت حتى العطل؟</summary><p>الأول يُستخدم للأصول القابلة للإصلاح التي تتعطل ثم تُصلح وتعود للعمل. أما الثاني فيُستخدم للقطع التي تُستبدل بعد عطلها، مثل المصابيح وأجهزة الاستشعار، ويقيس متوسط عمرها.</p></details>
+        <details class="faq-item"><summary>كم عطلًا أحتاج حتى يصبح المؤشر موثوقًا؟</summary><p>كلما زاد العدد كان أفضل. فمع عطل أو عطلين فقط قد يتذبذب الرقم كثيرًا. استخدم فترة أطول، كربع سنة أو سنة متحركة، وتعامل مع الأرقام الأولى على أنها مؤشر تقريبي.</p></details>
+
+        <p style="margin-top:32px"><a href="/ar/blog/"><span aria-hidden="true">←</span> العودة إلى المدوّنة</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid لوحة التحكم للتنفيذيين</p>
+        <h2>تابع موثوقية أصولك في مكان واحد</h2>
+        <p class="section-lead" style="margin:0 auto 26px">يتيح لك مركز القيادة من FulcrumGrid تسجيل الأعطال ومتابعة متوسط الوقت بين الأعطال وزمن الإصلاح والجاهزية لكل أصل وإسناد الإجراءات التصحيحية على لوحة يراها فريقك كله.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/ar/products/command-center/">استكشف لوحة التحكم للتنفيذيين</a>
+          <a class="btn btn-secondary" href="/ar/blog/">العودة إلى المدوّنة</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>العمود الفقري التشغيلي للفرق الحديثة.</p>
+        </div>
+        <div class="foot-col">
+          <h5>المنتجات</h5>
+          <a href="/ar/products/">كل المنتجات</a>
+          <a href="/ar/products/hr-suite/">منصة الموارد البشرية</a>
+          <a href="/ar/products/command-center/">لوحة التحكم للتنفيذيين</a>
+          <a href="/ar/products/collection/">منصة تحصيل الديون</a>
+          <a href="/ar/products/tms/">منصة العمليات اللوجستية</a>
+          <a href="/ar/products/assure/">منصة الحوكمة والامتثال</a>
+          <a href="/ar/products/close/">منصة المعايير المحاسبية والإغلاق</a>
+          <a href="/ar/products/consolidate/">منصة التوحيد المالي</a>
+          <a href="/ar/custom-apps/">تطبيقات مخصّصة</a>
+        </div>
+        <div class="foot-col">
+          <h5>الشبكة</h5>
+          <a href="/ar/features/">الميزات</a>
+          <a href="/ar/integrations/">التكاملات</a>
+          <a href="/ar/how-it-works/">كيف تعمل</a>
+          <a href="/ar/pricing/">الأسعار</a>
+          <a href="/ar/regions/">المناطق</a>
+          <a href="/ar/blog/">المدوّنة</a>
+        </div>
+        <div class="foot-col">
+          <h5>الشركة</h5>
+          <a href="/ar/about/">من نحن</a>
+          <a href="/ar/faq/">الأسئلة الشائعة</a>
+          <a href="/ar/contact/">اتصل بنا</a>
+          <a href="/ar/privacy/">الخصوصية</a>
+          <a href="https://avenlorconsulting.com/ar/" target="_blank" rel="noopener">أفنلور للاستشارات ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. جميع الحقوق محفوظة.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>

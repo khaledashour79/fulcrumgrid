@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>Was ist Mean Time Between Failures (MTBF) und wie berechnet man sie? — FulcrumGrid</title>
+  <meta name="description" content="Die MTBF zeigt, wie lange Anlagen oder Systeme zwischen zwei Ausfällen laufen. Formel, Rechenbeispiel, Bezug zu MTTR und Verfügbarkeit und Tipps zur Verbesserung." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Was ist Mean Time Between Failures (MTBF) und wie berechnet man sie?" />
+  <meta property="og:description" content="Die MTBF zeigt, wie lange Anlagen oder Systeme zwischen zwei Ausfällen laufen. Formel, Rechenbeispiel, Bezug zu MTTR und Verfügbarkeit und Tipps zur Verbesserung." />
+  <meta property="og:url" content="https://fulcrumgrid.com/de/blog/what-is-mean-time-between-failures-mtbf-and-how-do-you-calculate-it/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-07" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Command Center — operations at a glance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Was ist Mean Time Between Failures (MTBF) und wie berechnet man sie?" />
+  <meta name="twitter:description" content="Die MTBF zeigt, wie lange Anlagen oder Systeme zwischen zwei Ausfällen laufen. Formel, Rechenbeispiel, Bezug zu MTTR und Verfügbarkeit und Tipps zur Verbesserung." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/de/blog/what-is-mean-time-between-failures-mtbf-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-mean-time-between-failures-mtbf-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-mean-time-between-failures-mtbf-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-mean-time-between-failures-mtbf-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-mean-time-between-failures-mtbf-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-mean-time-between-failures-mtbf-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-mean-time-between-failures-mtbf-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-mean-time-between-failures-mtbf-and-how-do-you-calculate-it/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-mean-time-between-failures-mtbf-and-how-do-you-calculate-it/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Was ist Mean Time Between Failures (MTBF) und wie berechnet man sie?",
+    "description": "Die MTBF zeigt, wie lange Anlagen oder Systeme zwischen zwei Ausfällen laufen. Formel, Rechenbeispiel, Bezug zu MTTR und Verfügbarkeit und Tipps zur Verbesserung.",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/de/blog/what-is-mean-time-between-failures-mtbf-and-how-do-you-calculate-it/"
+    },
+    "inLanguage": "de"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Startseite",
+        "item": "https://fulcrumgrid.com/de/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/de/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "MTBF-Leitfaden",
+        "item": "https://fulcrumgrid.com/de/blog/what-is-mean-time-between-failures-mtbf-and-how-do-you-calculate-it/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Was ist ein guter MTBF-Wert?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Einen allgemeingültigen Wert gibt es nicht. Die MTBF hängt von Anlagentyp, Alter und Auslastung ab. Der beste Vergleichsmaßstab ist Ihr eigener Verlauf für dieselbe Anlage, ergänzt um die Herstellerangabe, falls vorhanden."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Gehört geplante Wartung zur Betriebszeit?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nein. Ziehen Sie geplante Stillstände wie Wartung, Umrüstungen und Schließtage ab, ebenso die Reparaturzeit. Zur Betriebszeit zählen nur die Stunden, in denen die Anlage tatsächlich lief."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Was ist der Unterschied zwischen MTBF und MTTF?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Die MTBF gilt für reparierbare Anlagen, die ausfallen, repariert werden und weiterlaufen. Die MTTF gilt für Teile, die nach einem Ausfall ersetzt werden, etwa Leuchtmittel oder Sensoren, und misst deren mittlere Lebensdauer."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Wie viele Ausfälle braucht man für eine belastbare MTBF?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Je mehr, desto besser. Bei nur ein oder zwei Ausfällen schwankt der Wert stark. Nutzen Sie einen längeren Zeitraum wie ein Quartal oder ein rollierendes Jahr und behandeln Sie erste Werte als grobe Orientierung."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/de/" aria-label="FulcrumGrid Startseite">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/de/products/">Produkte</a>
+        <a href="/de/features/">Grid</a>
+        <a href="/de/pricing/">Preise</a>
+        <a href="/de/regions/">Regionen</a>
+        <a href="/de/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/de/contact/">Kontakt</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Sprache">DE ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" class="active" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" hreflang="es" lang="es">Español</a>
+            <a href="/it/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/de/contact/">Demo anfragen</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/de/">Startseite</a> / <a href="/de/blog/">Blog</a> / MTBF-Leitfaden</p>
+        <span class="tag tag-accent">Betrieb</span>
+        <h1>Was ist Mean Time Between Failures (MTBF) und wie berechnet man sie?</h1>
+        <p class="hero-intro">Die MTBF zeigt, wie lange Anlagen oder Systeme zwischen zwei Ausfällen laufen. Formel, Rechenbeispiel, Bezug zu MTTR und Verfügbarkeit und Tipps zur Verbesserung.</p>
+        <p class="mono"><time datetime="2026-12-07">7. Dezember 2026</time> · 6 Min. Lesezeit</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>Jedes Unternehmen hat etwas, das nicht stillstehen darf: eine Verpackungsmaschine, einen Lieferwagen, ein Kühlhaus oder den Server, auf dem der Onlineshop läuft. Fällt es aus, fragt man zuerst, wie lange die Reparatur dauert. Die weniger offensichtliche, oft aber wichtigere Frage lautet: Wie oft fällt es überhaupt aus? Die Mean Time Between Failures, kurz MTBF, beantwortet genau das mit einer einzigen Zahl, die Sie Monat für Monat verfolgen können.</p><h2>Was ist die MTBF?</h2><p>Die MTBF ist die durchschnittliche Zeit, die eine reparierbare Anlage zwischen zwei ungeplanten Ausfällen läuft. Je höher die MTBF, desto zuverlässiger die Anlage: Sie arbeitet länger, bevor etwas schiefgeht. Gemessen wird meist in Betriebsstunden, aber auch Zyklen, Kilometer oder Tage sind möglich, solange Sie konsequent bei einer Einheit bleiben.</p><h2>Wie berechnet man die MTBF?</h2><p>Die Formel lautet:</p><p><strong>MTBF = gesamte Betriebszeit ÷ Anzahl der Ausfälle</strong></p><p>Ein Rechenbeispiel: Eine Verpackungslinie soll im Quartal an 66 Arbeitstagen je 16 Stunden laufen, also 1.056 geplante Stunden. In diesem Zeitraum gab es 36 Stunden geplante Wartung und Umrüstung, und die Linie stand 20 Stunden still, um 5 Ausfälle zu reparieren.</p><ul><li>Betriebszeit: 1.056 − 36 − 20 = 1.000 Stunden</li><li>Ausfälle: 5</li><li><strong>MTBF: 1.000 ÷ 5 = 200 Stunden</strong></li></ul><p>Anders gesagt: Die Linie läuft im Schnitt etwa 200 Stunden, also rund zweieinhalb Produktionswochen, zwischen zwei Ausfällen.</p><h2>Was zählt als Ausfall und was als Betriebszeit?</h2><p>Die meisten Diskussionen über die MTBF sind eigentlich Diskussionen über Definitionen. Legen Sie diese fest, bevor Sie zählen.</p><ul><li><strong>Ein Ausfall</strong> ist jedes ungeplante Ereignis, das die Anlage an ihrer Aufgabe hindert oder sie unter einen vereinbarten Standard drückt. Ein Stau, der in dreißig Sekunden behoben ist, zählt vielleicht nicht; ein Stillstand, für den ein Techniker kommen muss, fast sicher schon. Halten Sie die Schwelle schriftlich fest.</li><li><strong>Betriebszeit</strong> ist die Zeit, in der die Anlage laufen sollte und tatsächlich lief. Ziehen Sie geplante Stillstände wie Wartung, Umrüstungen, Wochenenden und Feiertage ab, ebenso die Reparaturzeit selbst. Wer Leerlaufzeiten mitzählt, bläht die MTBF auf und lässt die Anlage zuverlässiger wirken, als sie ist.</li></ul><h2>Worin unterscheiden sich MTBF, MTTR und MTTF?</h2><ul><li><strong>MTTR (mittlere Reparaturzeit)</strong> misst, wie lange es im Schnitt dauert, eine ausgefallene Anlage wieder zum Laufen zu bringen. Die MTBF sagt, wie oft Sie ausfallen; die MTTR sagt, wie lange jeder Ausfall schmerzt.</li><li><strong>MTTF (mittlere Zeit bis zum Ausfall)</strong> gilt für Teile, die ersetzt statt repariert werden, etwa Leuchtmittel, Riemen oder Sensoren. Sie beschreibt die durchschnittliche Lebensdauer bis zum einzigen Ausfall.</li></ul><p>Aus MTBF und MTTR ergibt sich die Verfügbarkeit, also der Anteil der Zeit, in der die Anlage einsatzbereit ist:</p><p><strong>Verfügbarkeit = MTBF ÷ (MTBF + MTTR)</strong></p><p>Im Beispiel beträgt die MTTR 20 Stunden ÷ 5 Reparaturen = 4 Stunden, die Verfügbarkeit also 200 ÷ (200 + 4) ≈ 98 %. Sie lässt sich auf zwei Wegen steigern: seltener ausfallen oder schneller wieder anlaufen.</p><h2>Gilt die MTBF nur für Maschinen?</h2><p>Nein. Alles, was läuft, ausfällt und repariert wird, kann eine MTBF haben. IT-Teams nutzen sie für Server, Netzwerke und Anwendungen. Fuhrparkverantwortliche wenden sie auf Fahrzeuge an, gemessen pro Kilometer oder Einsatztag. Dienstleister können sie sogar auf Prozesse übertragen, etwa auf die durchschnittliche Zahl der Tage zwischen fehlerhaften Lohnabrechnungen oder Ausfällen des Buchungssystems. Die Logik bleibt gleich: Ausfall definieren, Laufzeit messen, teilen.</p><h2>Welche Fehler passieren bei der MTBF am häufigsten?</h2><ul><li><strong>Zu kleine Stichproben.</strong> Zwei Ausfälle in einem Monat sagen kaum etwas aus. Nutzen Sie einen längeren Zeitraum, etwa ein Quartal oder rollierende zwölf Monate, bevor Sie Schlüsse ziehen.</li><li><strong>Unterschiedliche Anlagen vermischen.</strong> Wer einen neuen Gabelstapler mit einem fünfzehn Jahre alten mittelt, verdeckt das Problem. Berechnen Sie die MTBF pro Anlage oder pro Gruppe gleichartiger Anlagen.</li><li><strong>Die MTBF als garantierte Lebensdauer verstehen.</strong> Eine MTBF von 200 Stunden heißt nicht, dass der nächste Ausfall genau bei Stunde 200 kommt. Sie ist ein Durchschnitt; Ausfälle können viel früher oder später eintreten.</li><li><strong>Dasselbe Problem doppelt zählen.</strong> Fällt eine Maschine aus, läuft wieder an und fällt Minuten später aus demselben Grund erneut aus, legen Sie fest, ob das ein oder zwei Ausfälle sind, und bleiben Sie bei dieser Regel.</li></ul><h2>Wie lässt sich die MTBF verbessern?</h2><ul><li><strong>Vorbeugende Instandhaltung.</strong> Schmieren, Inspektionen und planmäßiger Teiletausch erkennen Verschleiß, bevor er zum Ausfall wird.</li><li><strong>Ursachenanalyse.</strong> Fragen Sie bei jedem Ausfall, warum er passiert ist, nicht nur, wie man ihn behebt. Wiederkehrende Ausfälle mit derselben Ursache bringen die schnellsten Erfolge.</li><li><strong>Kritische Ersatzteile.</strong> Teile, die am häufigsten versagen, auf Lager zu haben, senkt die Ausfälle nicht direkt, ermöglicht aber den vorausschauenden Austausch verschlissener Teile.</li><li><strong>Bedienerschulung.</strong> Viele Ausfälle beginnen mit Fehlbedienung, Überlastung oder ausgelassenen Tageskontrollen. Geschulte Bediener erkennen Warnsignale früh.</li><li><strong>Bessere Anschaffungen.</strong> Steht ein Ersatz an, vergleichen Sie die Optionen anhand Ihrer MTBF-Historie.</li></ul><h2>Wie erfasst und berichtet man die MTBF?</h2><p>Protokollieren Sie jeden Ausfall mit Anlage, Datum, Beginn und Ende des Stillstands und einer kurzen Ursachenbeschreibung. Aus diesem Protokoll berechnen Sie MTBF, MTTR und Verfügbarkeit gemeinsam. Berichten Sie monatlich je kritischer Anlage, zeigen Sie den Verlauf über mindestens sechs Monate und listen Sie die häufigsten Ausfallursachen neben der Kennzahl auf, damit aus Zahlen Maßnahmen werden.</p><p>Wenn Sie Ihre Abläufe bereits in FulcrumGrid Command Center steuern, können Sie Ausfälle als Aufgaben erfassen und MTBF, MTTR und Verfügbarkeit je Anlage auf einem Dashboard zeigen, das Ihr Team gemeinsam durchgeht.</p><p>Fangen Sie klein an: Wählen Sie Ihre drei kritischsten Anlagen, legen Sie fest, was als Ausfall zählt, und erfassen Sie einen Monat lang jeden Stillstand. Die erste echte Zahl ist meist niedriger als erwartet, und genau deshalb lohnt es sich, sie zu kennen.</p>
+
+        <h2>Häufige Fragen</h2>
+        <details class="faq-item"><summary>Was ist ein guter MTBF-Wert?</summary><p>Einen allgemeingültigen Wert gibt es nicht. Die MTBF hängt von Anlagentyp, Alter und Auslastung ab. Der beste Vergleichsmaßstab ist Ihr eigener Verlauf für dieselbe Anlage, ergänzt um die Herstellerangabe, falls vorhanden.</p></details>
+        <details class="faq-item"><summary>Gehört geplante Wartung zur Betriebszeit?</summary><p>Nein. Ziehen Sie geplante Stillstände wie Wartung, Umrüstungen und Schließtage ab, ebenso die Reparaturzeit. Zur Betriebszeit zählen nur die Stunden, in denen die Anlage tatsächlich lief.</p></details>
+        <details class="faq-item"><summary>Was ist der Unterschied zwischen MTBF und MTTF?</summary><p>Die MTBF gilt für reparierbare Anlagen, die ausfallen, repariert werden und weiterlaufen. Die MTTF gilt für Teile, die nach einem Ausfall ersetzt werden, etwa Leuchtmittel oder Sensoren, und misst deren mittlere Lebensdauer.</p></details>
+        <details class="faq-item"><summary>Wie viele Ausfälle braucht man für eine belastbare MTBF?</summary><p>Je mehr, desto besser. Bei nur ein oder zwei Ausfällen schwankt der Wert stark. Nutzen Sie einen längeren Zeitraum wie ein Quartal oder ein rollierendes Jahr und behandeln Sie erste Werte als grobe Orientierung.</p></details>
+
+        <p style="margin-top:32px"><a href="/de/blog/"><span aria-hidden="true">←</span> Zurück zum Blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Command Center</p>
+        <h2>Anlagenzuverlässigkeit an einem Ort verfolgen</h2>
+        <p class="section-lead" style="margin:0 auto 26px">Mit FulcrumGrid Command Center erfassen Sie Ausfälle, verfolgen MTBF, MTTR und Verfügbarkeit je Anlage und vergeben Folgemaßnahmen auf einem Dashboard für das ganze Team.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/de/products/command-center/">Entdecken Command Center</a>
+          <a class="btn btn-secondary" href="/de/blog/">Zurück zum Blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>Das operative Rückgrat für moderne Teams.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Produkte</h5>
+          <a href="/de/products/">Alle Produkte</a>
+          <a href="/de/products/hr-suite/">HR Suite</a>
+          <a href="/de/products/command-center/">Command Center</a>
+          <a href="/de/products/collection/">Collection</a>
+          <a href="/de/products/tms/">TMS</a>
+          <a href="/de/products/assure/">Assure</a>
+          <a href="/de/products/close/">Close</a>
+          <a href="/de/products/consolidate/">Consolidate</a>
+          <a href="/de/custom-apps/">Individuelle Apps</a>
+        </div>
+        <div class="foot-col">
+          <h5>Grid</h5>
+          <a href="/de/features/">Funktionen</a>
+          <a href="/de/integrations/">Integrationen</a>
+          <a href="/de/how-it-works/">So funktioniert's</a>
+          <a href="/de/pricing/">Preise</a>
+          <a href="/de/regions/">Regionen</a>
+          <a href="/de/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Unternehmen</h5>
+          <a href="/de/about/">Über uns</a>
+          <a href="/de/faq/">FAQ</a>
+          <a href="/de/contact/">Kontakt</a>
+          <a href="/de/privacy/">Datenschutz</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Alle Rechte vorbehalten.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>
