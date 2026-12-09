@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>Wat zijn voorlopende en achterlopende indicatoren en hoe gebruik je ze? — FulcrumGrid</title>
+  <meta name="description" content="Achterlopende indicatoren tonen resultaten, voorlopende waarschuwen je vroeg. Lees het verschil, voorbeelden uit de operatie en hoe je ze kiest, test en bespreekt." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Wat zijn voorlopende en achterlopende indicatoren en hoe gebruik je ze?" />
+  <meta property="og:description" content="Achterlopende indicatoren tonen resultaten, voorlopende waarschuwen je vroeg. Lees het verschil, voorbeelden uit de operatie en hoe je ze kiest, test en bespreekt." />
+  <meta property="og:url" content="https://fulcrumgrid.com/nl/blog/what-are-leading-and-lagging-indicators-and-how-do-you-use-them/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="nl_NL" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="article:published_time" content="2026-12-09" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Command Center — operations at a glance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Wat zijn voorlopende en achterlopende indicatoren en hoe gebruik je ze?" />
+  <meta name="twitter:description" content="Achterlopende indicatoren tonen resultaten, voorlopende waarschuwen je vroeg. Lees het verschil, voorbeelden uit de operatie en hoe je ze kiest, test en bespreekt." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/nl/blog/what-are-leading-and-lagging-indicators-and-how-do-you-use-them/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-are-leading-and-lagging-indicators-and-how-do-you-use-them/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-are-leading-and-lagging-indicators-and-how-do-you-use-them/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-are-leading-and-lagging-indicators-and-how-do-you-use-them/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-are-leading-and-lagging-indicators-and-how-do-you-use-them/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-are-leading-and-lagging-indicators-and-how-do-you-use-them/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-are-leading-and-lagging-indicators-and-how-do-you-use-them/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-are-leading-and-lagging-indicators-and-how-do-you-use-them/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-are-leading-and-lagging-indicators-and-how-do-you-use-them/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Wat zijn voorlopende en achterlopende indicatoren en hoe gebruik je ze?",
+    "description": "Achterlopende indicatoren tonen resultaten, voorlopende waarschuwen je vroeg. Lees het verschil, voorbeelden uit de operatie en hoe je ze kiest, test en bespreekt.",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/nl/blog/what-are-leading-and-lagging-indicators-and-how-do-you-use-them/"
+    },
+    "inLanguage": "nl"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://fulcrumgrid.com/nl/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/nl/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Voorlopend vs. achterlopend",
+        "item": "https://fulcrumgrid.com/nl/blog/what-are-leading-and-lagging-indicators-and-how-do-you-use-them/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Wat is het verschil tussen een voorlopende en een achterlopende indicator?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Een achterlopende indicator meet een uitkomst nadat die heeft plaatsgevonden, zoals tijdige levering of klantverloop. Een voorlopende indicator meet iets dat eerder gebeurt en die uitkomst meestal voorspelt, zoals de ouderdom van de orderachterstand of de reactietijd op tickets."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Hoeveel voorlopende indicatoren moet je volgen?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Houd het bij twee of drie voorlopende indicatoren per belangrijke uitkomst. Een kleine set krijgt echte aandacht; een lange lijst wordt genegeerd."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Hoe weet je of een voorlopende indicator echt werkt?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Vergelijk een paar maanden historie en houd rekening met de vertraging. Gaan veranderingen in de voorlopende indicator consequent vooraf aan veranderingen in de uitkomst, dan is hij voorspellend. Zo niet, vervang hem en controleer het verband elk kwartaal opnieuw."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kan een meetwaarde tegelijk voorlopend en achterlopend zijn?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ja. De ouderdom van de achterstand is een achterlopend resultaat van plannings- en personeelsbeslissingen, maar een voorlopende indicator voor tijdige levering. Het hangt af van de uitkomst die je wilt voorspellen."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/nl/" aria-label="FulcrumGrid home">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/nl/products/">Producten</a>
+        <a href="/nl/features/">Grid</a>
+        <a href="/nl/pricing/">Prijzen</a>
+        <a href="/nl/regions/">Regio's</a>
+        <a href="/nl/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/nl/contact/">Contact</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Taal">NL ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" hreflang="es" lang="es">Español</a>
+            <a href="/it/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" class="active" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/nl/contact/">Vraag een demo aan</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/nl/">Home</a> / <a href="/nl/blog/">Blog</a> / Voorlopend vs. achterlopend</p>
+        <span class="tag tag-accent">Operaties</span>
+        <h1>Wat zijn voorlopende en achterlopende indicatoren en hoe gebruik je ze?</h1>
+        <p class="hero-intro">Achterlopende indicatoren tonen resultaten, voorlopende waarschuwen je vroeg. Lees het verschil, voorbeelden uit de operatie en hoe je ze kiest, test en bespreekt.</p>
+        <p class="mono"><time datetime="2026-12-09">9 december 2026</time> · 6 min lezen</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>De meeste dashboards in het mkb staan vol cijfers over vorige maand: omzet, geleverde orders, ontvangen klachten, geregistreerde ongevallen. Nuttig, maar als ze bewegen is de schade al geleden. Met voorlopende en achterlopende indicatoren koppel je die resultaten aan vroege waarschuwingssignalen, zodat je kunt ingrijpen zolang de uitkomst nog te veranderen is.</p><h2>Wat is een achterlopende indicator?</h2><p>Een achterlopende indicator meet een uitkomst nadat die heeft plaatsgevonden. Leverbetrouwbaarheid, klantverloop, maandomzet, verzuimongevallen en marge zijn allemaal achterlopend. Ze zijn makkelijk te meten en lastig te betwisten, en daarom volgt elk bedrijf ze. Hun zwakte is de timing: ze vertellen of het gelukt is, niet wat je deze week anders moet doen.</p><h2>Wat is een voorlopende indicator?</h2><p>Een voorlopende indicator meet iets dat <strong>vóór</strong> de uitkomst gebeurt en die meestal voorspelt. Vaak is het een activiteit of situatie die je vandaag kunt beïnvloeden. Beweegt hij de verkeerde kant op, dan volgt de uitkomst waarschijnlijk een paar dagen of weken later, tenzij je ingrijpt.</p><h2>Hoe zien voorlopende en achterlopende paren eruit in de operatie?</h2><ul><li><strong>Tijdige levering (achterlopend) en ouderdom van de orderachterstand (voorlopend).</strong> Als de oudste openstaande orders steeds ouder worden, komen er late leveringen aan.</li><li><strong>Klantverloop (achterlopend) en reactietijd op tickets (voorlopend).</strong> Tragere eerste reacties en meer heropende tickets zie je meestal vóór de opzeggingen.</li><li><strong>Arbeidsongevallen (achterlopend) en meldingen van bijna-ongevallen (voorlopend).</strong> Meer bijna-ongevallen, of een plotselinge daling in meldingen, wijst op risico voordat iemand gewond raakt.</li><li><strong>Omzet (achterlopend) en gekwalificeerde pijplijn (voorlopend).</strong> Een dunne pijplijn dit kwartaal betekent dunne omzet volgend kwartaal.</li></ul><h2>Waarom werken dashboards met alleen achterlopende indicatoren niet?</h2><p>Een dashboard met uitsluitend achterlopende indicatoren maakt van elk overleg een nabespreking. Het team legt uit wat er misging, belooft beterschap en wacht nog een maand om te zien of het werkte. Je kunt niet sturen met alleen een achteruitkijkspiegel. Achterlopende cijfers verbergen bovendien de oorzaak: een vertragingspercentage van 12% zegt niet of het probleem bij inkoop, planning of één overbelaste collega ligt. Voorlopende indicatoren wijzen je naar het deel van het proces dat aandacht nodig heeft.</p><h2>Hoe vind je goede voorlopende indicatoren?</h2><h3>Redeneer terug vanaf de uitkomst</h3><p>Begin bij de uitkomst die ertoe doet en vraag: <strong>wat gebeurt er meestal voordat dit misgaat?</strong> Loop de laatste mislukkingen na. Aan late zendingen gingen misschien voorraadtekorten vooraf, werk dat op goedkeuring wachtte of taken zonder eigenaar. Elk daarvan is een kandidaat-indicator.</p><h3>Kies wat je kunt beïnvloeden</h3><p>Een goede voorlopende indicator is iets wat het team deze week kan veranderen: achterstallige taken, geblokkeerd werk, openstaande veiligheidsacties, offertes zonder opvolging. Het weer of de markt kunnen resultaten voorspellen, maar het zijn geen knoppen waaraan je kunt draaien.</p><h3>Test of hij echt voorspelt</h3><p>Een kandidaat is een hypothese tot de data hem ondersteunen. Haal een paar maanden historie op en zet de voorlopende indicator af tegen de uitkomst, met een redelijke vertraging ertussen. Steeg de ouderdom van de achterstand telkens twee weken vóór een dip in tijdige levering, dan heb je een signaal. Bewegen de lijnen los van elkaar, schrap hem dan en probeer de volgende. Controleer het verband elk kwartaal opnieuw, want processen veranderen.</p><h2>Hoe zet je voorlopende indicatoren aan het werk?</h2><ul><li><strong>Houd de set klein.</strong> Twee of drie voorlopende indicatoren per uitkomst zijn ruim voldoende. Bij tien signalen krijgt geen enkel signaal aandacht.</li><li><strong>Stel drempels vast.</strong> Spreek vooraf af wat groen, oranje en rood betekent, bijvoorbeeld een achterstand jonger dan vijf dagen, vijf tot acht dagen, ouder dan acht dagen.</li><li><strong>Wijs een eigenaar aan.</strong> Elke indicator heeft één persoon nodig die hem volgt en actie onderneemt als een drempel wordt overschreden.</li><li><strong>Bespreek ze wekelijks.</strong> Voorlopende indicatoren helpen alleen als je er vaak genoeg naar kijkt om te kunnen handelen. Een korte wekelijkse review die met de rode waarden begint, werkt beter dan een lang maandoverleg.</li><li><strong>Spreek de reactie af.</strong> Leg vast wat er bij rood gebeurt: werk herverdelen, een blokkade escaleren, een extra dienst inplannen. Een drempel zonder actie is alleen versiering.</li></ul><p>Het helpt om die signalen bij elkaar te zien. In FulcrumGrid Command Center staan bijvoorbeeld achterstallige taken, geblokkeerd werk en verouderende items in één overzicht, zodat de weekreview begint bij vroege waarschuwingen in plaats van bij de totalen van vorige maand.</p><h2>Welke valkuilen moet je vermijden?</h2><ul><li><strong>Cijfers manipuleren.</strong> Wordt een voorlopende indicator een doel, dan verbeteren mensen soms het getal zonder het werk te verbeteren, zoals tickets te vroeg sluiten om de reactietijd te verlagen. Koppel hem aan een kwaliteitscheck en houd ook de uitkomst in de gaten.</li><li><strong>IJdelheidsmetrics.</strong> Tellers die alleen maar stijgen, zoals het totaal aantal afgeronde taken, voelen goed maar voorspellen weinig. Vraag je af of een verandering in het getal een beslissing zou veranderen.</li><li><strong>De achterlopende indicator loslaten.</strong> Voorlopende indicatoren zijn voorspellingen; de uitkomst blijft het scorebord. Houd beide aan en controleer of het verband blijft bestaan.</li><li><strong>Meten wat makkelijk is in plaats van wat telt.</strong> Data die eenvoudig te verzamelen zijn, zijn niet automatisch voorspellend.</li></ul><p>Begin met één uitkomst die pijn doet als hij wegzakt. Zoek twee signalen die eraan voorafgaan, test ze op een paar maanden historie, geef elk een eigenaar en een drempel en bespreek ze elke week. Binnen een kwartaal besteden je overleggen minder tijd aan het verklaren van het verleden en meer aan het veranderen van de toekomst.</p>
+
+        <h2>Veelgestelde vragen</h2>
+        <details class="faq-item"><summary>Wat is het verschil tussen een voorlopende en een achterlopende indicator?</summary><p>Een achterlopende indicator meet een uitkomst nadat die heeft plaatsgevonden, zoals tijdige levering of klantverloop. Een voorlopende indicator meet iets dat eerder gebeurt en die uitkomst meestal voorspelt, zoals de ouderdom van de orderachterstand of de reactietijd op tickets.</p></details>
+        <details class="faq-item"><summary>Hoeveel voorlopende indicatoren moet je volgen?</summary><p>Houd het bij twee of drie voorlopende indicatoren per belangrijke uitkomst. Een kleine set krijgt echte aandacht; een lange lijst wordt genegeerd.</p></details>
+        <details class="faq-item"><summary>Hoe weet je of een voorlopende indicator echt werkt?</summary><p>Vergelijk een paar maanden historie en houd rekening met de vertraging. Gaan veranderingen in de voorlopende indicator consequent vooraf aan veranderingen in de uitkomst, dan is hij voorspellend. Zo niet, vervang hem en controleer het verband elk kwartaal opnieuw.</p></details>
+        <details class="faq-item"><summary>Kan een meetwaarde tegelijk voorlopend en achterlopend zijn?</summary><p>Ja. De ouderdom van de achterstand is een achterlopend resultaat van plannings- en personeelsbeslissingen, maar een voorlopende indicator voor tijdige levering. Het hangt af van de uitkomst die je wilt voorspellen.</p></details>
+
+        <p style="margin-top:32px"><a href="/nl/blog/"><span aria-hidden="true">←</span> Terug naar de blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Command Center</p>
+        <h2>Zie problemen aankomen voordat ze in de resultaten staan</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Command Center toont achterstallige taken, geblokkeerd werk en verouderende items in één overzicht, zodat je team elke week op vroege signalen kan handelen.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/nl/products/command-center/">Ontdek Command Center</a>
+          <a class="btn btn-secondary" href="/nl/blog/">Terug naar de blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>De operationele ruggengraat voor moderne teams.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Producten</h5>
+          <a href="/nl/products/">Alle producten</a>
+          <a href="/nl/products/hr-suite/">HR Suite</a>
+          <a href="/nl/products/command-center/">Command Center</a>
+          <a href="/nl/products/collection/">Collection</a>
+          <a href="/nl/products/tms/">TMS</a>
+          <a href="/nl/products/assure/">Assure</a>
+          <a href="/nl/products/close/">Close</a>
+          <a href="/nl/products/consolidate/">Consolidate</a>
+          <a href="/nl/custom-apps/">Apps op maat</a>
+        </div>
+        <div class="foot-col">
+          <h5>Grid</h5>
+          <a href="/nl/features/">Functies</a>
+          <a href="/nl/integrations/">Integraties</a>
+          <a href="/nl/how-it-works/">Hoe het werkt</a>
+          <a href="/nl/pricing/">Prijzen</a>
+          <a href="/nl/regions/">Regio's</a>
+          <a href="/nl/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Bedrijf</h5>
+          <a href="/nl/about/">Over ons</a>
+          <a href="/nl/faq/">FAQ</a>
+          <a href="/nl/contact/">Contact</a>
+          <a href="/nl/privacy/">Privacy</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Alle rechten voorbehouden.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>
