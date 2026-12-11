@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>Wie holt man fehlgeschlagene Kartenzahlungen im Abo zurück? — FulcrumGrid</title>
+  <meta name="description" content="Fehlgeschlagene Kartenzahlungen kosten Abo-Umsatz. So unterscheiden Sie Soft und Hard Declines, timen Wiederholungen klug und holen Zahlungen zurück." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Wie holt man fehlgeschlagene Kartenzahlungen im Abo zurück?" />
+  <meta property="og:description" content="Fehlgeschlagene Kartenzahlungen kosten Abo-Umsatz. So unterscheiden Sie Soft und Hard Declines, timen Wiederholungen klug und holen Zahlungen zurück." />
+  <meta property="og:url" content="https://fulcrumgrid.com/de/blog/how-to-recover-failed-card-payments-on-recurring-billing/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-11" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-collection.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Collection — receivables and payments" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Wie holt man fehlgeschlagene Kartenzahlungen im Abo zurück?" />
+  <meta name="twitter:description" content="Fehlgeschlagene Kartenzahlungen kosten Abo-Umsatz. So unterscheiden Sie Soft und Hard Declines, timen Wiederholungen klug und holen Zahlungen zurück." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-collection.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/de/blog/how-to-recover-failed-card-payments-on-recurring-billing/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/how-to-recover-failed-card-payments-on-recurring-billing/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/how-to-recover-failed-card-payments-on-recurring-billing/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/how-to-recover-failed-card-payments-on-recurring-billing/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/how-to-recover-failed-card-payments-on-recurring-billing/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/how-to-recover-failed-card-payments-on-recurring-billing/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/how-to-recover-failed-card-payments-on-recurring-billing/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/how-to-recover-failed-card-payments-on-recurring-billing/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/how-to-recover-failed-card-payments-on-recurring-billing/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Wie holt man fehlgeschlagene Kartenzahlungen im Abo zurück?",
+    "description": "Fehlgeschlagene Kartenzahlungen kosten Abo-Umsatz. So unterscheiden Sie Soft und Hard Declines, timen Wiederholungen klug und holen Zahlungen zurück.",
+    "datePublished": "2026-12-11",
+    "dateModified": "2026-12-11",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-collection.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/de/blog/how-to-recover-failed-card-payments-on-recurring-billing/"
+    },
+    "inLanguage": "de"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Startseite",
+        "item": "https://fulcrumgrid.com/de/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/de/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Zahlungsausfälle retten",
+        "item": "https://fulcrumgrid.com/de/blog/how-to-recover-failed-card-payments-on-recurring-billing/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Was ist unfreiwillige Abwanderung?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Unfreiwillige Abwanderung bedeutet, dass ein Abonnent verloren geht, weil eine Zahlung scheitert, nicht weil er kündigen wollte. Abgelaufene Karten und fehlende Deckung sind die häufigsten Ursachen."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Sollte man einen Hard Decline erneut versuchen?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nein. Bei einer verlorenen, gestohlenen oder gesperrten Karte bringt ein neuer Versuch nichts. Bitten Sie den Kunden stattdessen um ein neues Zahlungsmittel."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Wie oft sollte man eine fehlgeschlagene Kartenzahlung wiederholen?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Bei Soft Declines sind drei bis vier Versuche über zwei bis drei Wochen üblich, abgestimmt auf typische Zahltage statt an aufeinanderfolgenden Tagen."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Was ist eine gute Wiederherstellungsquote?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Das hängt von Markt und Kundschaft ab, doch ein gut aufgesetzter Prozess aus Card Updater, intelligenten Wiederholungen und klaren Erinnerungen holt oft deutlich mehr als die Hälfte der fehlgeschlagenen Zahlungen zurück."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/de/" aria-label="FulcrumGrid Startseite">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/de/products/">Produkte</a>
+        <a href="/de/features/">Grid</a>
+        <a href="/de/pricing/">Preise</a>
+        <a href="/de/regions/">Regionen</a>
+        <a href="/de/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/de/contact/">Kontakt</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Sprache">DE ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" class="active" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" hreflang="es" lang="es">Español</a>
+            <a href="/it/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/de/contact/">Demo anfragen</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/de/">Startseite</a> / <a href="/de/blog/">Blog</a> / Zahlungsausfälle retten</p>
+        <span class="tag tag-accent">Collection</span>
+        <h1>Wie holt man fehlgeschlagene Kartenzahlungen im Abo zurück?</h1>
+        <p class="hero-intro">Fehlgeschlagene Kartenzahlungen kosten Abo-Umsatz. So unterscheiden Sie Soft und Hard Declines, timen Wiederholungen klug und holen Zahlungen zurück.</p>
+        <p class="mono"><time datetime="2026-12-11">11. Dezember 2026</time> · 7 Min. Lesezeit</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>Ein Kunde schließt ein Abo ab, ist zufrieden und denkt nicht ans Kündigen. Dann läuft seine Karte ab, die Verlängerung scheitert, zwei automatische E-Mails landen in einem Ordner, den niemand liest, und einen Monat später ist das Konto gekündigt. Niemand wollte gehen. Die Zahlung ist einfach fehlgeschlagen, und nichts hat sie gerettet. Das ist <strong>unfreiwillige Abwanderung</strong>, die in vielen Abo-Unternehmen auf 20 bis 40 Prozent aller verlorenen Kunden geschätzt wird. Der Großteil davon lässt sich zurückholen.</p><h2>Warum scheitern wiederkehrende Kartenzahlungen?</h2><p>Die meisten Fehlschläge haben nichts mit mangelnder Zahlungsbereitschaft zu tun. Typische Ursachen sind:</p><ul><li><strong>Abgelaufene Karten</strong>, mit Abstand der häufigste Grund, vor allem bei Jahresverträgen.</li><li><strong>Fehlende Deckung</strong> am Tag der Belastung, oft nur vorübergehend.</li><li><strong>Ersetzte Karten</strong> nach Verlust, Diebstahl oder einem routinemäßigen Austausch durch die Bank.</li><li><strong>Betrugsfilter</strong> der kartenausgebenden Bank, die eine ungewohnte oder ungewöhnlich hohe Belastung blockieren.</li><li><strong>Technische Fehler</strong> wie ein Timeout beim Zahlungsdienstleister oder ein Netzwerkausfall.</li></ul><h2>Was ist der Unterschied zwischen Soft und Hard Decline?</h2><p>Jede abgelehnte Zahlung kommt mit einem Ablehnungscode der ausgebenden Bank zurück, und genau dieser Code sollte bestimmen, was als Nächstes passiert.</p><ul><li><strong>Soft Declines</strong> sind vorübergehend: fehlende Deckung, eine allgemeine Ablehnung ohne Angabe von Gründen, ein erreichtes Limit oder ein Verarbeitungsfehler. Dieselbe Karte kann später durchaus funktionieren, ein neuer Versuch lohnt sich also.</li><li><strong>Hard Declines</strong> sind endgültig: Karte als verloren oder gestohlen gemeldet, Konto geschlossen, ungültige Nummer oder abgelaufene Karte. Wiederholen hilft nicht, und ständige Versuche können Betrugswarnungen oder Netzwerkgebühren auslösen. Abhilfe schafft nur ein neues Zahlungsmittel.</li></ul><p>Der häufigste Fehler ist, alle Ausfälle gleich zu behandeln. Blinde Wiederholungen verschwenden Versuche an Hard Declines, während man Kunden, deren Konto nur kurz im Minus war, unnötig mit der Bitte um eine neue Karte behelligt.</p><h2>Wann sollten Sie eine fehlgeschlagene Zahlung erneut versuchen?</h2><p>Bei Soft Declines zählt der Zeitpunkt mehr als die Anzahl der Versuche:</p><ul><li>Technische Fehler innerhalb von 24 Stunden erneut versuchen, sie lösen sich meist schnell.</li><li>Bei fehlender Deckung die Versuche auf typische Zahltage legen, etwa den 1., den 15. oder den letzten Werktag des Monats.</li><li>Drei bis vier Versuche über zwei bis drei Wochen verteilen, statt die Karte an aufeinanderfolgenden Tagen zu belasten.</li><li>Sofort aufhören, sobald ein Hard Decline auftritt, und um eine neue Karte bitten.</li></ul><p>Intelligente Retry-Tools nutzen historische Ergebnisse nach Bank, Kartentyp und Tageszeit, um für jeden Versuch den besten Moment zu wählen. Aber selbst ein einfacher regelbasierter Plan schlägt meist den starren täglichen Versuch.</p><h2>Was ist ein Card-Updater-Service?</h2><p>Die großen Kartennetzwerke betreiben Account-Updater-Programme, die neue Kartennummern und Ablaufdaten von den ausgebenden Banken an Händler weitergeben, und die meisten Zahlungsdienstleister bieten Zugang dazu. Wird eine Karte neu ausgestellt, werden die gespeicherten Daten vor der nächsten Belastung aktualisiert: Die Zahlung geht durch, und der Kunde merkt nichts. Netzwerk-Tokens funktionieren ähnlich und verbessern zudem oft die Annahmequote. Wenn Sie keines von beiden nutzen, ist das Aktivieren häufig der schnellste Gewinn.</p><h2>Wie verhindern Sie Ausfälle, bevor sie entstehen?</h2><p>Die günstigste fehlgeschlagene Zahlung ist die, die gar nicht erst passiert. Vorbeugendes Mahnwesen bedeutet, Kunden zu kontaktieren, bevor eine Belastung voraussichtlich scheitert:</p><ul><li>Schreiben Sie Kunden 30 und 7 Tage vor Ablauf der hinterlegten Karte, mit einem Link zur Aktualisierung per Klick.</li><li>Erinnern Sie einige Tage vor einer großen Jahresverlängerung, damit die Belastung erwartet und seltener blockiert oder zurückgebucht wird.</li><li>Hinterlegen Sie ein Ersatzzahlungsmittel und weichen Sie automatisch darauf aus.</li></ul><h2>Was gehört in die E-Mail zur fehlgeschlagenen Zahlung?</h2><p>Wenn ein erneuter Versuch scheitert und der Kunde handeln muss, machen Sie es ihm so leicht wie möglich:</p><ul><li>Schreiben Sie schlicht und freundlich. Gehen Sie von einem Kartenproblem aus, nicht von Zahlungsverweigerung.</li><li>Fügen Sie einen sicheren Link ein, der direkt eine Seite zum Aktualisieren der Zahlungsdaten öffnet, ohne Passwort oder Anmeldung.</li><li>Sagen Sie klar, was wann passiert, etwa dass der Zugang vorerst weiterläuft, aber zu einem bestimmten Datum pausiert wird.</li><li>Verschicken Sie während der Kulanzfrist eine kurze Serie, ergänzt durch Hinweise in der App und bei größeren Konten eine persönliche E-Mail oder einen Anruf.</li></ul><h2>Wie lang sollte die Kulanzfrist sein?</h2><p>Den Zugang sofort beim ersten Fehlschlag zu sperren, bestraft Kunden für ein Bankproblem. Die meisten Unternehmen lassen den Dienst 7 bis 21 Tage weiterlaufen, während Wiederholungen und Erinnerungen wirken, und pausieren oder beschränken dann den Zugang, statt das Konto zu löschen. Passen Sie die Dauer an Abrechnungszyklus und Kontowert an: Ein monatlicher Self-Service-Tarif verträgt ein bis zwei Wochen, ein Jahresvertrag mit einem Geschäftskunden verdient mehr Zeit und ein persönliches Gespräch. Sobald die Zahlung eingeht, sollte die Reaktivierung sofort erfolgen.</p><h2>Welche Kennzahlen sollten Sie verfolgen?</h2><ul><li><strong>Ausfallquote</strong>: der Anteil der Verlängerungen, die beim ersten Versuch scheitern.</li><li><strong>Wiederherstellungsquote</strong>: der Anteil der fehlgeschlagenen Zahlungen, die am Ende eingehen, nach Anzahl und Betrag. Schlüsseln Sie sie nach Ablehnungscode auf, um zu sehen, welche Schritte wirken.</li><li><strong>Unfreiwillige Abwanderungsrate</strong>: durch Zahlungsausfall verlorene Kunden in Prozent der aktiven Abonnenten pro Monat.</li><li><strong>Zeit bis zur Wiederherstellung</strong>: die durchschnittliche Zahl der Tage vom ersten Fehlschlag bis zur erfolgreichen Zahlung.</li></ul><p>Prüfen Sie diese Werte monatlich. Ein plötzlicher Einbruch der Wiederherstellungsquote deutet oft auf einen Wechsel des Zahlungsdienstleisters, eine neue Betrugsregel oder Erinnerungs-E-Mails hin, die neuerdings im Spam landen.</p><h2>Ein einfacher Plan zur Rückgewinnung</h2><p>Aktivieren Sie Card Updater und Netzwerk-Tokens. Verschicken Sie Ablauferinnerungen, bevor Karten ungültig werden. Ordnen Sie jede Ablehnung als Soft oder Hard Decline ein. Wiederholen Sie Soft Declines nach einem klugen Zeitplan und bitten Sie bei Hard Declines sofort um eine neue Karte. Bieten Sie einen Aktualisierungslink per Klick und eine faire Kulanzfrist, und messen Sie die Wiederherstellung jeden Monat. Zusammen holen diese Schritte in der Regel den Großteil der fehlgeschlagenen Zahlungen zurück, Umsatz, der sonst verschwinden würde, ohne dass jemand gehen wollte.</p>
+
+        <h2>Häufige Fragen</h2>
+        <details class="faq-item"><summary>Was ist unfreiwillige Abwanderung?</summary><p>Unfreiwillige Abwanderung bedeutet, dass ein Abonnent verloren geht, weil eine Zahlung scheitert, nicht weil er kündigen wollte. Abgelaufene Karten und fehlende Deckung sind die häufigsten Ursachen.</p></details>
+        <details class="faq-item"><summary>Sollte man einen Hard Decline erneut versuchen?</summary><p>Nein. Bei einer verlorenen, gestohlenen oder gesperrten Karte bringt ein neuer Versuch nichts. Bitten Sie den Kunden stattdessen um ein neues Zahlungsmittel.</p></details>
+        <details class="faq-item"><summary>Wie oft sollte man eine fehlgeschlagene Kartenzahlung wiederholen?</summary><p>Bei Soft Declines sind drei bis vier Versuche über zwei bis drei Wochen üblich, abgestimmt auf typische Zahltage statt an aufeinanderfolgenden Tagen.</p></details>
+        <details class="faq-item"><summary>Was ist eine gute Wiederherstellungsquote?</summary><p>Das hängt von Markt und Kundschaft ab, doch ein gut aufgesetzter Prozess aus Card Updater, intelligenten Wiederholungen und klaren Erinnerungen holt oft deutlich mehr als die Hälfte der fehlgeschlagenen Zahlungen zurück.</p></details>
+
+        <p style="margin-top:32px"><a href="/de/blog/"><span aria-hidden="true">←</span> Zurück zum Blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Collection</p>
+        <h2>Verlieren Sie keine guten Kunden mehr an fehlgeschlagene Zahlungen</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Collection bündelt alle fehlgeschlagenen oder überfälligen Zahlungen in einer Ansicht und verschickt automatisch freundliche Erinnerungen mit Zahlungslink, damit Ihnen weniger Kunden aus Versehen verloren gehen.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/de/products/collection/">Entdecken Collection</a>
+          <a class="btn btn-secondary" href="/de/blog/">Zurück zum Blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>Das operative Rückgrat für moderne Teams.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Produkte</h5>
+          <a href="/de/products/">Alle Produkte</a>
+          <a href="/de/products/hr-suite/">HR Suite</a>
+          <a href="/de/products/command-center/">Command Center</a>
+          <a href="/de/products/collection/">Collection</a>
+          <a href="/de/products/tms/">TMS</a>
+          <a href="/de/products/assure/">Assure</a>
+          <a href="/de/products/close/">Close</a>
+          <a href="/de/products/consolidate/">Consolidate</a>
+          <a href="/de/custom-apps/">Individuelle Apps</a>
+        </div>
+        <div class="foot-col">
+          <h5>Grid</h5>
+          <a href="/de/features/">Funktionen</a>
+          <a href="/de/integrations/">Integrationen</a>
+          <a href="/de/how-it-works/">So funktioniert's</a>
+          <a href="/de/pricing/">Preise</a>
+          <a href="/de/regions/">Regionen</a>
+          <a href="/de/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Unternehmen</h5>
+          <a href="/de/about/">Über uns</a>
+          <a href="/de/faq/">FAQ</a>
+          <a href="/de/contact/">Kontakt</a>
+          <a href="/de/privacy/">Datenschutz</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Alle Rechte vorbehalten.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>
