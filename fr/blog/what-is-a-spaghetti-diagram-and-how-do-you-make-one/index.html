@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>Qu'est-ce qu'un diagramme spaghetti et comment le réaliser ? — FulcrumGrid</title>
+  <meta name="description" content="Un diagramme spaghetti retrace les déplacements des personnes et des matières dans un espace de travail. Apprenez à le tracer, l'analyser et réduire le gaspillage." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Qu'est-ce qu'un diagramme spaghetti et comment le réaliser ?" />
+  <meta property="og:description" content="Un diagramme spaghetti retrace les déplacements des personnes et des matières dans un espace de travail. Apprenez à le tracer, l'analyser et réduire le gaspillage." />
+  <meta property="og:url" content="https://fulcrumgrid.com/fr/blog/what-is-a-spaghetti-diagram-and-how-do-you-make-one/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-19" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Command Center — operations at a glance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Qu'est-ce qu'un diagramme spaghetti et comment le réaliser ?" />
+  <meta name="twitter:description" content="Un diagramme spaghetti retrace les déplacements des personnes et des matières dans un espace de travail. Apprenez à le tracer, l'analyser et réduire le gaspillage." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/fr/blog/what-is-a-spaghetti-diagram-and-how-do-you-make-one/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-a-spaghetti-diagram-and-how-do-you-make-one/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-a-spaghetti-diagram-and-how-do-you-make-one/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-a-spaghetti-diagram-and-how-do-you-make-one/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-a-spaghetti-diagram-and-how-do-you-make-one/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-a-spaghetti-diagram-and-how-do-you-make-one/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-a-spaghetti-diagram-and-how-do-you-make-one/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-a-spaghetti-diagram-and-how-do-you-make-one/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-a-spaghetti-diagram-and-how-do-you-make-one/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Qu'est-ce qu'un diagramme spaghetti et comment le réaliser ?",
+    "description": "Un diagramme spaghetti retrace les déplacements des personnes et des matières dans un espace de travail. Apprenez à le tracer, l'analyser et réduire le gaspillage.",
+    "datePublished": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/fr/blog/what-is-a-spaghetti-diagram-and-how-do-you-make-one/"
+    },
+    "inLanguage": "fr"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://fulcrumgrid.com/fr/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/fr/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Guide du diagramme spaghetti",
+        "item": "https://fulcrumgrid.com/fr/blog/what-is-a-spaghetti-diagram-and-how-do-you-make-one/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quelle différence entre un diagramme spaghetti et une cartographie de la chaîne de valeur ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La cartographie de la chaîne de valeur montre le flux complet d'un processus, y compris les informations, les stocks et les temps d'attente. Le diagramme spaghetti se concentre sur les déplacements physiques dans une zone donnée. Les deux outils sont complémentaires."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Combien de temps faut-il pour réaliser un diagramme spaghetti ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "L'observation prend généralement de 30 minutes à quelques heures, selon la durée d'un cycle. Observez plusieurs cycles complets pour que le schéma reflète le travail habituel et non un cas isolé."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Peut-on faire un diagramme spaghetti pour un travail de bureau ou numérique ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Au lieu d'un plan, listez les personnes, équipes et outils concernés, puis tracez une ligne à chaque fois qu'une demande ou un document passe de l'un à l'autre. Les transferts multiples, les boucles et les retours signalent le même type de gaspillage."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Le diagramme spaghetti sert-il à évaluer les collaborateurs ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Non. Il étudie le processus et l'aménagement, pas la performance individuelle. Expliquez la démarche en amont, associez l'équipe à l'analyse et concentrez-vous sur l'environnement pour faciliter le travail de tous."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/fr/" aria-label="Accueil FulcrumGrid">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/fr/products/">Produits</a>
+        <a href="/fr/features/">Grille</a>
+        <a href="/fr/pricing/">Tarifs</a>
+        <a href="/fr/regions/">Régions</a>
+        <a href="/fr/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/fr/contact/">Contact</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Langue">FR ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" class="active" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" hreflang="es" lang="es">Español</a>
+            <a href="/it/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/fr/contact/">Demander une démo</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/fr/">Accueil</a> / <a href="/fr/blog/">Blog</a> / Guide du diagramme spaghetti</p>
+        <span class="tag tag-accent">Opérations</span>
+        <h1>Qu'est-ce qu'un diagramme spaghetti et comment le réaliser ?</h1>
+        <p class="hero-intro">Un diagramme spaghetti retrace les déplacements des personnes et des matières dans un espace de travail. Apprenez à le tracer, l'analyser et réduire le gaspillage.</p>
+        <p class="mono"><time datetime="2026-12-19">19 décembre 2026</time> · 6 min de lecture</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>Demandez à quelqu'un quelle distance il parcourt pendant sa journée : la plupart sous-estiment. Tracez son trajet réel sur un plan, ligne après ligne, et le résultat ressemble souvent à une assiette de spaghettis : boucles, croisements et allers-retours interminables. C'est tout l'intérêt du diagramme spaghetti : rendre visibles les déplacements inutiles pour pouvoir agir dessus.</p><h2>Qu'est-ce qu'un diagramme spaghetti ?</h2><p>Le diagramme spaghetti (ou carte spaghetti) est un outil lean très simple qui retrace le parcours physique réel d'une personne, d'un produit ou d'un document dans un espace de travail. À chaque déplacement, on prolonge une ligne continue sur un plan. Quand le travail est fluide, la ligne est courte et nette. Quand il ne l'est pas, elle devient un véritable nœud.</p><p>Il cible deux gaspillages classiques du lean : les <strong>mouvements inutiles</strong> (marcher, se pencher ou chercher plus que nécessaire) et le <strong>transport</strong> (déplacer matières ou documents sans valeur ajoutée). Là où la cartographie de la chaîne de valeur montre le flux et les temps d'attente d'un processus complet, le diagramme spaghetti se concentre sur la géographie d'une zone.</p><h2>Que révèle un diagramme spaghetti ?</h2><ul><li><strong>Les distances.</strong> Le chemin réellement parcouru par tâche, par commande ou par poste.</li><li><strong>Les retours en arrière.</strong> Les allers-retours dus à un élément manquant ou oublié.</li><li><strong>Les croisements.</strong> Des trajets qui se coupent, source d'encombrement, d'interruptions et de risques.</li><li><strong>Les ressources partagées saturées.</strong> Une imprimante, un outil, une armoire de fournitures ou le bureau d'un responsable que tout le monde doit rejoindre.</li><li><strong>Les implantations subies.</strong> Des équipements placés là où il restait de la place, et non là où le travail en a besoin.</li></ul><h2>Quand utiliser un diagramme spaghetti ?</h2><p>Dès que les gens doivent se déplacer pour travailler et que vous soupçonnez l'aménagement de coûter du temps. Exemples typiques :</p><ul><li><strong>Entrepôts :</strong> des préparateurs qui sillonnent les allées pour une seule commande.</li><li><strong>Cuisines :</strong> des cuisiniers qui font la navette entre la chambre froide, le poste de préparation et le passe.</li><li><strong>Ateliers et usines :</strong> des opérateurs qui vont chercher outils, pièces et consignes.</li><li><strong>Cliniques et hôpitaux :</strong> des soignants qui multiplient les allers-retours pour le matériel, les médicaments et les dossiers.</li><li><strong>Bureaux :</strong> des collaborateurs qui se rendent à l'imprimante, aux archives, aux signatures et aux salles de réunion.</li></ul><p>Il fonctionne aussi pour le travail numérique. Dans un <strong>diagramme spaghetti numérique</strong>, vous listez les personnes, équipes et outils concernés, puis tracez une ligne chaque fois qu'une demande, un ticket ou un document passe de l'un à l'autre. Une demande d'achat qui transite par l'e-mail, un tableur, une messagerie et trois valideurs avant d'être traitée raconte la même histoire qu'une infirmière qui arpente tout un service.</p><h2>Comment réaliser un diagramme spaghetti, étape par étape ?</h2><h3>1. Choisir le processus et le sujet</h3><p>Retenez un processus avec un début et une fin clairs, comme la préparation d'une commande ou d'une chambre de patient. Décidez ensuite quoi suivre : une personne, un produit ou un document. Un seul sujet à la fois.</p><h3>2. Se procurer un plan</h3><p>Un croquis à peu près à l'échelle suffit. Indiquez les postes, rayonnages, portes, machines et ressources partagées, et notez les dimensions de la pièce pour estimer les distances ensuite.</p><h3>3. Expliquer la démarche à l'équipe</h3><p>Dites aux personnes concernées ce que vous faites et pourquoi. Précisez bien que vous étudiez le processus, pas la personne. Demandez à celle que vous suivez de travailler normalement et de signaler tout ce qui sort de l'ordinaire.</p><h3>4. Observer en direct et tracer chaque déplacement</h3><p>Observez le travail réel, pas sa description. À chaque mouvement, prolongez la ligne sans lever le crayon. Numérotez les arrêts et notez la raison de chaque trajet : aller chercher, chercher, attendre ou livrer.</p><h3>5. Compter distances, trajets et temps</h3><p>Comptez les trajets, estimez la distance totale à partir de l'échelle ou d'un podomètre, et relevez le temps écoulé. Observez plusieurs cycles pour saisir le schéma habituel, pas un cas isolé.</p><h3>6. Repérer les points chauds</h3><p>Entourez les zones où les lignes se concentrent, se croisent ou reviennent sur elles-mêmes. C'est là que l'amélioration commence.</p><h2>Comment analyser un diagramme spaghetti ?</h2><p>Passez le schéma en revue avec l'équipe en vous posant ces questions :</p><ul><li><strong>Croisements :</strong> où les trajets se coupent-ils, et un autre ordre ou un autre agencement l'éviterait-il ?</li><li><strong>Retours en arrière :</strong> pourquoi revient-on au même endroit ? Informations manquantes, oublis et consignes floues sont des causes fréquentes.</li><li><strong>Longs trajets vers des ressources partagées :</strong> quelles visites sont à la fois fréquentes et lointaines ? Une seule imprimante au bout du couloir peut coûter des heures chaque semaine.</li><li><strong>Nécessaire ou évitable :</strong> quels déplacements font partie du métier, et lesquels n'existent qu'à cause de l'emplacement des choses ?</li></ul><h2>Comment corriger ce que vous découvrez ?</h2><ul><li><strong>Réaménager.</strong> Déplacez équipements, postes ou bureaux pour que les étapes successives soient voisines.</li><li><strong>Stocker au point d'utilisation.</strong> Gardez outils, fournitures et formulaires là où ils servent, pas dans un magasin central éloigné.</li><li><strong>Regrouper ou réordonner les étapes.</strong> Rassemblez tout en un seul trajet et organisez le travail pour qu'il circule dans un seul sens.</li><li><strong>Appliquer les 5S.</strong> Trier, ranger et étiqueter pour que plus personne ne cherche et que le trajet raccourci perdure.</li><li><strong>Simplifier les circuits numériques.</strong> Supprimez les transferts inutiles et centralisez les demandes au lieu de les disperser entre boîtes mail et messageries.</li></ul><h2>Comment mesurer l'amélioration ?</h2><p>Tracez un nouveau diagramme après le changement, avec le même processus, le même sujet et la même méthode. Comparez distances, trajets et temps avant et après. Montrer les deux schémas côte à côte rend le gain évident, et les chiffres deviennent une référence à suivre. Renouvelez l'exercice tous les quelques mois : les aménagements dérivent et les vieilles habitudes reviennent.</p><h2>Quelles erreurs éviter ?</h2><ul><li><strong>Dessiner de mémoire</strong> au lieu d'observer le travail réel.</li><li><strong>Suivre plusieurs sujets à la fois</strong>, ce qui rend le schéma illisible.</li><li><strong>Donner aux gens l'impression d'être surveillés ou blâmés</strong>, ce qui modifie leur comportement et abîme la confiance.</li><li><strong>S'arrêter au dessin</strong> sans convenir d'actions, de responsables et d'échéances.</li></ul>
+
+        <h2>Questions fréquentes</h2>
+        <details class="faq-item"><summary>Quelle différence entre un diagramme spaghetti et une cartographie de la chaîne de valeur ?</summary><p>La cartographie de la chaîne de valeur montre le flux complet d'un processus, y compris les informations, les stocks et les temps d'attente. Le diagramme spaghetti se concentre sur les déplacements physiques dans une zone donnée. Les deux outils sont complémentaires.</p></details>
+        <details class="faq-item"><summary>Combien de temps faut-il pour réaliser un diagramme spaghetti ?</summary><p>L'observation prend généralement de 30 minutes à quelques heures, selon la durée d'un cycle. Observez plusieurs cycles complets pour que le schéma reflète le travail habituel et non un cas isolé.</p></details>
+        <details class="faq-item"><summary>Peut-on faire un diagramme spaghetti pour un travail de bureau ou numérique ?</summary><p>Oui. Au lieu d'un plan, listez les personnes, équipes et outils concernés, puis tracez une ligne à chaque fois qu'une demande ou un document passe de l'un à l'autre. Les transferts multiples, les boucles et les retours signalent le même type de gaspillage.</p></details>
+        <details class="faq-item"><summary>Le diagramme spaghetti sert-il à évaluer les collaborateurs ?</summary><p>Non. Il étudie le processus et l'aménagement, pas la performance individuelle. Expliquez la démarche en amont, associez l'équipe à l'analyse et concentrez-vous sur l'environnement pour faciliter le travail de tous.</p></details>
+
+        <p style="margin-top:32px"><a href="/fr/blog/"><span aria-hidden="true">←</span> Retour au blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Command Center</p>
+        <h2>Des trajets plus courts, des résultats durables</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Command Center réunit les actions, responsables et KPI issus de votre diagramme spaghetti dans un seul hub opérationnel, pour que les améliorations soient menées à bien et leur impact reste visible.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/fr/products/command-center/">Découvrir Command Center</a>
+          <a class="btn btn-secondary" href="/fr/blog/">Retour au blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>L'épine dorsale opérationnelle des équipes modernes.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Produits</h5>
+          <a href="/fr/products/">Tous les produits</a>
+          <a href="/fr/products/hr-suite/">HR Suite</a>
+          <a href="/fr/products/command-center/">Command Center</a>
+          <a href="/fr/products/collection/">Collection</a>
+          <a href="/fr/products/tms/">TMS</a>
+          <a href="/fr/products/assure/">Assure</a>
+          <a href="/fr/products/close/">Close</a>
+          <a href="/fr/products/consolidate/">Consolidate</a>
+          <a href="/fr/products/connect/">Connect</a>
+          <a href="/fr/custom-apps/">Applications sur mesure</a>
+        </div>
+        <div class="foot-col">
+          <h5>Grille</h5>
+          <a href="/fr/features/">Fonctionnalités</a>
+          <a href="/fr/integrations/">Intégrations</a>
+          <a href="/fr/how-it-works/">Comment ça marche</a>
+          <a href="/fr/pricing/">Tarifs</a>
+          <a href="/fr/regions/">Régions</a>
+          <a href="/fr/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Entreprise</h5>
+          <a href="/fr/about/">À propos</a>
+          <a href="/fr/faq/">FAQ</a>
+          <a href="/fr/contact/">Contact</a>
+          <a href="/fr/privacy/">Confidentialité</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Tous droits réservés.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>
