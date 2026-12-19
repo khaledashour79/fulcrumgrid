@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>¿Qué es un diagrama de espagueti y cómo se hace? — FulcrumGrid</title>
+  <meta name="description" content="Un diagrama de espagueti traza cómo se mueven personas y materiales por un espacio de trabajo. Aprende a dibujarlo, analizarlo y eliminar recorridos inútiles." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="¿Qué es un diagrama de espagueti y cómo se hace?" />
+  <meta property="og:description" content="Un diagrama de espagueti traza cómo se mueven personas y materiales por un espacio de trabajo. Aprende a dibujarlo, analizarlo y eliminar recorridos inútiles." />
+  <meta property="og:url" content="https://fulcrumgrid.com/es/blog/what-is-a-spaghetti-diagram-and-how-do-you-make-one/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-19" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Command Center — operations at a glance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="¿Qué es un diagrama de espagueti y cómo se hace?" />
+  <meta name="twitter:description" content="Un diagrama de espagueti traza cómo se mueven personas y materiales por un espacio de trabajo. Aprende a dibujarlo, analizarlo y eliminar recorridos inútiles." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/es/blog/what-is-a-spaghetti-diagram-and-how-do-you-make-one/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-a-spaghetti-diagram-and-how-do-you-make-one/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-a-spaghetti-diagram-and-how-do-you-make-one/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-a-spaghetti-diagram-and-how-do-you-make-one/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-a-spaghetti-diagram-and-how-do-you-make-one/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-a-spaghetti-diagram-and-how-do-you-make-one/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-a-spaghetti-diagram-and-how-do-you-make-one/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-a-spaghetti-diagram-and-how-do-you-make-one/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-a-spaghetti-diagram-and-how-do-you-make-one/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "¿Qué es un diagrama de espagueti y cómo se hace?",
+    "description": "Un diagrama de espagueti traza cómo se mueven personas y materiales por un espacio de trabajo. Aprende a dibujarlo, analizarlo y eliminar recorridos inútiles.",
+    "datePublished": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/es/blog/what-is-a-spaghetti-diagram-and-how-do-you-make-one/"
+    },
+    "inLanguage": "es"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Inicio",
+        "item": "https://fulcrumgrid.com/es/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/es/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Guía del diagrama de espagueti",
+        "item": "https://fulcrumgrid.com/es/blog/what-is-a-spaghetti-diagram-and-how-do-you-make-one/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿En qué se diferencia un diagrama de espagueti de un mapa de flujo de valor?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El mapa de flujo de valor muestra el flujo completo de un proceso, incluidos la información, el inventario y los tiempos de espera. El diagrama de espagueti se centra en los desplazamientos físicos dentro de una zona. Ambas herramientas se complementan."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cuánto tiempo lleva hacer un diagrama de espagueti?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La observación suele durar entre 30 minutos y unas horas, según lo que tarde un ciclo del proceso. Registra varios ciclos completos para que el diagrama refleje el trabajo habitual y no un caso aislado."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Se puede hacer un diagrama de espagueti para trabajo de oficina o digital?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. En lugar de un plano, enumera las personas, equipos y herramientas implicados y traza una línea cada vez que una solicitud o un documento pasa de uno a otro. Los traspasos múltiples, los bucles y las devoluciones señalan el mismo tipo de desperdicio."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Sirve el diagrama de espagueti para evaluar a los empleados?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Estudia el proceso y la distribución, no el rendimiento individual. Explica el propósito de antemano, implica al equipo en el análisis y céntrate en cambiar el entorno para que el trabajo sea más fácil para todos."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/es/" aria-label="Inicio de FulcrumGrid">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/es/products/">Productos</a>
+        <a href="/es/features/">Cuadrícula</a>
+        <a href="/es/pricing/">Precios</a>
+        <a href="/es/regions/">Regiones</a>
+        <a href="/es/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/es/contact/">Contacto</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Idioma">ES ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" class="active" hreflang="es" lang="es">Español</a>
+            <a href="/it/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/es/contact/">Solicitar una demo</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/es/">Inicio</a> / <a href="/es/blog/">Blog</a> / Guía del diagrama de espagueti</p>
+        <span class="tag tag-accent">Operaciones</span>
+        <h1>¿Qué es un diagrama de espagueti y cómo se hace?</h1>
+        <p class="hero-intro">Un diagrama de espagueti traza cómo se mueven personas y materiales por un espacio de trabajo. Aprende a dibujarlo, analizarlo y eliminar recorridos inútiles.</p>
+        <p class="mono"><time datetime="2026-12-19">19 de diciembre de 2026</time> · 6 min de lectura</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>Pregunta a alguien cuánto camina durante su turno y casi siempre se quedará corto. Dibuja su recorrido real sobre un plano, línea a línea, y el resultado suele parecer un plato de espaguetis: bucles, cruces y largos viajes de ida y vuelta. Esa imagen es precisamente la razón de ser del diagrama de espagueti. Hace visible el movimiento desperdiciado para que puedas actuar.</p><h2>¿Qué es un diagrama de espagueti?</h2><p>El diagrama de espagueti (también llamado mapa de espagueti) es una herramienta lean sencilla que traza el recorrido físico real de una persona, un producto o un documento a través de un espacio de trabajo. Cada vez que el sujeto se desplaza, prolongas una línea continua sobre el plano. Cuando el trabajo fluye, la línea es corta y limpia. Cuando no, se convierte en una maraña.</p><p>Ataca dos desperdicios clásicos del lean: el <strong>movimiento</strong> (caminar, estirarse o buscar más de lo que el trabajo exige) y el <strong>transporte</strong> (trasladar materiales o documentos sin aportar valor). Mientras que un mapa de flujo de valor muestra el flujo y los tiempos de espera de todo un proceso, el diagrama de espagueti se centra en la geografía de una zona concreta.</p><h2>¿Qué revela un diagrama de espagueti?</h2><ul><li><strong>Distancias.</strong> Cuánto recorren de verdad las personas o los artículos por tarea, pedido o turno.</li><li><strong>Retrocesos.</strong> Viajes de vuelta porque faltaba algo o se olvidó.</li><li><strong>Cruces.</strong> Trayectos que se cortan entre sí y generan atascos, interrupciones y riesgos de seguridad.</li><li><strong>Recursos compartidos saturados.</strong> Una impresora, una herramienta, un armario de suministros o la mesa del supervisor a la que todos tienen que ir.</li><li><strong>Distribuciones improvisadas.</strong> Equipos colocados donde había hueco, no donde los necesita el trabajo.</li></ul><h2>¿Cuándo conviene usar un diagrama de espagueti?</h2><p>Siempre que la gente tenga que desplazarse para trabajar y sospeches que la distribución está costando tiempo. Ejemplos habituales:</p><ul><li><strong>Almacenes:</strong> preparadores que cruzan pasillos una y otra vez para completar un solo pedido.</li><li><strong>Cocinas:</strong> cocineros que van y vienen entre la cámara, la zona de preparación y el pase.</li><li><strong>Talleres y fábricas:</strong> operarios que buscan herramientas, piezas e instrucciones.</li><li><strong>Clínicas y hospitales:</strong> enfermeras que recorren la planta en busca de material, medicación e historiales.</li><li><strong>Oficinas:</strong> empleados que caminan hasta la impresora, el archivo, las firmas y las salas de reuniones.</li></ul><p>También sirve para el trabajo digital. En un <strong>diagrama de espagueti digital</strong>, enumeras las personas, equipos y herramientas implicados y trazas una línea cada vez que una solicitud, un ticket o un documento salta de uno a otro. Una solicitud de compra que pasa por el correo, una hoja de cálculo, un chat y tres aprobadores antes de que alguien actúe cuenta la misma historia que una enfermera que recorre la planta de punta a punta.</p><h2>¿Cómo se hace un diagrama de espagueti paso a paso?</h2><h3>1. Elige el proceso y el sujeto</h3><p>Escoge un proceso con un inicio y un final claros, como preparar un pedido o una habitación de paciente. Después decide qué vas a seguir: una persona, un producto o un documento. Solo uno cada vez.</p><h3>2. Consigue un plano</h3><p>Basta con un croquis aproximadamente a escala. Marca puestos, estanterías, puertas, máquinas y recursos compartidos, y anota las dimensiones del espacio para poder estimar distancias después.</p><h3>3. Explica el propósito al equipo</h3><p>Cuenta a las personas implicadas qué vas a hacer y por qué. Deja claro que estudias el proceso, no juzgas a la persona. Pide a quien vas a seguir que trabaje como siempre y que te avise de cualquier cosa inusual.</p><h3>4. Observa en directo y dibuja cada movimiento</h3><p>Observa el trabajo real, no una descripción de él. Cada vez que el sujeto se mueva, prolonga la línea sin levantar el lápiz. Numera las paradas y apunta el motivo de cada trayecto: recoger, buscar, esperar o entregar.</p><h3>5. Cuenta distancia, viajes y tiempo</h3><p>Cuenta los viajes, estima la distancia total con la escala o un podómetro y registra el tiempo transcurrido. Observa varios ciclos para captar el patrón habitual y no un caso aislado.</p><h3>6. Señala los puntos calientes</h3><p>Rodea los lugares donde las líneas se acumulan, se cruzan o vuelven atrás. Ahí empieza la mejora.</p><h2>¿Cómo se analiza un diagrama de espagueti?</h2><p>Revisa el dibujo con el equipo y plantead estas preguntas:</p><ul><li><strong>Cruces:</strong> ¿dónde se cortan los trayectos y podría evitarse con otra secuencia u otra distribución?</li><li><strong>Retrocesos:</strong> ¿por qué se vuelve al mismo sitio? La falta de información, los olvidos y las instrucciones poco claras son causas frecuentes.</li><li><strong>Viajes largos a recursos compartidos:</strong> ¿qué visitas son a la vez frecuentes y lejanas? Una única impresora al fondo del pasillo puede costar horas cada semana.</li><li><strong>Necesario o evitable:</strong> ¿qué desplazamientos forman parte del trabajo y cuáles existen solo por dónde están colocadas las cosas?</li></ul><h2>¿Cómo se corrige lo que encuentras?</h2><ul><li><strong>Reubica.</strong> Mueve equipos, puestos o mesas para que los pasos consecutivos queden juntos.</li><li><strong>Almacena en el punto de uso.</strong> Guarda herramientas, suministros y formularios donde se usan, no en un almacén central lejano.</li><li><strong>Combina o reordena pasos.</strong> Reúne todo en un solo viaje y organiza el trabajo para que fluya en una sola dirección.</li><li><strong>Aplica las 5S.</strong> Clasificar, ordenar y etiquetar para que nadie tenga que buscar y el recorrido corto se mantenga.</li><li><strong>Simplifica los circuitos digitales.</strong> Elimina traspasos innecesarios y concentra las solicitudes en un solo lugar en vez de dispersarlas entre bandejas de entrada y chats.</li></ul><h2>¿Cómo se mide la mejora?</h2><p>Dibuja un nuevo diagrama tras el cambio, con el mismo proceso, el mismo sujeto y el mismo método. Compara distancia, número de viajes y tiempo antes y después. Mostrar los dos dibujos uno al lado del otro hace evidente la ganancia, y las cifras se convierten en una referencia para el seguimiento. Repite el ejercicio cada pocos meses, porque las distribuciones se desordenan y los viejos hábitos vuelven.</p><h2>¿Qué errores conviene evitar?</h2><ul><li><strong>Dibujar de memoria</strong> en lugar de observar el trabajo real.</li><li><strong>Seguir varios sujetos a la vez</strong>, lo que convierte el diagrama en ruido.</li><li><strong>Hacer que la gente se sienta vigilada o culpada</strong>, lo que altera su comportamiento y daña la confianza.</li><li><strong>Quedarse en el dibujo</strong> sin acordar acciones, responsables y plazos.</li></ul>
+
+        <h2>Preguntas frecuentes</h2>
+        <details class="faq-item"><summary>¿En qué se diferencia un diagrama de espagueti de un mapa de flujo de valor?</summary><p>El mapa de flujo de valor muestra el flujo completo de un proceso, incluidos la información, el inventario y los tiempos de espera. El diagrama de espagueti se centra en los desplazamientos físicos dentro de una zona. Ambas herramientas se complementan.</p></details>
+        <details class="faq-item"><summary>¿Cuánto tiempo lleva hacer un diagrama de espagueti?</summary><p>La observación suele durar entre 30 minutos y unas horas, según lo que tarde un ciclo del proceso. Registra varios ciclos completos para que el diagrama refleje el trabajo habitual y no un caso aislado.</p></details>
+        <details class="faq-item"><summary>¿Se puede hacer un diagrama de espagueti para trabajo de oficina o digital?</summary><p>Sí. En lugar de un plano, enumera las personas, equipos y herramientas implicados y traza una línea cada vez que una solicitud o un documento pasa de uno a otro. Los traspasos múltiples, los bucles y las devoluciones señalan el mismo tipo de desperdicio.</p></details>
+        <details class="faq-item"><summary>¿Sirve el diagrama de espagueti para evaluar a los empleados?</summary><p>No. Estudia el proceso y la distribución, no el rendimiento individual. Explica el propósito de antemano, implica al equipo en el análisis y céntrate en cambiar el entorno para que el trabajo sea más fácil para todos.</p></details>
+
+        <p style="margin-top:32px"><a href="/es/blog/"><span aria-hidden="true">←</span> Volver al blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Command Center</p>
+        <h2>Recorridos más cortos, resultados duraderos</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Command Center reúne las acciones, responsables y KPI de tu diagrama de espagueti en un único centro de operaciones, para que las mejoras se lleven a cabo y su impacto siga a la vista.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/es/products/command-center/">Explorar Command Center</a>
+          <a class="btn btn-secondary" href="/es/blog/">Volver al blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>La columna vertebral operativa de los equipos modernos.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Productos</h5>
+          <a href="/es/products/">Todos los productos</a>
+          <a href="/es/products/hr-suite/">HR Suite</a>
+          <a href="/es/products/command-center/">Command Center</a>
+          <a href="/es/products/collection/">Collection</a>
+          <a href="/es/products/tms/">TMS</a>
+          <a href="/es/products/assure/">Assure</a>
+          <a href="/es/products/close/">Close</a>
+          <a href="/es/products/consolidate/">Consolidate</a>
+          <a href="/es/custom-apps/">Apps a medida</a>
+        </div>
+        <div class="foot-col">
+          <h5>Cuadrícula</h5>
+          <a href="/es/features/">Funciones</a>
+          <a href="/es/integrations/">Integraciones</a>
+          <a href="/es/how-it-works/">Cómo funciona</a>
+          <a href="/es/pricing/">Precios</a>
+          <a href="/es/regions/">Regiones</a>
+          <a href="/es/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Empresa</h5>
+          <a href="/es/about/">Acerca de</a>
+          <a href="/es/faq/">FAQ</a>
+          <a href="/es/contact/">Contacto</a>
+          <a href="/es/privacy/">Privacidad</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Todos los derechos reservados.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>
