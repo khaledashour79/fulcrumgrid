@@ -80,6 +80,11 @@ secure, auditable grid, with cross-app data when you run several.
   writes back). Connected to **Daftra** today; SAP Business One, Odoo and Oracle are on the
   way behind the same connector. Multi-currency with base-currency roll-up; encrypted keys,
   hardened read-only access. **Published per-company plans from SAR 149 / month** (SAR 149 / 549 / 1,299 by company count; Enterprise custom).
+- **Connect** — secure networking and remote desktop in one: a private mesh VPN (WireGuard-based)
+  that links people, offices and servers as if on one LAN, with remote-desktop sessions running
+  peer-to-peer over it, so there are no exposed ports or inbound firewall holes. End-to-end
+  encrypted, role-based access, one-time-key device enrollment, a session audit log, cross-platform
+  (Windows, macOS, Linux and mobile) and the grid's SSO/SCIM. **Pricing is custom — talk to sales.**
 
 **Bundle.** Running several apps? The **whole-grid** plan covers every app at **$29 /
 user / month** (unlimited users, cross-app data, priority support); **Enterprise** is
@@ -96,10 +101,8 @@ attendance, performance, settlements and other HR work. Results are **illustrati
 estimates**, shown in SAR with other currencies available, **not a quote** — for exact
 numbers, book a demo at /contact/.
 
-**Coming soon / roadmap.** Voice (business telephony), CRM, Retail (point of sale,
-inventory and multi-store operations) and Connect (secure networking plus remote desktop —
-a private WireGuard VPN for your team, with remote-desktop sessions running peer-to-peer
-over it, no exposed ports) are coming soon; Agents, Real Estate, Workshop
+**Coming soon / roadmap.** Voice (business telephony), CRM and Retail (point of sale,
+inventory and multi-store operations) are coming soon; Agents, Real Estate, Workshop
 and Desk are on the roadmap. Custom apps are built to order on the same foundation.
 
 **Regions.** Hosted and tuned per region, with data in your region, your language and

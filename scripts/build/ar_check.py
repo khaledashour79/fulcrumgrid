@@ -33,7 +33,7 @@ ALLOW = {
     'fig', 'fg-100', 'assembly', 'english', 'arabic', 'العربية', 'français',
     'deutsch', 'español', 'italiano', 'nederlands', 'sheet', 'net', 'cia',
     'pia', 'sif', 'eosb', 'ksa', 'odoo', 'oracle', 'quickbooks',
-    'quickbooks online', 'qbo', 'sap', 'cloud', 'consolidate', 'vpn', 'desk',
+    'quickbooks online', 'qbo', 'sap', 'cloud', 'consolidate', 'connect', 'vpn', 'desk',
     'retail', 'daftra', 'zatca', 'mrr', 'fx', 'ssrf', 'pwa', 'aes-256-gcm',
 }
 _STRIP = ' \t\r\n·↗→—–-|/•:.,;!?()[]{}"\'’‘“”%&+#'

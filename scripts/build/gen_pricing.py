@@ -242,6 +242,7 @@ def site_foot():
           <a href="/products/assure/">Assure</a>
           <a href="/products/close/">Close</a>
           <a href="/products/consolidate/">Consolidate</a>
+          <a href="/products/connect/">Connect</a>
           <a href="/custom-apps/">Custom apps</a>
         </div>
         <div class="foot-col">

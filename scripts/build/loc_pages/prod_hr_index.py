@@ -775,12 +775,12 @@ PAGE = {
                 "Aplicaciones a medida para cada operación.",
                 "App su misura per ogni operazione.",
                 "Doelgerichte apps voor elke operatie."),
-            "Seven apps live today, each solving a real problem on its own — all on one grid.": _t(
-                "Sept applications sont déjà disponibles, chacune résolvant à elle seule un vrai problème — le tout sur une seule grille.",
-                "Sieben Apps sind heute schon live, jede löst für sich ein echtes Problem — alle auf einem Grid.",
-                "Siete apps ya disponibles hoy, cada una resolviendo por sí sola un problema real — todo en una sola cuadrícula.",
-                "Sette app già disponibili oggi, ognuna risolve da sola un problema reale — tutto su un'unica griglia.",
-                "Vandaag zijn er zeven apps live, elk lost op zichzelf een echt probleem op — allemaal op één grid."),
+            "Eight apps live today, each solving a real problem on its own — all on one grid.": _t(
+                "Huit applications sont déjà disponibles, chacune résolvant à elle seule un vrai problème — le tout sur une seule grille.",
+                "Acht Apps sind heute schon live, jede löst für sich ein echtes Problem — alle auf einem Grid.",
+                "Ocho apps ya disponibles hoy, cada una resolviendo por sí sola un problema real — todo en una sola cuadrícula.",
+                "Otto app già disponibili oggi, ognuna risolve da sola un problema reale — tutto su un'unica griglia.",
+                "Vandaag zijn er acht apps live, elk lost op zichzelf een echt probleem op — allemaal op één grid."),
             "Each FulcrumGrid app solves a real problem on its own — and they all run on one grid, with the same clean experience. Start with one today and add the rest as you grow.": _t(
                 "Chaque application FulcrumGrid résout à elle seule un vrai problème — et elles fonctionnent toutes sur une seule grille, avec la même expérience épurée. Commencez par une aujourd'hui et ajoutez les autres à mesure que vous grandissez.",
                 "Jede FulcrumGrid-App löst für sich ein echtes Problem — und alle laufen auf einem Grid, mit demselben klaren Erlebnis. Starten Sie heute mit einer und fügen Sie die übrigen hinzu, wenn Sie wachsen.",
@@ -840,13 +840,28 @@ PAGE = {
                 "IVA &amp; stato ZATCA · consolidamento in valuta base",
                 "Btw &amp; ZATCA-status · consolidatie in basisvaluta"),
             "Explore Consolidate →": _t("Découvrir Consolidate →", "Consolidate entdecken →", "Explorar Consolidate →", "Esplora Consolidate →", "Ontdek Consolidate →"),
-            "Voice, CRM, Retail and Connect are coming soon — with Agents, Real Estate, Workshop and Desk on the roadmap. Built on the same grid, so they plug straight in.": _t(
-                "Voice, CRM, Retail et Connect arrivent bientôt — avec Agents, Immobilier, Atelier et Desk sur la feuille de route. Conçus sur la même grille, ils s'intègrent directement.",
-                "Voice, CRM, Retail und Connect kommen bald — mit Agenten, Immobilien, Werkstatt und Desk auf der Roadmap. Auf demselben Grid gebaut, fügen sie sich direkt ein.",
-                "Voice, CRM, Retail y Connect llegan pronto — con Agentes, Inmobiliaria, Taller y Desk en la hoja de ruta. Creados en la misma cuadrícula, se integran directamente.",
-                "Voice, CRM, Retail e Connect sono in arrivo — con Agenti, Immobiliare, Officina e Desk nella roadmap. Costruiti sulla stessa griglia, si integrano subito.",
-                "Voice, CRM, Retail en Connect komen binnenkort — met Agents, Vastgoed, Werkplaats en Desk op de roadmap. Gebouwd op hetzelfde grid, zodat ze direct aansluiten."),
-            "Voice, CRM, Retail &amp; Connect — coming soon": _t("Voice, CRM, Retail &amp; Connect — bientôt", "Voice, CRM, Retail &amp; Connect — demnächst", "Voice, CRM, Retail &amp; Connect — próximamente", "Voice, CRM, Retail &amp; Connect — in arrivo", "Voice, CRM, Retail &amp; Connect — binnenkort"),
+            "Networking": _t("Réseau", "Netzwerk", "Redes", "Rete", "Netwerk"),
+            "Secure networking and remote desktop in one — a private team VPN with peer-to-peer remote-desktop sessions, so there are no exposed ports.": _t(
+                "Réseau sécurisé et bureau à distance en un — un VPN d'équipe privé avec des sessions de bureau à distance en pair à pair, sans ports exposés.",
+                "Sicheres Netzwerk und Remote-Desktop in einem — ein privates Team-VPN mit Peer-to-Peer-Remote-Desktop-Sitzungen, ohne offene Ports.",
+                "Red segura y escritorio remoto en uno — una VPN privada de equipo con sesiones de escritorio remoto entre pares, sin puertos expuestos.",
+                "Rete sicura e desktop remoto in uno — una VPN privata per il team con sessioni di desktop remoto peer-to-peer, senza porte esposte.",
+                "Veilig netwerk en extern bureaublad in één — een privé team-VPN met peer-to-peer extern-bureaubladsessies, zonder blootgestelde poorten."),
+            "Private mesh VPN": _t(
+                "VPN maillé privé", "Privates Mesh-VPN", "VPN en malla privada", "VPN mesh privata", "Privé mesh-VPN"),
+            "Peer-to-peer remote desktop": _t(
+                "Bureau à distance en pair à pair", "Peer-to-Peer-Remote-Desktop", "Escritorio remoto entre pares",
+                "Desktop remoto peer-to-peer", "Peer-to-peer extern bureaublad"),
+            "No exposed ports": _t(
+                "Aucun port exposé", "Keine offenen Ports", "Sin puertos expuestos", "Nessuna porta esposta", "Geen blootgestelde poorten"),
+            "Explore Connect →": _t("Découvrir Connect →", "Connect entdecken →", "Explorar Connect →", "Esplora Connect →", "Ontdek Connect →"),
+            "Voice, CRM and Retail are coming soon — with Agents, Real Estate, Workshop and Desk on the roadmap. Built on the same grid, so they plug straight in.": _t(
+                "Voice, CRM et Retail arrivent bientôt — avec Agents, Immobilier, Atelier et Desk sur la feuille de route. Conçus sur la même grille, ils s'intègrent directement.",
+                "Voice, CRM und Retail kommen bald — mit Agenten, Immobilien, Werkstatt und Desk auf der Roadmap. Auf demselben Grid gebaut, fügen sie sich direkt ein.",
+                "Voice, CRM y Retail llegan pronto — con Agentes, Inmobiliaria, Taller y Desk en la hoja de ruta. Creados en la misma cuadrícula, se integran directamente.",
+                "Voice, CRM e Retail sono in arrivo — con Agenti, Immobiliare, Officina e Desk nella roadmap. Costruiti sulla stessa griglia, si integrano subito.",
+                "Voice, CRM en Retail komen binnenkort — met Agents, Vastgoed, Werkplaats en Desk op de roadmap. Gebouwd op hetzelfde grid, zodat ze direct aansluiten."),
+            "Voice, CRM &amp; Retail — coming soon": _t("Voice, CRM &amp; Retail — bientôt", "Voice, CRM &amp; Retail — demnächst", "Voice, CRM &amp; Retail — próximamente", "Voice, CRM &amp; Retail — in arrivo", "Voice, CRM &amp; Retail — binnenkort"),
             "Connect": _t("Connect", "Connect", "Connect", "Connect", "Connect"),
             # ---- New live apps: TMS, Assure, Close ----
             "TMS": _t("TMS", "TMS", "TMS", "TMS", "TMS"),
@@ -952,12 +967,12 @@ PAGE = {
         'src': 'products/coming-soon/index.html',
         't': {
             # ---- Meta ----
-            "More FulcrumGrid apps in active development — Voice, CRM, Retail and Connect are coming soon, with Agents, Real Estate, Workshop and Desk on the roadmap — built on the same grid. Get early access.": _t(
-                "D'autres applications FulcrumGrid en développement actif — Voice, CRM, Retail et Connect bientôt, avec Agents, Immobilier, Atelier et Desk sur la feuille de route — conçues sur la même grille. Obtenez un accès anticipé.",
-                "Weitere FulcrumGrid-Apps in aktiver Entwicklung — Voice, CRM, Retail und Connect demnächst, mit Agenten, Immobilien, Werkstatt und Desk auf der Roadmap — auf demselben Grid gebaut. Sichern Sie sich frühen Zugang.",
-                "Más aplicaciones de FulcrumGrid en desarrollo activo — Voice, CRM, Retail y Connect próximamente, con Agentes, Inmobiliaria, Taller y Desk en la hoja de ruta — creadas en la misma cuadrícula. Consiga acceso anticipado.",
-                "Altre app FulcrumGrid in fase di sviluppo attivo — Voice, CRM, Retail e Connect in arrivo, con Agenti, Immobiliare, Officina e Desk nella roadmap — costruite sulla stessa griglia. Ottieni l'accesso anticipato.",
-                "Meer FulcrumGrid-apps in actieve ontwikkeling — Voice, CRM, Retail en Connect binnenkort, met Agents, Vastgoed, Werkplaats en Desk op de roadmap — gebouwd op hetzelfde grid. Krijg vroege toegang."),
+            "More FulcrumGrid apps in active development — Voice, CRM and Retail are coming soon, with Agents, Real Estate, Workshop and Desk on the roadmap — built on the same grid. Get early access.": _t(
+                "D'autres applications FulcrumGrid en développement actif — Voice, CRM et Retail bientôt, avec Agents, Immobilier, Atelier et Desk sur la feuille de route — conçues sur la même grille. Obtenez un accès anticipé.",
+                "Weitere FulcrumGrid-Apps in aktiver Entwicklung — Voice, CRM und Retail demnächst, mit Agenten, Immobilien, Werkstatt und Desk auf der Roadmap — auf demselben Grid gebaut. Sichern Sie sich frühen Zugang.",
+                "Más aplicaciones de FulcrumGrid en desarrollo activo — Voice, CRM y Retail próximamente, con Agentes, Inmobiliaria, Taller y Desk en la hoja de ruta — creadas en la misma cuadrícula. Consiga acceso anticipado.",
+                "Altre app FulcrumGrid in fase di sviluppo attivo — Voice, CRM e Retail in arrivo, con Agenti, Immobiliare, Officina e Desk nella roadmap — costruite sulla stessa griglia. Ottieni l'accesso anticipato.",
+                "Meer FulcrumGrid-apps in actieve ontwikkeling — Voice, CRM en Retail binnenkort, met Agents, Vastgoed, Werkplaats en Desk op de roadmap — gebouwd op hetzelfde grid. Krijg vroege toegang."),
             "Voice — coming to the grid.": _t(
                 "Voice — bientôt sur la grille.",
                 "Voice — bald im Grid.",
@@ -1002,12 +1017,6 @@ PAGE = {
                 "Telefonía empresarial — llamadas, registro de llamadas e IVR vinculados a sus registros, para que cada conversación quede archivada.",
                 "Telefonia aziendale — chiamate, registrazione delle chiamate e IVR collegati ai tuoi archivi, così ogni conversazione resta agli atti.",
                 "Zakelijke telefonie — gesprekken, gesprekslogboeken en IVR gekoppeld aan uw gegevens, zodat elk gesprek bewaard blijft."),
-            "Secure networking and remote desktop in one — a private team VPN, with remote-desktop sessions that run peer-to-peer over it, so there are no exposed ports.": _t(
-                "Réseau sécurisé et bureau à distance réunis — un VPN privé pour votre équipe, avec des sessions de bureau à distance en pair-à-pair sur ce réseau, sans aucun port exposé.",
-                "Sicheres Netzwerk und Remote-Desktop in einem — ein privates Team-VPN, mit Remote-Desktop-Sitzungen, die Peer-to-Peer darüber laufen, ganz ohne offene Ports.",
-                "Red segura y escritorio remoto en uno — una VPN privada para su equipo, con sesiones de escritorio remoto punto a punto sobre ella, sin puertos expuestos.",
-                "Rete sicura e desktop remoto in uno — una VPN privata per il tuo team, con sessioni di desktop remoto peer-to-peer sulla rete, senza porte esposte.",
-                "Veilig netwerk en extern bureaublad in één — een privé-team-VPN, met extern-bureaubladsessies die peer-to-peer over dat netwerk lopen, zonder blootgestelde poorten."),
             "Point of sale, inventory and multi-store operations on the grid — tied to the same books as the rest of your business.": _t(
                 "Point de vente, stock et opérations multi-magasins sur la grille — reliés aux mêmes comptes que le reste de votre entreprise.",
                 "Kasse, Lagerbestand und Multi-Store-Betrieb im Grid — verknüpft mit denselben Büchern wie der Rest Ihres Unternehmens.",

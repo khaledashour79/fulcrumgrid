@@ -143,6 +143,17 @@ PAGE['/pricing/'] = {
         "Controlled, reproducible close": _t("Clôture contrôlée et reproductible", "Kontrollierter, reproduzierbarer Abschluss", "Cierre controlado y reproducible", "Chiusura controllata e riproducibile", "Gecontroleerde, reproduceerbare afsluiting"),
         "Audit pack &amp; journals": _t("Dossier d'audit &amp; écritures", "Audit-Paket &amp; Buchungen", "Paquete de auditoría &amp; asientos", "Pacchetto di audit &amp; scritture", "Auditpakket &amp; journaalposten"),
         "Priced per customer": _t("Tarifé par client", "Preis pro Kunde", "Precio por cliente", "Prezzo per cliente", "Prijs per klant"),
+        "Priced per device": _t("Tarifé par appareil", "Preis pro Gerät", "Precio por dispositivo", "Prezzo per dispositivo", "Prijs per apparaat"),
+        "Secure networking &amp; remote desktop": _t(
+            "Réseau sécurisé &amp; bureau à distance", "Sicheres Netzwerk &amp; Remote-Desktop",
+            "Red segura &amp; escritorio remoto", "Rete sicura &amp; desktop remoto", "Veilig netwerk &amp; extern bureaublad"),
+        "Private mesh VPN": _t(
+            "VPN maillé privé", "Privates Mesh-VPN", "VPN en malla privada", "VPN mesh privata", "Privé mesh-VPN"),
+        "Peer-to-peer remote desktop": _t(
+            "Bureau à distance en pair à pair", "Peer-to-Peer-Remote-Desktop", "Escritorio remoto entre pares",
+            "Desktop remoto peer-to-peer", "Peer-to-peer extern bureaublad"),
+        "No exposed ports": _t(
+            "Aucun port exposé", "Keine offenen Ports", "Sin puertos expuestos", "Nessuna porta esposta", "Geen blootgestelde poorten"),
         "Multi-company operator dashboard": _t("Tableau de bord opérateur multi-entreprises", "Betreiber-Dashboard für mehrere Unternehmen", "Panel de operador multiempresa", "Dashboard operatore multi-azienda", "Operatordashboard voor meerdere bedrijven"),
         "Revenue, cash &amp; P&amp;L across companies": _t("Chiffre d'affaires, trésorerie &amp; P&amp;L sur toutes les entreprises", "Umsatz, Liquidität &amp; P&amp;L über alle Unternehmen", "Ingresos, caja &amp; P&amp;L de todas las empresas", "Ricavi, liquidità &amp; P&amp;L su tutte le aziende", "Omzet, kas &amp; P&amp;L over alle bedrijven"),
         "AR ageing, VAT &amp; ZATCA status": _t("Balance âgée clients, TVA &amp; statut ZATCA", "Forderungsalterung, MwSt. &amp; ZATCA-Status", "Antigüedad de cobros, IVA &amp; estado ZATCA", "Scadenziario crediti, IVA &amp; stato ZATCA", "Ouderdom vorderingen, btw &amp; ZATCA-status"),
