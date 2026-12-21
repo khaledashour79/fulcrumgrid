@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>Wie geht man mit Kursdifferenzen bei Fremdwährungsrechnungen um? — FulcrumGrid</title>
+  <meta name="description" content="Warum Fremdwährungsrechnungen zu knapp bezahlt werden, realisierte vs. unrealisierte Kursgewinne und -verluste, wann Nachfassen lohnt und wie man vorbeugt." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Wie geht man mit Kursdifferenzen bei Fremdwährungsrechnungen um?" />
+  <meta property="og:description" content="Warum Fremdwährungsrechnungen zu knapp bezahlt werden, realisierte vs. unrealisierte Kursgewinne und -verluste, wann Nachfassen lohnt und wie man vorbeugt." />
+  <meta property="og:url" content="https://fulcrumgrid.com/de/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-21" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-collection.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Collection — receivables and payments" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Wie geht man mit Kursdifferenzen bei Fremdwährungsrechnungen um?" />
+  <meta name="twitter:description" content="Warum Fremdwährungsrechnungen zu knapp bezahlt werden, realisierte vs. unrealisierte Kursgewinne und -verluste, wann Nachfassen lohnt und wie man vorbeugt." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-collection.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/de/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Wie geht man mit Kursdifferenzen bei Fremdwährungsrechnungen um?",
+    "description": "Warum Fremdwährungsrechnungen zu knapp bezahlt werden, realisierte vs. unrealisierte Kursgewinne und -verluste, wann Nachfassen lohnt und wie man vorbeugt.",
+    "datePublished": "2026-12-21",
+    "dateModified": "2026-12-21",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-collection.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/de/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/"
+    },
+    "inLanguage": "de"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Startseite",
+        "item": "https://fulcrumgrid.com/de/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/de/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Kursdifferenzen",
+        "item": "https://fulcrumgrid.com/de/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Schuldet mir der Kunde einen Kursverlust auf eine bezahlte Rechnung?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nein. Hat der Kunde den vollen Rechnungsbetrag in der Rechnungswährung gezahlt, ist die Rechnung beglichen. Ein Verlust in Ihrer Hauswährung ist ein realisierter Kursverlust, den Sie in Ihren eigenen Büchern erfassen."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Was bedeuten OUR, SHA und BEN bei einer Auslandsüberweisung?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Es sind Gebührencodes. OUR: Der Absender trägt alle Bankgebühren. SHA: Jede Seite zahlt die Gebühren ihrer eigenen Bank. BEN: Der Empfänger trägt alle Gebühren, der Betrag kommt also gekürzt an."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Welche Toleranz sollte ich für kleine Differenzen festlegen?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Einen allgemeingültigen Wert gibt es nicht. Wählen Sie einen Betrag, unterhalb dessen Nachfassen mehr kostet als es bringt, oft als fester Betrag oder kleiner Prozentsatz, und stimmen Sie ihn mit Ihrer Steuerberatung ab."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "In welcher Währung sollte ich ausländischen Kunden Rechnungen stellen?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ihre eigene Währung beseitigt Ihr Kursrisiko, kann die Zahlung aber verzögern. Die Währung des Kunden beschleunigt oft die Zahlung, das Risiko bleibt jedoch bei Ihnen: Aufschlag einkalkulieren und Angebote kurz befristen."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/de/" aria-label="FulcrumGrid Startseite">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/de/products/">Produkte</a>
+        <a href="/de/features/">Grid</a>
+        <a href="/de/pricing/">Preise</a>
+        <a href="/de/regions/">Regionen</a>
+        <a href="/de/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/de/contact/">Kontakt</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Sprache">DE ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" class="active" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" hreflang="es" lang="es">Español</a>
+            <a href="/it/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/de/contact/">Demo anfragen</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/de/">Startseite</a> / <a href="/de/blog/">Blog</a> / Kursdifferenzen</p>
+        <span class="tag tag-accent">Collection</span>
+        <h1>Wie geht man mit Kursdifferenzen bei Fremdwährungsrechnungen um?</h1>
+        <p class="hero-intro">Warum Fremdwährungsrechnungen zu knapp bezahlt werden, realisierte vs. unrealisierte Kursgewinne und -verluste, wann Nachfassen lohnt und wie man vorbeugt.</p>
+        <p class="mono"><time datetime="2026-12-21">21. Dezember 2026</time> · 7 Min. Lesezeit</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>Eine Kursdifferenz entsteht, wenn der Betrag, den Sie für eine Fremdwährungsrechnung erhalten, umgerechnet in Ihre Hauswährung nicht dem Betrag entspricht, den Sie bei Rechnungsstellung gebucht haben. Eine Forderung gegen den Kunden ist das nur, wenn er in der Rechnungswährung weniger als den Rechnungsbetrag gezahlt hat. Die Lösung: Fälle sauber trennen. Echte Kursbewegungen buchen Sie als realisierten Kursgewinn oder -verlust, echte Minderzahlungen verfolgen Sie erst ab einer festgelegten Toleranz, und wer Währungsrisiko und Bankgebühren trägt, vereinbaren Sie vorab.</p><h2>Was unterscheidet realisierte von unrealisierten Kursgewinnen und -verlusten?</h2><p>Wenn Sie in US-Dollar fakturieren, aber in Euro buchen, rechnet Ihre Buchhaltung die Rechnung zum Kurs des Rechnungsdatums um. Danach schwankt der Eurowert dieser Forderung mit dem Markt.</p><ul><li><strong>Unrealisierter Gewinn oder Verlust:</strong> die Wertänderung einer noch offenen Rechnung. Viele Unternehmen bewerten offene Fremdwährungsforderungen zum Monats- oder Jahresende zum Stichtagskurs neu. Das Ergebnis ist ein Buchgewinn oder -verlust, der sich bis zur Zahlung wieder umkehren kann.</li><li><strong>Realisierter Gewinn oder Verlust:</strong> die endgültige Differenz, sobald die Zahlung eingeht und umgerechnet wird. Haben Sie eine Rechnung über 10.000 USD mit 9.200 EUR gebucht und ergibt der Zahlungseingang 9.050 EUR, entsteht ein realisierter Verlust von 150 EUR, obwohl der Kunde vollständig gezahlt hat.</li></ul><p>Für das Forderungsmanagement entscheidend: Ein realisierter Kursverlust ist kein offener Saldo. Der Kunde hat die Rechnung in ihrer Währung beglichen; die Lücke in Ihrer Währung gehört zu den Kosten des Fremdwährungsgeschäfts. Die steuerliche Behandlung hängt von Ihrem Land ab, klären Sie sie mit Ihrer Steuerberatung.</p><h2>Warum kommt eine Fremdwährungszahlung zu niedrig an?</h2><p>Bevor Sie handeln, klären Sie, welche Ursache vorliegt:</p><ul><li><strong>Kursbewegung:</strong> Die Rechnungswährung hat sich zwischen Rechnungs- und Zahlungsdatum gegenüber Ihrer Währung verändert. Niemand hat etwas falsch gemacht.</li><li><strong>Bank- und Zwischenbankgebühren:</strong> Die Bank des Absenders, eine oder mehrere Korrespondenzbanken oder Ihre eigene Bank haben Gebühren abgezogen, aus 10.000 werden 9.965.</li><li><strong>Der Kunde hat selbst umgerechnet:</strong> Er hat in einer anderen Währung als der Rechnungswährung gezahlt, zum Tageskurs seiner Bank, der selten zur Rechnung passt.</li><li><strong>Eine echte Minderzahlung:</strong> ein Abzug wegen einer Reklamation, eine noch nicht ausgestellte Gutschrift oder ein Tippfehler. Das ist ein Mahnthema, kein Währungsthema.</li></ul><p>Zahlungsavis und Kontoauszug verraten meist, was zutrifft: Vergleichen Sie gesendeten Betrag, gesendete Währung und eine etwaige Gebührenzeile.</p><h2>Sollten Sie einer kleinen Kursdifferenz nachlaufen?</h2><p>Meist nicht, wenn die Lücke klein und die Ursache klar ist. 18 Euro Bankgebühren einzufordern kostet oft mehr Arbeitszeit und Kundenwohlwollen, als es einbringt, und eine zweite Auslandsüberweisung verursacht neue Gebühren. Legen Sie stattdessen eine schriftliche Toleranzregel fest:</p><ul><li><strong>Eine Schwelle:</strong> etwa Differenzen unter einem festen Betrag oder einem kleinen Prozentsatz der Rechnung ausbuchen, je nachdem, was niedriger ist.</li><li><strong>Eine bekannte Ursache:</strong> Innerhalb der Toleranz nur ausbuchen, wenn Kursbewegung oder Bankgebühren die Differenz erklären. Unerklärte Lücken werden geprüft.</li><li><strong>Eine Freigabe:</strong> Oberhalb der Schwelle entscheidet eine benannte Person, ob nachgefasst, vorgetragen oder ausgebucht wird.</li><li><strong>Ein Musterabgleich:</strong> Zahlt derselbe Kunde jeden Monat zu wenig, verdeckt die Toleranz ein Problem in den Konditionen, das Sie lösen sollten.</li></ul><p>Hat der Kunde in der Rechnungswährung weniger als den Rechnungsbetrag gezahlt, etwa weil er selbst umgerechnet oder eine vereinbarte Übernahme aller Gebühren ignoriert hat, dürfen Sie den Rest einfordern. Ihn auf die nächste Rechnung zu setzen, ist für beide Seiten oft einfacher als eine eigene Überweisung.</p><h2>Wie lassen sich Kursdifferenzen vermeiden?</h2><ul><li><strong>Rechnungswährung bewusst wählen:</strong> Fakturieren Sie in Ihrer Währung, trägt der Kunde das Kursrisiko. In seiner Währung zahlt er oft schneller, das Risiko bleibt aber bei Ihnen, also kalkulieren Sie einen Aufschlag ein.</li><li><strong>Festlegen, wer Bankgebühren zahlt:</strong> Bei Auslandsüberweisungen bedeutet OUR, dass der Absender alle Gebühren trägt, SHA, dass jede Seite ihre eigene Bank zahlt, und BEN, dass der Empfänger alles trägt. Verlangen Sie OUR in Ihren Konditionen und drucken Sie es auf die Rechnung.</li><li><strong>Gültigkeit angebotener Kurse begrenzen:</strong> Bieten Sie in Fremdwährung an, nennen Sie eine feste Anzahl Tage, nach der der Preis neu kalkuliert werden kann.</li><li><strong>Währungsklausel in größere Verträge aufnehmen:</strong> Vereinbaren Sie eine Preisanpassung, wenn der Kurs eine bestimmte Bandbreite verlässt, oder dass der Kunde den vollen Rechnungsbetrag nach Abzug aller Gebühren leisten muss.</li><li><strong>Ein Fremdwährungskonto führen:</strong> Wer Geld in der Rechnungswährung empfängt und hält, vermeidet einen erzwungenen Umtausch zu schlechtem Kurs und kann Lieferanten in derselben Währung bezahlen.</li></ul><h2>Wie buchen Sie die Zahlung und schließen die Rechnung sauber ab?</h2><ul><li><strong>Zahlung in der Rechnungswährung ausgleichen:</strong> Ordnen Sie den in dieser Währung erhaltenen Betrag der Rechnung zu, damit der Kundensaldo in der geschuldeten Währung stimmt.</li><li><strong>Kursdifferenz auf ein eigenes Konto buchen:</strong> Die Differenz zwischen Buchungs- und Zahlungskurs gehört auf das Konto für realisierte Kursgewinne oder -verluste, nicht auf das Kundenkonto.</li><li><strong>Bankgebühren getrennt erfassen:</strong> Buchen Sie abgezogene Gebühren als Bankgebühren, damit sie sichtbar bleiben und nicht im Kursergebnis verschwinden.</li><li><strong>Den Rest klären:</strong> Eine verbleibende echte Lücke wird entweder innerhalb der Toleranz mit Begründungscode ausgebucht oder bleibt offen und wird nachverfolgt.</li></ul><p>Ziel ist eine vollständig ausgeglichene Rechnung, bei der jede Differenz einem benannten Konto zugeordnet ist.</p><h2>Wie erklären Sie es dem Kunden?</h2><p>Kurz und sachlich. Nennen Sie Rechnungsbetrag, eingegangenen Betrag und den Grund der Differenz und verweisen Sie auf die vereinbarten Konditionen. Zum Beispiel: „Vielen Dank für Ihre Zahlung von 9.965 USD auf Rechnung 1042 über 10.000 USD. Die Differenz von 35 USD wurde als Bankgebühr abgezogen. Laut unseren Konditionen trägt diese der Absender, daher haben wir den Restbetrag auf Ihre nächste Rechnung gesetzt.“ Stellen Sie eine Kursbewegung bei einer vollständig bezahlten Rechnung nie als Schuld des Kunden dar.</p><p>FulcrumGrid Collection hilft dabei, indem es jede offene Rechnung mit Währung, eingegangenem Betrag und Restsaldo an einem Ort zeigt. So werden kleine Differenzen erkannt, entschieden und abgeschlossen, statt im Hauptbuch liegen zu bleiben.</p>
+
+        <h2>Häufige Fragen</h2>
+        <details class="faq-item"><summary>Schuldet mir der Kunde einen Kursverlust auf eine bezahlte Rechnung?</summary><p>Nein. Hat der Kunde den vollen Rechnungsbetrag in der Rechnungswährung gezahlt, ist die Rechnung beglichen. Ein Verlust in Ihrer Hauswährung ist ein realisierter Kursverlust, den Sie in Ihren eigenen Büchern erfassen.</p></details>
+        <details class="faq-item"><summary>Was bedeuten OUR, SHA und BEN bei einer Auslandsüberweisung?</summary><p>Es sind Gebührencodes. OUR: Der Absender trägt alle Bankgebühren. SHA: Jede Seite zahlt die Gebühren ihrer eigenen Bank. BEN: Der Empfänger trägt alle Gebühren, der Betrag kommt also gekürzt an.</p></details>
+        <details class="faq-item"><summary>Welche Toleranz sollte ich für kleine Differenzen festlegen?</summary><p>Einen allgemeingültigen Wert gibt es nicht. Wählen Sie einen Betrag, unterhalb dessen Nachfassen mehr kostet als es bringt, oft als fester Betrag oder kleiner Prozentsatz, und stimmen Sie ihn mit Ihrer Steuerberatung ab.</p></details>
+        <details class="faq-item"><summary>In welcher Währung sollte ich ausländischen Kunden Rechnungen stellen?</summary><p>Ihre eigene Währung beseitigt Ihr Kursrisiko, kann die Zahlung aber verzögern. Die Währung des Kunden beschleunigt oft die Zahlung, das Risiko bleibt jedoch bei Ihnen: Aufschlag einkalkulieren und Angebote kurz befristen.</p></details>
+
+        <p style="margin-top:32px"><a href="/de/blog/"><span aria-hidden="true">←</span> Zurück zum Blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Collection</p>
+        <h2>Fremdwährungsrechnungen ohne offene Reste abschließen</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Collection zeigt, was jeder Kunde schuldet und gezahlt hat, damit Minderzahlungen früh auffallen und jede Rechnung sauber schließt.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/de/products/collection/">Entdecken Collection</a>
+          <a class="btn btn-secondary" href="/de/blog/">Zurück zum Blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>Das operative Rückgrat für moderne Teams.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Produkte</h5>
+          <a href="/de/products/">Alle Produkte</a>
+          <a href="/de/products/hr-suite/">HR Suite</a>
+          <a href="/de/products/command-center/">Command Center</a>
+          <a href="/de/products/collection/">Collection</a>
+          <a href="/de/products/tms/">TMS</a>
+          <a href="/de/products/assure/">Assure</a>
+          <a href="/de/products/close/">Close</a>
+          <a href="/de/products/consolidate/">Consolidate</a>
+          <a href="/de/products/connect/">Connect</a>
+          <a href="/de/custom-apps/">Individuelle Apps</a>
+        </div>
+        <div class="foot-col">
+          <h5>Grid</h5>
+          <a href="/de/features/">Funktionen</a>
+          <a href="/de/integrations/">Integrationen</a>
+          <a href="/de/how-it-works/">So funktioniert's</a>
+          <a href="/de/pricing/">Preise</a>
+          <a href="/de/regions/">Regionen</a>
+          <a href="/de/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Unternehmen</h5>
+          <a href="/de/about/">Über uns</a>
+          <a href="/de/faq/">FAQ</a>
+          <a href="/de/contact/">Kontakt</a>
+          <a href="/de/privacy/">Datenschutz</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Alle Rechte vorbehalten.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>

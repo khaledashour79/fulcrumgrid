@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>How Do You Handle FX Differences on Foreign-Currency Invoices? — FulcrumGrid</title>
+  <meta name="description" content="Why foreign-currency invoices get paid short, realised vs unrealised FX gains and losses, when to chase a shortfall, and how to prevent and close the gap." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="How Do You Handle FX Differences on Foreign-Currency Invoices?" />
+  <meta property="og:description" content="Why foreign-currency invoices get paid short, realised vs unrealised FX gains and losses, when to chase a shortfall, and how to prevent and close the gap." />
+  <meta property="og:url" content="https://fulcrumgrid.com/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-21" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-collection.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Collection — receivables and payments" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How Do You Handle FX Differences on Foreign-Currency Invoices?" />
+  <meta name="twitter:description" content="Why foreign-currency invoices get paid short, realised vs unrealised FX gains and losses, when to chase a shortfall, and how to prevent and close the gap." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-collection.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "How Do You Handle FX Differences on Foreign-Currency Invoices?",
+    "description": "Why foreign-currency invoices get paid short, realised vs unrealised FX gains and losses, when to chase a shortfall, and how to prevent and close the gap.",
+    "datePublished": "2026-12-21",
+    "dateModified": "2026-12-21",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-collection.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/"
+    },
+    "inLanguage": "en"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://fulcrumgrid.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Exchange Rate Differences",
+        "item": "https://fulcrumgrid.com/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is an FX loss on a paid invoice something the customer owes me?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. If the customer paid the full invoiced amount in the invoice currency, the invoice is settled. Any loss in your home currency is a realised exchange loss that you record in your own books."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What do OUR, SHA and BEN mean on an international transfer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "They are charge codes. OUR means the sender pays all bank charges, SHA means each side pays its own bank's charges, and BEN means the receiver pays all charges, so the amount arrives reduced."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What tolerance should I set for writing off small differences?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "There is no universal figure. Pick an amount below which chasing costs more than it recovers, often expressed as a fixed sum or a small percentage of the invoice, and agree it with your accountant."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which currency should I invoice foreign customers in?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Your own currency removes your exchange risk but can slow payment. The customer's currency often speeds payment but leaves the risk with you, so price in a margin and keep quote validity short."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/" aria-label="FulcrumGrid home">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/products/">Products</a>
+        <a href="/features/">Grid</a>
+        <a href="/pricing/">Pricing</a>
+        <a href="/regions/">Regions</a>
+        <a href="/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <div class="head-cta">
+        <details class="lang-dd">
+          <summary aria-label="Language">EN ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/blog/" class="active" hreflang="en" lang="en">English</a>
+            <a href="/ar/blog/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/blog/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/blog/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/blog/" hreflang="es" lang="es">Español</a>
+            <a href="/it/blog/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/blog/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/contact/">Request a demo</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/">Home</a> / <a href="/blog/">Blog</a> / Exchange Rate Differences</p>
+        <span class="tag tag-accent">Collection</span>
+        <h1>How Do You Handle FX Differences on Foreign-Currency Invoices?</h1>
+        <p class="hero-intro">Why foreign-currency invoices get paid short, realised vs unrealised FX gains and losses, when to chase a shortfall, and how to prevent and close the gap.</p>
+        <p class="mono"><time datetime="2026-12-21">December 21, 2026</time> · 7 min read</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>An exchange rate difference appears when the amount you receive for a foreign-currency invoice, once converted into your home currency, does not match the amount you booked when you issued it. It is only a debt the customer owes you if they paid less than the invoiced amount in the invoice currency. The fix is to separate the cases: record genuine rate movements as a realised exchange gain or loss, chase real short-payments only above a set tolerance, and agree in advance who carries exchange risk and bank charges.</p><h2>What is the difference between realised and unrealised FX gains and losses?</h2><p>If you invoice in US dollars but keep your books in euros, your accounting system converts the invoice at the rate on the invoice date. From then on, the euro value of that receivable moves with the market.</p><ul><li><strong>Unrealised gain or loss:</strong> the change in value of an invoice that is still open. Many businesses revalue open foreign-currency receivables at month or year end at the closing rate. The result is a paper gain or loss that may reverse before the customer pays.</li><li><strong>Realised gain or loss:</strong> the final difference once the payment arrives and is converted. If you booked a 10,000 USD invoice at 9,200 EUR and the money converts to 9,050 EUR, you have a realised loss of 150 EUR, even though the customer paid in full.</li></ul><p>The point that matters for collections: a realised exchange loss is not an unpaid balance. The customer settled the invoice in its own currency; the shortfall in your currency is a cost of trading in foreign currencies. How it is treated for tax depends on where you operate, so check with your accountant.</p><h2>Why does a foreign-currency payment arrive short?</h2><p>Before deciding what to do, work out which of these caused the gap:</p><ul><li><strong>Rate movement:</strong> the invoice currency moved against yours between the invoice date and the payment date. Nobody did anything wrong.</li><li><strong>Bank and intermediary fees:</strong> the sending bank, one or more correspondent banks or your own bank deducted charges, so 10,000 sent arrives as 9,965.</li><li><strong>The customer converted at their own rate:</strong> they paid in a different currency from the one on the invoice, using whatever rate their bank offered that day, which rarely matches the invoice.</li><li><strong>A genuine short-payment:</strong> a deduction for a dispute, a credit note you have not issued yet or a keying error. This is a collections issue, not an exchange issue.</li></ul><p>The remittance advice and your bank statement usually tell you which it is: compare the amount sent, the currency sent and any charges line.</p><h2>Should you chase a small FX shortfall?</h2><p>Usually not, if the gap is small and the cause is clear. Chasing 18 euros of bank fees can cost more in staff time and goodwill than it recovers, and a second international transfer to settle it will attract fresh fees. Set a written tolerance policy instead:</p><ul><li><strong>A threshold:</strong> for example, write off differences below a fixed amount or a small percentage of the invoice, whichever is lower.</li><li><strong>A known cause:</strong> write off within tolerance only when rate movement or bank charges explain the difference. Unexplained gaps get investigated.</li><li><strong>An approver:</strong> anything above the threshold needs a named person to decide whether to chase, carry forward or write off.</li><li><strong>A pattern check:</strong> if the same customer is short every month, the tolerance is hiding a terms problem you should fix.</li></ul><p>If the customer paid less than the invoiced amount in the invoice currency, for instance because they converted at their own rate or ignored an agreed instruction to pay all charges, you are entitled to ask for the balance. Adding it to their next invoice is often easier for both sides than a separate transfer.</p><h2>How can you prevent exchange rate differences?</h2><ul><li><strong>Choose the invoice currency deliberately:</strong> invoicing in your own currency shifts the rate risk to the customer. Invoicing in theirs often gets you paid faster but leaves the risk with you, so build a margin into the price.</li><li><strong>State who pays bank charges:</strong> on international wires, OUR means the sender pays all charges, SHA means each side pays its own bank and BEN means the receiver pays everything. Ask for OUR in your terms and print it on the invoice.</li><li><strong>Limit how long a quoted rate is valid:</strong> if you quote in a foreign currency, say the price holds for a set number of days and may be re-quoted after that.</li><li><strong>Add an exchange clause to larger contracts:</strong> agree that the price is adjusted if the rate moves beyond a set band, or that the customer must deliver the full invoiced amount net of charges.</li><li><strong>Hold a multi-currency account:</strong> receiving and keeping money in the invoice currency avoids forced conversion at a poor rate and lets you pay suppliers in the same currency.</li></ul><h2>How do you record the payment and close the invoice cleanly?</h2><ul><li><strong>Apply the payment in the invoice currency:</strong> match the amount received in that currency against the invoice, so the customer's balance is correct in the currency they owe.</li><li><strong>Post the exchange difference to its own account:</strong> the gap between the booked rate and the settlement rate goes to realised exchange gain or loss, not to the customer.</li><li><strong>Record bank charges separately:</strong> post deducted fees as bank charges so they stay visible instead of being buried in the exchange result.</li><li><strong>Deal with what is left:</strong> any genuine remaining shortfall is either written off within tolerance with a reason code, or left open and followed up.</li></ul><p>The goal is an invoice that shows as fully settled, with every difference explained by a named account.</p><h2>How should you explain it to the customer?</h2><p>Keep it short and factual. State the invoiced amount, the amount received and the reason for the gap, and point to the agreed terms. For example: “Thank you for your payment of 9,965 USD against invoice 1042 for 10,000 USD. The 35 USD difference was deducted as bank charges. Under our terms these are paid by the sender, so we have added the balance to your next invoice.” Never present a rate movement on an invoice paid in full as something the customer owes.</p><p>FulcrumGrid Collection helps by showing each open invoice with its currency, the amount received and any remaining balance in one place, so small differences are spotted, decided on and closed instead of lingering on the ledger.</p>
+
+        <h2>Frequently asked questions</h2>
+        <details class="faq-item"><summary>Is an FX loss on a paid invoice something the customer owes me?</summary><p>No. If the customer paid the full invoiced amount in the invoice currency, the invoice is settled. Any loss in your home currency is a realised exchange loss that you record in your own books.</p></details>
+        <details class="faq-item"><summary>What do OUR, SHA and BEN mean on an international transfer?</summary><p>They are charge codes. OUR means the sender pays all bank charges, SHA means each side pays its own bank's charges, and BEN means the receiver pays all charges, so the amount arrives reduced.</p></details>
+        <details class="faq-item"><summary>What tolerance should I set for writing off small differences?</summary><p>There is no universal figure. Pick an amount below which chasing costs more than it recovers, often expressed as a fixed sum or a small percentage of the invoice, and agree it with your accountant.</p></details>
+        <details class="faq-item"><summary>Which currency should I invoice foreign customers in?</summary><p>Your own currency removes your exchange risk but can slow payment. The customer's currency often speeds payment but leaves the risk with you, so price in a margin and keep quote validity short.</p></details>
+
+        <p style="margin-top:32px"><a href="/blog/"><span aria-hidden="true">←</span> Back to the blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Collection</p>
+        <h2>Close foreign-currency invoices without loose ends</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Collection tracks what each customer owes and has paid, so short receipts are spotted early and every invoice closes cleanly.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/products/collection/">Explore Collection</a>
+          <a class="btn btn-secondary" href="/blog/">Back to the blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>The operational backbone for modern teams.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Products</h5>
+          <a href="/products/">All products</a>
+          <a href="/products/hr-suite/">HR Suite</a>
+          <a href="/products/command-center/">Command Center</a>
+          <a href="/products/collection/">Collection</a>
+          <a href="/products/tms/">TMS</a>
+          <a href="/products/assure/">Assure</a>
+          <a href="/products/close/">Close</a>
+          <a href="/products/consolidate/">Consolidate</a>
+          <a href="/products/connect/">Connect</a>
+          <a href="/custom-apps/">Custom apps</a>
+        </div>
+        <div class="foot-col">
+          <h5>Grid</h5>
+          <a href="/features/">Features</a>
+          <a href="/integrations/">Integrations</a>
+          <a href="/how-it-works/">How it works</a>
+          <a href="/pricing/">Pricing</a>
+          <a href="/regions/">Regions</a>
+          <a href="/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Company</h5>
+          <a href="/about/">About</a>
+          <a href="/faq/">FAQ</a>
+          <a href="/contact/">Contact</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. All rights reserved.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>

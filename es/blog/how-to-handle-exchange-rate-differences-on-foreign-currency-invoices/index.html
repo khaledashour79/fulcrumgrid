@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>¿Cómo gestionar las diferencias de cambio en facturas en divisa? — FulcrumGrid</title>
+  <meta name="description" content="Por qué una factura en divisa se cobra de menos, diferencias de cambio realizadas y no realizadas, cuándo reclamar un faltante y cómo evitarlo y cerrarlo." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="¿Cómo gestionar las diferencias de cambio en facturas en divisa?" />
+  <meta property="og:description" content="Por qué una factura en divisa se cobra de menos, diferencias de cambio realizadas y no realizadas, cuándo reclamar un faltante y cómo evitarlo y cerrarlo." />
+  <meta property="og:url" content="https://fulcrumgrid.com/es/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-21" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-collection.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Collection — receivables and payments" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="¿Cómo gestionar las diferencias de cambio en facturas en divisa?" />
+  <meta name="twitter:description" content="Por qué una factura en divisa se cobra de menos, diferencias de cambio realizadas y no realizadas, cuándo reclamar un faltante y cómo evitarlo y cerrarlo." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-collection.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/es/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "¿Cómo gestionar las diferencias de cambio en facturas en divisa?",
+    "description": "Por qué una factura en divisa se cobra de menos, diferencias de cambio realizadas y no realizadas, cuándo reclamar un faltante y cómo evitarlo y cerrarlo.",
+    "datePublished": "2026-12-21",
+    "dateModified": "2026-12-21",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-collection.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/es/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/"
+    },
+    "inLanguage": "es"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Inicio",
+        "item": "https://fulcrumgrid.com/es/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/es/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Diferencias de cambio",
+        "item": "https://fulcrumgrid.com/es/blog/how-to-handle-exchange-rate-differences-on-foreign-currency-invoices/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Me debe el cliente una pérdida de cambio en una factura pagada?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Si el cliente pagó el importe íntegro en la moneda de la factura, esta queda liquidada. La pérdida en tu moneda es una diferencia de cambio realizada que registras en tu propia contabilidad."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué significan OUR, SHA y BEN en una transferencia internacional?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Son códigos de gastos. OUR: el ordenante paga todas las comisiones. SHA: cada parte paga las de su banco. BEN: el beneficiario paga todas las comisiones, así que el importe llega reducido."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué tolerancia fijar para dar de baja pequeñas diferencias?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No hay una cifra universal. Elige un importe por debajo del cual reclamar cuesta más de lo que se recupera, a menudo un importe fijo o un pequeño porcentaje, y acuérdalo con tu asesor contable."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿En qué moneda debo facturar a clientes extranjeros?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Tu propia moneda elimina tu riesgo cambiario, pero puede retrasar el pago. La del cliente suele acelerar el cobro, aunque el riesgo es tuyo: incluye un margen y limita la validez de los presupuestos."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/es/" aria-label="Inicio de FulcrumGrid">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/es/products/">Productos</a>
+        <a href="/es/features/">Cuadrícula</a>
+        <a href="/es/pricing/">Precios</a>
+        <a href="/es/regions/">Regiones</a>
+        <a href="/es/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/es/contact/">Contacto</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Idioma">ES ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" class="active" hreflang="es" lang="es">Español</a>
+            <a href="/it/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/es/contact/">Solicitar una demo</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/es/">Inicio</a> / <a href="/es/blog/">Blog</a> / Diferencias de cambio</p>
+        <span class="tag tag-accent">Collection</span>
+        <h1>¿Cómo gestionar las diferencias de cambio en facturas en divisa?</h1>
+        <p class="hero-intro">Por qué una factura en divisa se cobra de menos, diferencias de cambio realizadas y no realizadas, cuándo reclamar un faltante y cómo evitarlo y cerrarlo.</p>
+        <p class="mono"><time datetime="2026-12-21">21 de diciembre de 2026</time> · 7 min de lectura</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>Una diferencia de cambio aparece cuando lo que recibes por una factura en divisa, una vez convertido a tu moneda funcional, no coincide con el importe que contabilizaste al emitirla. Solo es una deuda del cliente si pagó menos del importe facturado en la moneda de la factura. La solución es separar los casos: registrar las variaciones reales del tipo de cambio como diferencia de cambio realizada, reclamar los pagos de verdad incompletos solo por encima de una tolerancia fijada y acordar de antemano quién asume el riesgo cambiario y las comisiones bancarias.</p><h2>¿Qué diferencia hay entre diferencias de cambio realizadas y no realizadas?</h2><p>Si facturas en dólares estadounidenses pero llevas la contabilidad en euros, tu sistema convierte la factura al tipo de cambio de la fecha de emisión. A partir de ahí, el valor en euros de ese cobro pendiente se mueve con el mercado.</p><ul><li><strong>Ganancia o pérdida no realizada:</strong> el cambio de valor de una factura aún abierta. Muchas empresas revalorizan sus saldos de clientes en divisa al cierre de mes o de ejercicio al tipo de cierre. El resultado es una ganancia o pérdida contable que puede revertirse antes de que el cliente pague.</li><li><strong>Ganancia o pérdida realizada:</strong> la diferencia definitiva cuando llega el cobro y se convierte. Si registraste una factura de 10.000 USD por 9.200 EUR y el cobro se convierte en 9.050 EUR, tienes una pérdida realizada de 150 EUR, aunque el cliente haya pagado todo.</li></ul><p>Lo importante para el cobro: una pérdida de cambio realizada no es un saldo impagado. El cliente liquidó la factura en su moneda; el faltante en la tuya es un coste de operar en divisas. Su tratamiento fiscal depende de dónde operes, así que consúltalo con tu asesor contable.</p><h2>¿Por qué llega de menos un cobro en divisa?</h2><p>Antes de decidir qué hacer, averigua cuál de estas causas explica la diferencia:</p><ul><li><strong>Movimiento del tipo de cambio:</strong> la moneda de la factura varió frente a la tuya entre la fecha de factura y la de pago. Nadie hizo nada mal.</li><li><strong>Comisiones bancarias e intermediarias:</strong> el banco ordenante, uno o varios bancos corresponsales o tu propio banco descontaron comisiones, y 10.000 enviados llegan como 9.965.</li><li><strong>El cliente convirtió a su propio tipo:</strong> pagó en una moneda distinta de la de la factura, al tipo que le ofreció su banco ese día, que rara vez coincide con la factura.</li><li><strong>Un pago incompleto real:</strong> un descuento por una reclamación, un abono que aún no has emitido o un error al teclear. Esto es un asunto de cobro, no de cambio.</li></ul><p>El aviso de pago y tu extracto bancario suelen aclararlo: compara el importe enviado, la moneda enviada y la línea de comisiones, si la hay.</p><h2>¿Merece la pena reclamar una pequeña diferencia de cambio?</h2><p>Normalmente no, si la diferencia es pequeña y la causa está clara. Reclamar 18 euros de comisiones puede costar más en tiempo y en relación con el cliente de lo que recuperas, y una segunda transferencia internacional generará nuevas comisiones. Mejor fija por escrito una política de tolerancia:</p><ul><li><strong>Un umbral:</strong> por ejemplo, dar de baja las diferencias inferiores a un importe fijo o a un pequeño porcentaje de la factura, lo que sea menor.</li><li><strong>Una causa conocida:</strong> dar de baja dentro de la tolerancia solo si el tipo de cambio o las comisiones explican la diferencia. Las diferencias sin explicar se investigan.</li><li><strong>Un responsable de aprobación:</strong> por encima del umbral, una persona designada decide si se reclama, se traslada o se da de baja.</li><li><strong>Una revisión de patrones:</strong> si el mismo cliente paga de menos cada mes, la tolerancia está ocultando un problema de condiciones que conviene corregir.</li></ul><p>Si el cliente pagó menos del importe facturado en la moneda de la factura, por ejemplo porque convirtió a su propio tipo o ignoró la instrucción acordada de asumir todas las comisiones, tienes derecho a pedir el resto. Sumarlo a su próxima factura suele ser más cómodo para ambos que una transferencia aparte.</p><h2>¿Cómo se pueden evitar las diferencias de cambio?</h2><ul><li><strong>Elige la moneda de facturación a conciencia:</strong> facturar en tu moneda traslada el riesgo cambiario al cliente. Facturar en la suya suele acelerar el cobro, pero el riesgo es tuyo, así que incluye un margen en el precio.</li><li><strong>Indica quién paga las comisiones:</strong> en las transferencias internacionales, OUR significa que el ordenante paga todas las comisiones, SHA que cada parte paga a su banco y BEN que el beneficiario lo paga todo. Exige OUR en tus condiciones e indícalo en la factura.</li><li><strong>Limita la validez del tipo en los presupuestos:</strong> si presupuestas en divisa, indica que el precio se mantiene un número de días determinado y que después puede revisarse.</li><li><strong>Añade una cláusula cambiaria en los contratos grandes:</strong> acuerda ajustar el precio si el tipo sale de una banda fijada, o que el cliente debe abonar el importe íntegro facturado, neto de comisiones.</li><li><strong>Abre una cuenta multidivisa:</strong> recibir y mantener el dinero en la moneda de la factura evita conversiones forzosas a mal tipo y te permite pagar a proveedores en esa misma moneda.</li></ul><h2>¿Cómo registrar el cobro y cerrar la factura limpiamente?</h2><ul><li><strong>Aplica el cobro en la moneda de la factura:</strong> concilia el importe recibido en esa moneda con la factura, para que el saldo del cliente sea correcto en la moneda que debe.</li><li><strong>Lleva la diferencia de cambio a su propia cuenta:</strong> la diferencia entre el tipo contabilizado y el de liquidación va a diferencias de cambio realizadas, no al cliente.</li><li><strong>Registra aparte las comisiones bancarias:</strong> contabiliza las comisiones descontadas como gastos bancarios para que sigan visibles en lugar de diluirse en el resultado cambiario.</li><li><strong>Resuelve lo que quede:</strong> cualquier faltante real restante se da de baja dentro de la tolerancia con un código de motivo o se deja abierto y se reclama.</li></ul><p>El objetivo es una factura totalmente liquidada, con cada diferencia explicada en una cuenta concreta.</p><h2>¿Cómo explicárselo al cliente?</h2><p>De forma breve y objetiva. Indica el importe facturado, el recibido y el motivo de la diferencia, y remite a las condiciones acordadas. Por ejemplo: «Gracias por su pago de 9.965 USD de la factura 1042 por 10.000 USD. La diferencia de 35 USD se descontó en concepto de comisiones bancarias. Según nuestras condiciones corren a cargo del ordenante, por lo que hemos añadido el saldo a su próxima factura». Nunca presentes un movimiento del tipo de cambio en una factura pagada en su totalidad como algo que el cliente debe.</p><p>FulcrumGrid Collection ayuda mostrando en un solo lugar cada factura abierta con su moneda, el importe recibido y el saldo pendiente, para que las pequeñas diferencias se detecten, se decidan y se cierren en lugar de quedarse olvidadas en el libro mayor.</p>
+
+        <h2>Preguntas frecuentes</h2>
+        <details class="faq-item"><summary>¿Me debe el cliente una pérdida de cambio en una factura pagada?</summary><p>No. Si el cliente pagó el importe íntegro en la moneda de la factura, esta queda liquidada. La pérdida en tu moneda es una diferencia de cambio realizada que registras en tu propia contabilidad.</p></details>
+        <details class="faq-item"><summary>¿Qué significan OUR, SHA y BEN en una transferencia internacional?</summary><p>Son códigos de gastos. OUR: el ordenante paga todas las comisiones. SHA: cada parte paga las de su banco. BEN: el beneficiario paga todas las comisiones, así que el importe llega reducido.</p></details>
+        <details class="faq-item"><summary>¿Qué tolerancia fijar para dar de baja pequeñas diferencias?</summary><p>No hay una cifra universal. Elige un importe por debajo del cual reclamar cuesta más de lo que se recupera, a menudo un importe fijo o un pequeño porcentaje, y acuérdalo con tu asesor contable.</p></details>
+        <details class="faq-item"><summary>¿En qué moneda debo facturar a clientes extranjeros?</summary><p>Tu propia moneda elimina tu riesgo cambiario, pero puede retrasar el pago. La del cliente suele acelerar el cobro, aunque el riesgo es tuyo: incluye un margen y limita la validez de los presupuestos.</p></details>
+
+        <p style="margin-top:32px"><a href="/es/blog/"><span aria-hidden="true">←</span> Volver al blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Collection</p>
+        <h2>Cierra las facturas en divisa sin cabos sueltos</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Collection controla lo que cada cliente debe y ha pagado, para detectar pronto los cobros incompletos y cerrar cada factura limpiamente.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/es/products/collection/">Explorar Collection</a>
+          <a class="btn btn-secondary" href="/es/blog/">Volver al blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>La columna vertebral operativa de los equipos modernos.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Productos</h5>
+          <a href="/es/products/">Todos los productos</a>
+          <a href="/es/products/hr-suite/">HR Suite</a>
+          <a href="/es/products/command-center/">Command Center</a>
+          <a href="/es/products/collection/">Collection</a>
+          <a href="/es/products/tms/">TMS</a>
+          <a href="/es/products/assure/">Assure</a>
+          <a href="/es/products/close/">Close</a>
+          <a href="/es/products/consolidate/">Consolidate</a>
+          <a href="/es/products/connect/">Connect</a>
+          <a href="/es/custom-apps/">Apps a medida</a>
+        </div>
+        <div class="foot-col">
+          <h5>Cuadrícula</h5>
+          <a href="/es/features/">Funciones</a>
+          <a href="/es/integrations/">Integraciones</a>
+          <a href="/es/how-it-works/">Cómo funciona</a>
+          <a href="/es/pricing/">Precios</a>
+          <a href="/es/regions/">Regiones</a>
+          <a href="/es/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Empresa</h5>
+          <a href="/es/about/">Acerca de</a>
+          <a href="/es/faq/">FAQ</a>
+          <a href="/es/contact/">Contacto</a>
+          <a href="/es/privacy/">Privacidad</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Todos los derechos reservados.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>
