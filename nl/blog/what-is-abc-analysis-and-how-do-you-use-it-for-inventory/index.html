@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>Wat is een ABC-analyse en hoe gebruik je die voor je voorraad? — FulcrumGrid</title>
+  <meta name="description" content="Wat een ABC-analyse is, hoe je artikelen rangschikt op jaarlijkse verbruikswaarde, een rekenvoorbeeld, regels per klasse en veelgemaakte fouten." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Wat is een ABC-analyse en hoe gebruik je die voor je voorraad?" />
+  <meta property="og:description" content="Wat een ABC-analyse is, hoe je artikelen rangschikt op jaarlijkse verbruikswaarde, een rekenvoorbeeld, regels per klasse en veelgemaakte fouten." />
+  <meta property="og:url" content="https://fulcrumgrid.com/nl/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="nl_NL" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="article:published_time" content="2026-12-22" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Command Center — operations at a glance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Wat is een ABC-analyse en hoe gebruik je die voor je voorraad?" />
+  <meta name="twitter:description" content="Wat een ABC-analyse is, hoe je artikelen rangschikt op jaarlijkse verbruikswaarde, een rekenvoorbeeld, regels per klasse en veelgemaakte fouten." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/nl/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Wat is een ABC-analyse en hoe gebruik je die voor je voorraad?",
+    "description": "Wat een ABC-analyse is, hoe je artikelen rangschikt op jaarlijkse verbruikswaarde, een rekenvoorbeeld, regels per klasse en veelgemaakte fouten.",
+    "datePublished": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/nl/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/"
+    },
+    "inLanguage": "nl"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://fulcrumgrid.com/nl/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/nl/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "ABC-analyse",
+        "item": "https://fulcrumgrid.com/nl/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Wat is het verschil tussen een ABC-analyse en een Pareto-analyse?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Beide gaan ervan uit dat een klein aantal elementen het grootste deel van het effect verklaart. Met een Pareto-analyse kun je van alles rangschikken, zoals oorzaken van defecten of klachten. Een ABC-analyse past dat idee toe op voorraad en voegt drie klassen met verschillende controleregels toe."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Moet ik de kostprijs of de verkoopprijs gebruiken?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Gebruik de kostprijs per stuk, want die laat zien hoeveel geld er in de voorraad vastzit. Wil je weten welke producten het meest opleveren, maak dan een aparte ranglijst op brutomarge en vergelijk de twee."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Heeft een klein bedrijf met weinig artikelen iets aan een ABC-analyse?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ja. Met 50 artikelen kost de ranglijst minder dan een uur zodra de gegevens op orde zijn. Met een stuk of tien artikelen weet je het antwoord waarschijnlijk al, maar de cijfers kunnen je nog steeds verrassen."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kan een artikel van klasse veranderen?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ja, en dat is normaal. Vraag, kosten en assortiment veranderen, dus artikelen schuiven tussen klassen. Zit een artikel dicht bij een grens, wacht dan twee herzieningen op rij af voordat je de regels aanpast, zodat het niet steeds heen en weer springt."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/nl/" aria-label="FulcrumGrid home">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/nl/products/">Producten</a>
+        <a href="/nl/features/">Grid</a>
+        <a href="/nl/pricing/">Prijzen</a>
+        <a href="/nl/regions/">Regio's</a>
+        <a href="/nl/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/nl/contact/">Contact</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Taal">NL ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" hreflang="es" lang="es">Español</a>
+            <a href="/it/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" class="active" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/nl/contact/">Vraag een demo aan</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/nl/">Home</a> / <a href="/nl/blog/">Blog</a> / ABC-analyse</p>
+        <span class="tag tag-accent">Operaties</span>
+        <h1>Wat is een ABC-analyse en hoe gebruik je die voor je voorraad?</h1>
+        <p class="hero-intro">Wat een ABC-analyse is, hoe je artikelen rangschikt op jaarlijkse verbruikswaarde, een rekenvoorbeeld, regels per klasse en veelgemaakte fouten.</p>
+        <p class="mono"><time datetime="2026-12-22">22 december 2026</time> · 6 min lezen</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>Een ABC-analyse verdeelt je voorraad in drie klassen op basis van hoeveel geld er per jaar in elk artikel omgaat. Je vermenigvuldigt het jaarverbruik met de kostprijs per stuk, rangschikt de uitkomsten en splitst de lijst: A-artikelen zijn de weinige die het grootste deel van de waarde vertegenwoordigen, B-artikelen zitten in het midden en C-artikelen zijn de vele die nauwelijks meetellen. Het gaat niet om het label, maar om wat erop volgt: strakke controle waar geld op het spel staat, eenvoudige regels voor al het andere.</p><h2>Hoe bereken je een ABC-analyse?</h2><p>De maatstaf is de <strong>jaarlijkse verbruikswaarde = verbruikte of verkochte eenheden per jaar × kostprijs per stuk</strong>. Gebruik de kostprijs, niet de verkoopprijs, en het verbruik, niet de hoeveelheid op de plank.</p><h2>Wat zijn de gebruikelijke grenzen voor A, B en C?</h2><ul><li><strong>A-artikelen:</strong> ongeveer 10-20% van de artikelen, goed voor zo'n 70-80% van de jaarwaarde.</li><li><strong>B-artikelen:</strong> rond de 30% van de artikelen en 15-20% van de waarde.</li><li><strong>C-artikelen:</strong> de overige 50% of meer van de artikelen, met slechts zo'n 5-10% van de waarde.</li></ul><p>Dit zijn vuistregels, geen wetten. Zoek naar natuurlijke breuken in je eigen ranglijst en kies grenzen waarbij de A-klasse klein genoeg blijft om er bovenop te zitten.</p><h2>Hoe maak je een ABC-analyse in een spreadsheet?</h2><ul><li><strong>Exporteer de gegevens:</strong> één rij per artikel, met de verbruikte eenheden van de afgelopen 12 maanden en de huidige kostprijs per stuk.</li><li><strong>Bereken de waarde:</strong> vermenigvuldig in een nieuwe kolom de eenheden met de kostprijs.</li><li><strong>Sorteer:</strong> rangschik op die kolom, van hoog naar laag.</li><li><strong>Bepaal elk aandeel:</strong> deel de waarde van elk artikel door het totaal.</li><li><strong>Voeg het lopende totaal toe:</strong> tel elk aandeel op bij de aandelen erboven voor het cumulatieve percentage.</li><li><strong>Ken klassen toe:</strong> bijvoorbeeld A tot 80% cumulatief, B tot 95% en C voor de rest.</li><li><strong>Loop de lijst zelf na:</strong> controleer grensgevallen en alles wat vreemd oogt voordat je ernaar handelt.</li></ul><h2>Hoe ziet een rekenvoorbeeld eruit?</h2><p>Een klein bedrijf verkoopt en onderhoudt koffieapparatuur. Dit zijn de tien artikelen als eenheden per jaar × kostprijs per stuk in euro's, al gesorteerd:</p><ul><li><strong>Espressomachines:</strong> 40 × 900 = 36.000 (36%), cumulatief 36%</li><li><strong>Koffiemolens:</strong> 120 × 200 = 24.000 (24%), cumulatief 60%</li><li><strong>Koffiebonen (zakken van 1 kg):</strong> 1.500 × 12 = 18.000 (18%), cumulatief 78%</li><li><strong>Waterfilterpatronen:</strong> 400 × 20 = 8.000 (8%), cumulatief 86%</li><li><strong>Melkopschuimers:</strong> 100 × 50 = 5.000 (5%), cumulatief 91%</li><li><strong>Ontkalker:</strong> 500 × 8 = 4.000 (4%), cumulatief 95%</li><li><strong>Kopjessets:</strong> 100 × 20 = 2.000 (2%), cumulatief 97%</li><li><strong>Reinigingsborstels:</strong> 300 × 5 = 1.500 (1,5%), cumulatief 98,5%</li><li><strong>Machinepakkingen:</strong> 500 × 2 = 1.000 (1%), cumulatief 99,5%</li><li><strong>Pakken papieren filters:</strong> 250 × 2 = 500 (0,5%), cumulatief 100%</li></ul><p>Het totaal is € 100.000. Met grenzen op 80% en 95% vallen de eerste drie artikelen in klasse A (78% van de waarde), de volgende drie in klasse B (17%) en de laatste vier in klasse C (5%). Met maar tien artikelen is het aandeel A-artikelen groter dan normaal. Kijk eens naar de koffiebonen: met € 12 per zak lijken ze bijzaak, maar door het volume horen ze in klasse A.</p><h2>Hoe behandel je elke klasse anders?</h2><h3>A-artikelen: strakke controle</h3><p>Tel ze vaak, bijvoorbeeld maandelijks, en herzie elke maand de bestelpunten en prognoses. Bereken de veiligheidsvoorraad zorgvuldig, want elke extra week dekking legt echt geld vast. Steek hier je energie in leveranciers: onderhandel over prijs, kortere levertijden en kleinere, frequentere leveringen.</p><h3>B-artikelen: normale controle</h3><p>Tel ze ongeveer eens per kwartaal en herzie de bestelinstellingen in hetzelfde ritme. Standaardregels voor de veiligheidsvoorraad zijn meestal genoeg.</p><h3>C-artikelen: houd het simpel</h3><p>Tel ze een of twee keer per jaar. Bestel grotere hoeveelheden met langere tussenpozen en houd een ruime buffer aan: de voorraad is goedkoop, de tijd om haar te beheren niet. De uitzondering is alles wat volumineus of bederfelijk is, want daar brengt extra voorraad eigen kosten mee.</p><h2>Wat zijn de beperkingen van een ABC-analyse?</h2><ul><li><strong>Waarde is niet hetzelfde als belang:</strong> de pakking van € 2 is een C-artikel, maar zonder die pakking ligt de reparatie stil. Markeer kritieke artikelen apart en bescherm ze, ongeacht hun klasse.</li><li><strong>Seizoenen blijven onzichtbaar:</strong> een jaartotaal laat niet zien dat een artikel bijna volledig in twee maanden wordt verkocht.</li><li><strong>Nieuwe artikelen hebben geen historie:</strong> ze belanden automatisch in klasse C. Werk met een prognose en bekijk ze na zo'n drie maanden opnieuw.</li></ul><h2>Wat voegt een XYZ-analyse toe?</h2><p>Een XYZ-analyse rangschikt artikelen op hoe voorspelbaar de vraag is, meestal door de schommeling in de maandelijkse vraag te vergelijken met het gemiddelde.</p><ul><li><strong>X:</strong> stabiele vraag die makkelijk te voorspellen is.</li><li><strong>Y:</strong> wisselende vraag, vaak met een trend of seizoen.</li><li><strong>Z:</strong> onregelmatige vraag die moeilijk te voorspellen is.</li></ul><p>Samen leveren ze scherpere regels op. Een AX-artikel leent zich voor krappe, frequente aanvulling. Een AZ-artikel vraagt persoonlijke aandacht; soms kun je het beter alleen op bestelling inkopen. Een CX-artikel kun je automatisch laten nabestellen. Bij een CZ-artikel is de vraag of je het wel op voorraad moet houden.</p><h2>Wat zijn de meest gemaakte fouten?</h2><ul><li><strong>Rangschikken op het verkeerde getal:</strong> verkoopprijs, alleen aantallen of de huidige voorraad geven elk een ander antwoord.</li><li><strong>Te veel artikelen in klasse A:</strong> als alles prioriteit heeft, heeft niets prioriteit.</li><li><strong>Indelen zonder iets te doen:</strong> als telschema's en bestelregels niet veranderen, was de analyse alleen een spreadsheetoefening.</li></ul><h2>Hoe vaak moet je de analyse herhalen?</h2><p>Een of twee keer per jaar is voor de meeste kleine bedrijven genoeg; elk kwartaal is verstandig als je assortiment of de vraag snel verandert. Herhaal de analyse ook na een grote prijswijziging, een nieuwe productlijn of het verlies van een grote klant.</p><h2>Wat hoort er op je ABC-checklist?</h2><ul><li><strong>Gegevens:</strong> 12 maanden verbruik en actuele kostprijzen, zonder dubbele en uitgefaseerde artikelen.</li><li><strong>Klassen:</strong> grenzen afgesproken en vastgelegd, grensgevallen nagelopen.</li><li><strong>Uitzonderingen:</strong> kritieke, seizoensgebonden en nieuwe artikelen gemarkeerd.</li><li><strong>Regels:</strong> telfrequentie, herziening van bestelpunten en veiligheidsvoorraad per klasse bepaald.</li><li><strong>Eigenaarschap:</strong> één met naam genoemde persoon per klasse en een datum voor de volgende herziening.</li></ul><p>FulcrumGrid Command Center is geen voorraadsysteem; de voorraadgegevens en de ranglijst blijven dus in je spreadsheet of voorraadsoftware. Wat het wel kan, is de opvolging op koers houden: tel- en controletaken met eigenaren en deadlines, naast de kpi's die je zelf kiest, zoals voorraadnauwkeurigheid of voorraadtekorten. Welke hulpmiddelen je ook gebruikt, begin met één gerangschikte lijst en één aangepaste regel per klasse.</p>
+
+        <h2>Veelgestelde vragen</h2>
+        <details class="faq-item"><summary>Wat is het verschil tussen een ABC-analyse en een Pareto-analyse?</summary><p>Beide gaan ervan uit dat een klein aantal elementen het grootste deel van het effect verklaart. Met een Pareto-analyse kun je van alles rangschikken, zoals oorzaken van defecten of klachten. Een ABC-analyse past dat idee toe op voorraad en voegt drie klassen met verschillende controleregels toe.</p></details>
+        <details class="faq-item"><summary>Moet ik de kostprijs of de verkoopprijs gebruiken?</summary><p>Gebruik de kostprijs per stuk, want die laat zien hoeveel geld er in de voorraad vastzit. Wil je weten welke producten het meest opleveren, maak dan een aparte ranglijst op brutomarge en vergelijk de twee.</p></details>
+        <details class="faq-item"><summary>Heeft een klein bedrijf met weinig artikelen iets aan een ABC-analyse?</summary><p>Ja. Met 50 artikelen kost de ranglijst minder dan een uur zodra de gegevens op orde zijn. Met een stuk of tien artikelen weet je het antwoord waarschijnlijk al, maar de cijfers kunnen je nog steeds verrassen.</p></details>
+        <details class="faq-item"><summary>Kan een artikel van klasse veranderen?</summary><p>Ja, en dat is normaal. Vraag, kosten en assortiment veranderen, dus artikelen schuiven tussen klassen. Zit een artikel dicht bij een grens, wacht dan twee herzieningen op rij af voordat je de regels aanpast, zodat het niet steeds heen en weer springt.</p></details>
+
+        <p style="margin-top:32px"><a href="/nl/blog/"><span aria-hidden="true">←</span> Terug naar de blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Command Center</p>
+        <h2>Pak de opvolging net zo gedisciplineerd aan als de analyse</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Command Center maakt van telschema's en voorraadcontroles taken met eigenaren en deadlines, naast de kpi's die laten zien of ze werken.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/nl/products/command-center/">Ontdek Command Center</a>
+          <a class="btn btn-secondary" href="/nl/blog/">Terug naar de blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>De operationele ruggengraat voor moderne teams.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Producten</h5>
+          <a href="/nl/products/">Alle producten</a>
+          <a href="/nl/products/hr-suite/">HR Suite</a>
+          <a href="/nl/products/command-center/">Command Center</a>
+          <a href="/nl/products/collection/">Collection</a>
+          <a href="/nl/products/tms/">TMS</a>
+          <a href="/nl/products/assure/">Assure</a>
+          <a href="/nl/products/close/">Close</a>
+          <a href="/nl/products/consolidate/">Consolidate</a>
+          <a href="/nl/products/connect/">Connect</a>
+          <a href="/nl/custom-apps/">Apps op maat</a>
+        </div>
+        <div class="foot-col">
+          <h5>Grid</h5>
+          <a href="/nl/features/">Functies</a>
+          <a href="/nl/integrations/">Integraties</a>
+          <a href="/nl/how-it-works/">Hoe het werkt</a>
+          <a href="/nl/pricing/">Prijzen</a>
+          <a href="/nl/regions/">Regio's</a>
+          <a href="/nl/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Bedrijf</h5>
+          <a href="/nl/about/">Over ons</a>
+          <a href="/nl/faq/">FAQ</a>
+          <a href="/nl/contact/">Contact</a>
+          <a href="/nl/privacy/">Privacy</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Alle rechten voorbehouden.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>¿Qué es el análisis ABC y cómo se aplica al inventario? — FulcrumGrid</title>
+  <meta name="description" content="Qué es el análisis ABC, cómo ordenar los artículos por valor de consumo anual, un ejemplo con cifras, cómo gestionar cada clase y los errores más comunes." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="¿Qué es el análisis ABC y cómo se aplica al inventario?" />
+  <meta property="og:description" content="Qué es el análisis ABC, cómo ordenar los artículos por valor de consumo anual, un ejemplo con cifras, cómo gestionar cada clase y los errores más comunes." />
+  <meta property="og:url" content="https://fulcrumgrid.com/es/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-22" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Command Center — operations at a glance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="¿Qué es el análisis ABC y cómo se aplica al inventario?" />
+  <meta name="twitter:description" content="Qué es el análisis ABC, cómo ordenar los artículos por valor de consumo anual, un ejemplo con cifras, cómo gestionar cada clase y los errores más comunes." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/es/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "¿Qué es el análisis ABC y cómo se aplica al inventario?",
+    "description": "Qué es el análisis ABC, cómo ordenar los artículos por valor de consumo anual, un ejemplo con cifras, cómo gestionar cada clase y los errores más comunes.",
+    "datePublished": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/es/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/"
+    },
+    "inLanguage": "es"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Inicio",
+        "item": "https://fulcrumgrid.com/es/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/es/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Análisis ABC",
+        "item": "https://fulcrumgrid.com/es/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Qué diferencia hay entre el análisis ABC y el análisis de Pareto?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ambos parten de la idea de que unos pocos elementos explican la mayor parte del efecto. El análisis de Pareto puede ordenar cualquier cosa, como las causas de defectos o de reclamaciones. El análisis ABC aplica esa idea al inventario y añade tres clases con reglas de control distintas."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Debo usar el coste o el precio de venta?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Usa el coste unitario, porque refleja el dinero inmovilizado en el stock. Si quieres saber qué productos dejan más beneficio, haz una clasificación aparte por margen bruto y compara las dos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Le sirve el análisis ABC a una pequeña empresa con pocos artículos?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Con 50 artículos, la clasificación lleva menos de una hora una vez que los datos están limpios. Con unos diez artículos probablemente ya conozcas la respuesta, pero las cifras aún pueden sorprenderte."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Puede un artículo cambiar de clase?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí, y es normal. La demanda, los costes y la gama cambian, así que los artículos pasan de una clase a otra. Si un artículo está cerca de un límite, espera a dos revisiones seguidas antes de cambiar sus reglas, para que no esté saltando continuamente de una a otra."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/es/" aria-label="Inicio de FulcrumGrid">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/es/products/">Productos</a>
+        <a href="/es/features/">Cuadrícula</a>
+        <a href="/es/pricing/">Precios</a>
+        <a href="/es/regions/">Regiones</a>
+        <a href="/es/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/es/contact/">Contacto</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Idioma">ES ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" class="active" hreflang="es" lang="es">Español</a>
+            <a href="/it/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/es/contact/">Solicitar una demo</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/es/">Inicio</a> / <a href="/es/blog/">Blog</a> / Análisis ABC</p>
+        <span class="tag tag-accent">Operaciones</span>
+        <h1>¿Qué es el análisis ABC y cómo se aplica al inventario?</h1>
+        <p class="hero-intro">Qué es el análisis ABC, cómo ordenar los artículos por valor de consumo anual, un ejemplo con cifras, cómo gestionar cada clase y los errores más comunes.</p>
+        <p class="mono"><time datetime="2026-12-22">22 de diciembre de 2026</time> · 6 min de lectura</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>El análisis ABC es una forma de repartir el inventario en tres clases según el dinero que mueve cada artículo al año. Se multiplican las unidades anuales por el coste unitario, se ordenan los resultados y se divide la lista: los artículos A son los pocos que concentran la mayor parte del valor, los B quedan en el medio y los C son los muchos que apenas pesan. Lo importante no es la etiqueta, sino lo que viene después: un control estricto donde hay dinero en juego y reglas sencillas en todo lo demás.</p><h2>¿Cómo se calcula el análisis ABC?</h2><p>La medida es el <strong>valor de consumo anual = unidades consumidas o vendidas al año × coste unitario</strong>. Usa el coste, no el precio de venta, y el consumo, no la cantidad que hay en la estantería.</p><h2>¿Cuáles son los límites habituales de las clases A, B y C?</h2><ul><li><strong>Artículos A:</strong> aproximadamente el 10-20 % de los artículos, que suman en torno al 70-80 % del valor anual.</li><li><strong>Artículos B:</strong> alrededor del 30 % de los artículos y el 15-20 % del valor.</li><li><strong>Artículos C:</strong> el resto, es decir, el 50 % o más de los artículos, con solo un 5-10 % del valor, más o menos.</li></ul><p>Son reglas orientativas, no leyes. Busca los saltos naturales en tu propia clasificación y elige unos límites que dejen una clase A lo bastante pequeña para controlarla de cerca.</p><h2>¿Cómo se hace un análisis ABC en una hoja de cálculo?</h2><ul><li><strong>Exporta los datos:</strong> una fila por artículo, con las unidades consumidas en los últimos 12 meses y el coste unitario actual.</li><li><strong>Calcula el valor:</strong> multiplica las unidades por el coste unitario en una columna nueva.</li><li><strong>Ordena:</strong> clasifica por esa columna, de mayor a menor.</li><li><strong>Calcula el peso de cada artículo:</strong> divide su valor entre el total.</li><li><strong>Añade el acumulado:</strong> suma cada porcentaje a los anteriores para obtener el porcentaje acumulado.</li><li><strong>Asigna las clases:</strong> por ejemplo, A hasta el 80 % acumulado, B hasta el 95 % y C para el resto.</li><li><strong>Revisa a mano:</strong> comprueba los artículos que rozan los límites y todo lo que parezca raro antes de tomar decisiones.</li></ul><h2>¿Cómo sería un ejemplo con cifras?</h2><p>Una pequeña empresa vende y repara equipos de café. Estos son sus diez artículos, expresados como unidades anuales × coste unitario en euros y ya ordenados:</p><ul><li><strong>Cafeteras espresso:</strong> 40 × 900 = 36.000 (36 %), acumulado 36 %</li><li><strong>Molinillos de café:</strong> 120 × 200 = 24.000 (24 %), acumulado 60 %</li><li><strong>Café en grano (bolsas de 1 kg):</strong> 1.500 × 12 = 18.000 (18 %), acumulado 78 %</li><li><strong>Cartuchos de filtro de agua:</strong> 400 × 20 = 8.000 (8 %), acumulado 86 %</li><li><strong>Espumadores de leche:</strong> 100 × 50 = 5.000 (5 %), acumulado 91 %</li><li><strong>Descalcificador:</strong> 500 × 8 = 4.000 (4 %), acumulado 95 %</li><li><strong>Juegos de tazas:</strong> 100 × 20 = 2.000 (2 %), acumulado 97 %</li><li><strong>Cepillos de limpieza:</strong> 300 × 5 = 1.500 (1,5 %), acumulado 98,5 %</li><li><strong>Juntas para cafeteras:</strong> 500 × 2 = 1.000 (1 %), acumulado 99,5 %</li><li><strong>Paquetes de filtros de papel:</strong> 250 × 2 = 500 (0,5 %), acumulado 100 %</li></ul><p>El total es de 100.000 €. Con límites en el 80 % y el 95 %, los tres primeros artículos son de clase A (78 % del valor), los tres siguientes de clase B (17 %) y los cuatro últimos de clase C (5 %). Con solo diez artículos, la proporción de artículos A es mayor de lo habitual. Fíjate en el café en grano: a 12 € la bolsa parece secundario, pero el volumen lo coloca en la clase A.</p><h2>¿Cómo conviene tratar cada clase?</h2><h3>Artículos A: control estrecho</h3><p>Cuéntalos a menudo, por ejemplo cada mes, y revisa mensualmente los puntos de reorden y las previsiones. Calcula con cuidado el stock de seguridad, porque cada semana extra de cobertura inmoviliza dinero de verdad. Centra aquí el esfuerzo con los proveedores: negocia el precio, plazos de entrega más cortos y entregas más pequeñas y frecuentes.</p><h3>Artículos B: control rutinario</h3><p>Cuéntalos más o menos una vez al trimestre y revisa los parámetros de reposición al mismo ritmo. Suelen bastar unas reglas estándar de stock de seguridad.</p><h3>Artículos C: que sea sencillo</h3><p>Cuéntalos una o dos veces al año. Pide cantidades mayores con menos frecuencia y mantén un margen holgado, porque ese stock es barato y el tiempo que dedicas a gestionarlo, no. La excepción es todo lo voluminoso o perecedero, donde el stock adicional tiene su propio coste.</p><h2>¿Qué limitaciones tiene el análisis ABC?</h2><ul><li><strong>El valor no es la criticidad:</strong> la junta de 2 € es un artículo C y, sin embargo, sin ella la reparación se detiene. Señala aparte los artículos críticos y protégelos sea cual sea su clase.</li><li><strong>La estacionalidad queda oculta:</strong> un total anual no muestra que un artículo se vende casi por completo en dos meses.</li><li><strong>Los artículos nuevos no tienen historial:</strong> acaban por defecto en la clase C. Usa una previsión y revísalos al cabo de unos tres meses.</li></ul><h2>¿Qué aporta el análisis XYZ?</h2><p>El análisis XYZ clasifica los artículos según lo previsible que es su demanda, normalmente comparando la variación de la demanda mensual con su media.</p><ul><li><strong>X:</strong> demanda estable y fácil de prever.</li><li><strong>Y:</strong> demanda variable, a menudo con una tendencia o una temporada.</li><li><strong>Z:</strong> demanda irregular y difícil de prever.</li></ul><p>Combinar ambos permite reglas más precisas. A un artículo AX le va bien una reposición ajustada y frecuente. Un artículo AZ necesita atención personal y a veces es mejor comprarlo solo bajo pedido. Un artículo CX puede reponerse de forma automática. Un artículo CZ plantea la duda de si merece la pena tenerlo en stock.</p><h2>¿Cuáles son los errores más comunes?</h2><ul><li><strong>Ordenar por la cifra equivocada:</strong> el precio de venta, las unidades por sí solas o las existencias actuales dan cada uno una respuesta distinta.</li><li><strong>Meter demasiados artículos en la clase A:</strong> si todo es prioritario, nada lo es.</li><li><strong>Clasificar sin actuar:</strong> si no cambian el calendario de recuentos ni las reglas de pedido, el análisis no habrá sido más que un ejercicio de hoja de cálculo.</li></ul><h2>¿Cada cuánto conviene repetirlo?</h2><p>Una o dos veces al año es suficiente para la mayoría de las pequeñas empresas, y hacerlo cada trimestre es razonable si tu gama o tu demanda cambian deprisa. Repítelo también tras un cambio importante de precios, el lanzamiento de una nueva línea de productos o la pérdida de un gran cliente.</p><h2>¿Qué debe incluir tu lista de comprobación ABC?</h2><ul><li><strong>Datos:</strong> 12 meses de consumo y costes unitarios actuales, sin duplicados ni artículos descatalogados.</li><li><strong>Clases:</strong> límites acordados y por escrito, con los casos dudosos revisados.</li><li><strong>Excepciones:</strong> artículos críticos, estacionales y nuevos señalados.</li><li><strong>Reglas:</strong> frecuencia de recuento, revisión de pedidos y stock de seguridad definidos para cada clase.</li><li><strong>Responsables:</strong> una persona concreta por clase y una fecha para la próxima revisión.</li></ul><p>FulcrumGrid Command Center no es un sistema de gestión de inventario, así que los datos de stock y la clasificación siguen en tu hoja de cálculo o en tu programa de almacén. Lo que sí puede hacer es mantener al día el seguimiento: tareas de recuento y revisión con responsables y fechas límite, junto a los indicadores que decidas seguir, como la exactitud del inventario o las roturas de stock. Uses las herramientas que uses, empieza por una sola lista ordenada y una sola regla nueva por clase.</p>
+
+        <h2>Preguntas frecuentes</h2>
+        <details class="faq-item"><summary>¿Qué diferencia hay entre el análisis ABC y el análisis de Pareto?</summary><p>Ambos parten de la idea de que unos pocos elementos explican la mayor parte del efecto. El análisis de Pareto puede ordenar cualquier cosa, como las causas de defectos o de reclamaciones. El análisis ABC aplica esa idea al inventario y añade tres clases con reglas de control distintas.</p></details>
+        <details class="faq-item"><summary>¿Debo usar el coste o el precio de venta?</summary><p>Usa el coste unitario, porque refleja el dinero inmovilizado en el stock. Si quieres saber qué productos dejan más beneficio, haz una clasificación aparte por margen bruto y compara las dos.</p></details>
+        <details class="faq-item"><summary>¿Le sirve el análisis ABC a una pequeña empresa con pocos artículos?</summary><p>Sí. Con 50 artículos, la clasificación lleva menos de una hora una vez que los datos están limpios. Con unos diez artículos probablemente ya conozcas la respuesta, pero las cifras aún pueden sorprenderte.</p></details>
+        <details class="faq-item"><summary>¿Puede un artículo cambiar de clase?</summary><p>Sí, y es normal. La demanda, los costes y la gama cambian, así que los artículos pasan de una clase a otra. Si un artículo está cerca de un límite, espera a dos revisiones seguidas antes de cambiar sus reglas, para que no esté saltando continuamente de una a otra.</p></details>
+
+        <p style="margin-top:32px"><a href="/es/blog/"><span aria-hidden="true">←</span> Volver al blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Command Center</p>
+        <h2>Haz un seguimiento tan riguroso como el análisis</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Command Center convierte los calendarios de recuento y las revisiones de stock en tareas con responsables y fechas límite, junto a los indicadores que muestran si están dando resultado.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/es/products/command-center/">Explorar Command Center</a>
+          <a class="btn btn-secondary" href="/es/blog/">Volver al blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>La columna vertebral operativa de los equipos modernos.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Productos</h5>
+          <a href="/es/products/">Todos los productos</a>
+          <a href="/es/products/hr-suite/">HR Suite</a>
+          <a href="/es/products/command-center/">Command Center</a>
+          <a href="/es/products/collection/">Collection</a>
+          <a href="/es/products/tms/">TMS</a>
+          <a href="/es/products/assure/">Assure</a>
+          <a href="/es/products/close/">Close</a>
+          <a href="/es/products/consolidate/">Consolidate</a>
+          <a href="/es/products/connect/">Connect</a>
+          <a href="/es/custom-apps/">Apps a medida</a>
+        </div>
+        <div class="foot-col">
+          <h5>Cuadrícula</h5>
+          <a href="/es/features/">Funciones</a>
+          <a href="/es/integrations/">Integraciones</a>
+          <a href="/es/how-it-works/">Cómo funciona</a>
+          <a href="/es/pricing/">Precios</a>
+          <a href="/es/regions/">Regiones</a>
+          <a href="/es/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Empresa</h5>
+          <a href="/es/about/">Acerca de</a>
+          <a href="/es/faq/">FAQ</a>
+          <a href="/es/contact/">Contacto</a>
+          <a href="/es/privacy/">Privacidad</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Todos los derechos reservados.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>

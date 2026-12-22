@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>Qu'est-ce que l'analyse ABC et comment l'appliquer aux stocks ? — FulcrumGrid</title>
+  <meta name="description" content="L'analyse ABC expliquée : classer ses articles par valeur de consommation annuelle dans un tableur, un exemple chiffré et la bonne gestion de chaque classe." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Qu'est-ce que l'analyse ABC et comment l'appliquer aux stocks ?" />
+  <meta property="og:description" content="L'analyse ABC expliquée : classer ses articles par valeur de consommation annuelle dans un tableur, un exemple chiffré et la bonne gestion de chaque classe." />
+  <meta property="og:url" content="https://fulcrumgrid.com/fr/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-22" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Command Center — operations at a glance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Qu'est-ce que l'analyse ABC et comment l'appliquer aux stocks ?" />
+  <meta name="twitter:description" content="L'analyse ABC expliquée : classer ses articles par valeur de consommation annuelle dans un tableur, un exemple chiffré et la bonne gestion de chaque classe." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/fr/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Qu'est-ce que l'analyse ABC et comment l'appliquer aux stocks ?",
+    "description": "L'analyse ABC expliquée : classer ses articles par valeur de consommation annuelle dans un tableur, un exemple chiffré et la bonne gestion de chaque classe.",
+    "datePublished": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/fr/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/"
+    },
+    "inLanguage": "fr"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://fulcrumgrid.com/fr/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/fr/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Analyse ABC",
+        "item": "https://fulcrumgrid.com/fr/blog/what-is-abc-analysis-and-how-do-you-use-it-for-inventory/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quelle différence entre l'analyse ABC et l'analyse de Pareto ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Les deux reposent sur l'idée que quelques éléments expliquent l'essentiel de l'effet. L'analyse de Pareto peut classer n'importe quoi, comme les causes de défauts ou de réclamations. L'analyse ABC applique cette idée aux stocks et y ajoute trois classes, avec des règles de contrôle différentes."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Faut-il utiliser le coût ou le prix de vente ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Utilisez le coût unitaire, car il reflète l'argent immobilisé dans le stock. Pour savoir quels produits rapportent le plus, établissez un classement distinct par marge brute et comparez les deux."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "L'analyse ABC est-elle utile à une petite entreprise qui a peu d'articles ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Avec 50 articles, le classement prend moins d'une heure une fois les données propres. Avec une dizaine d'articles, vous connaissez sans doute déjà la réponse, mais les chiffres peuvent quand même vous surprendre."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Un article peut-il changer de classe ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui, et c'est normal. La demande, les coûts et la gamme évoluent, donc les articles passent d'une classe à l'autre. Si un article est proche d'un seuil, attendez deux révisions consécutives avant de changer ses règles, pour éviter des allers-retours incessants."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/fr/" aria-label="Accueil FulcrumGrid">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/fr/products/">Produits</a>
+        <a href="/fr/features/">Grille</a>
+        <a href="/fr/pricing/">Tarifs</a>
+        <a href="/fr/regions/">Régions</a>
+        <a href="/fr/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/fr/contact/">Contact</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Langue">FR ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" class="active" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" hreflang="es" lang="es">Español</a>
+            <a href="/it/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/fr/contact/">Demander une démo</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/fr/">Accueil</a> / <a href="/fr/blog/">Blog</a> / Analyse ABC</p>
+        <span class="tag tag-accent">Opérations</span>
+        <h1>Qu'est-ce que l'analyse ABC et comment l'appliquer aux stocks ?</h1>
+        <p class="hero-intro">L'analyse ABC expliquée : classer ses articles par valeur de consommation annuelle dans un tableur, un exemple chiffré et la bonne gestion de chaque classe.</p>
+        <p class="mono"><time datetime="2026-12-22">22 décembre 2026</time> · 6 min de lecture</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>L'analyse ABC consiste à répartir les stocks en trois classes selon l'argent qui transite par chaque article en un an. On multiplie les quantités annuelles par le coût unitaire, on classe les résultats, puis on découpe la liste : les articles A sont les quelques références qui concentrent l'essentiel de la valeur, les articles B se situent au milieu, et les articles C sont les nombreuses références qui pèsent très peu. L'important n'est pas l'étiquette, mais ce qu'on en fait : un contrôle serré là où l'argent est en jeu, des règles simples partout ailleurs.</p><h2>Comment calcule-t-on une analyse ABC ?</h2><p>L'indicateur est la <strong>valeur de consommation annuelle = quantités consommées ou vendues par an × coût unitaire</strong>. Prenez le coût, pas le prix de vente, et la consommation, pas la quantité en rayon.</p><h2>Quels sont les seuils habituels des classes A, B et C ?</h2><ul><li><strong>Articles A :</strong> environ 10 à 20 % des articles, pour 70 à 80 % de la valeur annuelle.</li><li><strong>Articles B :</strong> environ 30 % des articles et 15 à 20 % de la valeur.</li><li><strong>Articles C :</strong> les 50 % restants ou plus, pour seulement 5 à 10 % de la valeur environ.</li></ul><p>Ce sont des ordres de grandeur, pas des lois. Repérez les ruptures naturelles dans votre propre classement et choisissez des seuils qui gardent une classe A assez réduite pour être suivie de près.</p><h2>Comment réaliser une analyse ABC dans un tableur ?</h2><ul><li><strong>Exportez les données :</strong> une ligne par article, avec les quantités consommées sur les 12 derniers mois et le coût unitaire actuel.</li><li><strong>Calculez la valeur :</strong> multipliez les quantités par le coût unitaire dans une nouvelle colonne.</li><li><strong>Triez :</strong> classez selon cette colonne, de la valeur la plus élevée à la plus faible.</li><li><strong>Calculez la part de chaque article :</strong> divisez sa valeur par le total.</li><li><strong>Ajoutez le cumul :</strong> additionnez chaque part à celles qui la précèdent pour obtenir le pourcentage cumulé.</li><li><strong>Attribuez les classes :</strong> par exemple, A jusqu'à 80 % cumulés, B jusqu'à 95 %, C pour le reste.</li><li><strong>Relisez à la main :</strong> vérifiez les articles proches des seuils et tout ce qui paraît étrange avant d'en tirer des décisions.</li></ul><h2>À quoi ressemble un exemple chiffré ?</h2><p>Une petite entreprise vend et entretient du matériel à café. Voici ses dix articles, sous la forme quantités annuelles × coût unitaire en euros, déjà triés :</p><ul><li><strong>Machines à expresso :</strong> 40 × 900 = 36 000 (36 %), cumul 36 %</li><li><strong>Moulins à café :</strong> 120 × 200 = 24 000 (24 %), cumul 60 %</li><li><strong>Café en grains (sachets de 1 kg) :</strong> 1 500 × 12 = 18 000 (18 %), cumul 78 %</li><li><strong>Cartouches filtrantes :</strong> 400 × 20 = 8 000 (8 %), cumul 86 %</li><li><strong>Mousseurs à lait :</strong> 100 × 50 = 5 000 (5 %), cumul 91 %</li><li><strong>Détartrant :</strong> 500 × 8 = 4 000 (4 %), cumul 95 %</li><li><strong>Services de tasses :</strong> 100 × 20 = 2 000 (2 %), cumul 97 %</li><li><strong>Brosses de nettoyage :</strong> 300 × 5 = 1 500 (1,5 %), cumul 98,5 %</li><li><strong>Joints de machine :</strong> 500 × 2 = 1 000 (1 %), cumul 99,5 %</li><li><strong>Paquets de filtres en papier :</strong> 250 × 2 = 500 (0,5 %), cumul 100 %</li></ul><p>Le total est de 100 000 €. Avec des seuils à 80 % et 95 %, les trois premiers articles sont en classe A (78 % de la valeur), les trois suivants en classe B (17 %) et les quatre derniers en classe C (5 %). Avec dix articles seulement, la proportion d'articles A est plus élevée que d'habitude. Remarquez le café en grains : à 12 € le sachet, il paraît secondaire, mais son volume le place en classe A.</p><h2>Comment gérer chaque classe différemment ?</h2><h3>Articles A : un contrôle serré</h3><p>Comptez-les souvent, par exemple chaque mois, et révisez tous les mois les points de commande et les prévisions. Calculez le stock de sécurité avec soin, car chaque semaine de couverture supplémentaire immobilise de la trésorerie. C'est ici que doit porter l'effort auprès des fournisseurs : négociez le prix, des délais d'approvisionnement plus courts et des livraisons plus petites et plus fréquentes.</p><h3>Articles B : un contrôle courant</h3><p>Comptez-les environ une fois par trimestre et révisez les paramètres de réapprovisionnement au même rythme. Des règles standard de stock de sécurité suffisent en général.</p><h3>Articles C : rester simple</h3><p>Comptez-les une ou deux fois par an. Commandez de plus grandes quantités, moins souvent, et gardez une marge confortable : ce stock coûte peu, contrairement au temps passé à le gérer. L'exception : tout ce qui est encombrant ou périssable, car le stock supplémentaire a alors son propre coût.</p><h2>Quelles sont les limites de l'analyse ABC ?</h2><ul><li><strong>La valeur n'est pas la criticité :</strong> le joint à 2 € est un article C, et pourtant, sans lui, la réparation s'arrête. Signalez à part les articles critiques et protégez-les, quelle que soit leur classe.</li><li><strong>La saisonnalité est masquée :</strong> un total annuel ne montre pas qu'un article se vend presque entièrement en deux mois.</li><li><strong>Les nouveaux articles n'ont pas d'historique :</strong> ils tombent par défaut en classe C. Appuyez-vous sur une prévision et réexaminez-les au bout d'environ trois mois.</li></ul><h2>Qu'apporte l'analyse XYZ ?</h2><p>L'analyse XYZ classe les articles selon la prévisibilité de leur demande, en général en comparant les variations de la demande mensuelle à sa moyenne.</p><ul><li><strong>X :</strong> une demande régulière, facile à prévoir.</li><li><strong>Y :</strong> une demande variable, souvent liée à une tendance ou à une saison.</li><li><strong>Z :</strong> une demande irrégulière, difficile à prévoir.</li></ul><p>Croiser les deux donne des règles plus fines. Un article AX se prête à un réapprovisionnement fréquent en flux tendu. Un article AZ demande une attention personnelle, et mieux vaut parfois ne l'acheter qu'à la commande. Un article CX peut être réapprovisionné automatiquement. Quant à un article CZ, on peut se demander s'il faut vraiment le tenir en stock.</p><h2>Quelles sont les erreurs les plus fréquentes ?</h2><ul><li><strong>Classer sur le mauvais chiffre :</strong> le prix de vente, les quantités seules ou le stock disponible donnent tous une réponse différente.</li><li><strong>Mettre trop d'articles en classe A :</strong> si tout est prioritaire, rien ne l'est.</li><li><strong>Classer sans agir :</strong> si le calendrier des comptages et les règles de commande ne changent pas, l'analyse n'aura été qu'un exercice de tableur.</li></ul><h2>À quelle fréquence faut-il la refaire ?</h2><p>Une à deux fois par an convient à la plupart des petites entreprises ; un rythme trimestriel est judicieux si votre gamme ou votre demande évolue vite. Refaites-la aussi après une forte variation de prix, le lancement d'une nouvelle gamme ou la perte d'un gros client.</p><h2>Que doit contenir votre check-list ABC ?</h2><ul><li><strong>Données :</strong> 12 mois de consommation et des coûts unitaires à jour, sans doublons ni articles arrêtés.</li><li><strong>Classes :</strong> des seuils convenus et consignés par écrit, et les articles proches des seuils vérifiés.</li><li><strong>Exceptions :</strong> les articles critiques, saisonniers et nouveaux signalés.</li><li><strong>Règles :</strong> la fréquence de comptage, la révision des commandes et le stock de sécurité définis pour chaque classe.</li><li><strong>Responsabilités :</strong> une personne désignée par classe et une date pour la prochaine révision.</li></ul><p>FulcrumGrid Command Center n'est pas un logiciel de gestion des stocks : les données de stock et le classement restent donc dans votre tableur ou votre logiciel de stock. En revanche, il peut assurer le suivi : des tâches de comptage et de révision avec des responsables et des échéances, à côté des indicateurs que vous choisissez de suivre, comme la fiabilité des stocks ou les ruptures. Quels que soient vos outils, commencez par une seule liste classée et une seule règle modifiée par classe.</p>
+
+        <h2>Questions fréquentes</h2>
+        <details class="faq-item"><summary>Quelle différence entre l'analyse ABC et l'analyse de Pareto ?</summary><p>Les deux reposent sur l'idée que quelques éléments expliquent l'essentiel de l'effet. L'analyse de Pareto peut classer n'importe quoi, comme les causes de défauts ou de réclamations. L'analyse ABC applique cette idée aux stocks et y ajoute trois classes, avec des règles de contrôle différentes.</p></details>
+        <details class="faq-item"><summary>Faut-il utiliser le coût ou le prix de vente ?</summary><p>Utilisez le coût unitaire, car il reflète l'argent immobilisé dans le stock. Pour savoir quels produits rapportent le plus, établissez un classement distinct par marge brute et comparez les deux.</p></details>
+        <details class="faq-item"><summary>L'analyse ABC est-elle utile à une petite entreprise qui a peu d'articles ?</summary><p>Oui. Avec 50 articles, le classement prend moins d'une heure une fois les données propres. Avec une dizaine d'articles, vous connaissez sans doute déjà la réponse, mais les chiffres peuvent quand même vous surprendre.</p></details>
+        <details class="faq-item"><summary>Un article peut-il changer de classe ?</summary><p>Oui, et c'est normal. La demande, les coûts et la gamme évoluent, donc les articles passent d'une classe à l'autre. Si un article est proche d'un seuil, attendez deux révisions consécutives avant de changer ses règles, pour éviter des allers-retours incessants.</p></details>
+
+        <p style="margin-top:32px"><a href="/fr/blog/"><span aria-hidden="true">←</span> Retour au blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Command Center</p>
+        <h2>Un suivi aussi rigoureux que votre analyse</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Command Center transforme les calendriers de comptage et les revues de stock en tâches avec responsables et échéances, à côté des indicateurs qui montrent si elles portent leurs fruits.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/fr/products/command-center/">Découvrir Command Center</a>
+          <a class="btn btn-secondary" href="/fr/blog/">Retour au blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>L'épine dorsale opérationnelle des équipes modernes.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Produits</h5>
+          <a href="/fr/products/">Tous les produits</a>
+          <a href="/fr/products/hr-suite/">HR Suite</a>
+          <a href="/fr/products/command-center/">Command Center</a>
+          <a href="/fr/products/collection/">Collection</a>
+          <a href="/fr/products/tms/">TMS</a>
+          <a href="/fr/products/assure/">Assure</a>
+          <a href="/fr/products/close/">Close</a>
+          <a href="/fr/products/consolidate/">Consolidate</a>
+          <a href="/fr/products/connect/">Connect</a>
+          <a href="/fr/custom-apps/">Applications sur mesure</a>
+        </div>
+        <div class="foot-col">
+          <h5>Grille</h5>
+          <a href="/fr/features/">Fonctionnalités</a>
+          <a href="/fr/integrations/">Intégrations</a>
+          <a href="/fr/how-it-works/">Comment ça marche</a>
+          <a href="/fr/pricing/">Tarifs</a>
+          <a href="/fr/regions/">Régions</a>
+          <a href="/fr/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Entreprise</h5>
+          <a href="/fr/about/">À propos</a>
+          <a href="/fr/faq/">FAQ</a>
+          <a href="/fr/contact/">Contact</a>
+          <a href="/fr/privacy/">Confidentialité</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Tous droits réservés.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>
