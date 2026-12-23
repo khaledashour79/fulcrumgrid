@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>What Is the Critical Path Method and How Do You Use It? — FulcrumGrid</title>
+  <meta name="description" content="What the critical path method is, how to calculate early and late dates and float, a worked shop-opening example, ways to shorten a schedule, and its limits." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="What Is the Critical Path Method and How Do You Use It?" />
+  <meta property="og:description" content="What the critical path method is, how to calculate early and late dates and float, a worked shop-opening example, ways to shorten a schedule, and its limits." />
+  <meta property="og:url" content="https://fulcrumgrid.com/blog/what-is-the-critical-path-method-and-how-do-you-use-it/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-23" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Command Center — operations at a glance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="What Is the Critical Path Method and How Do You Use It?" />
+  <meta name="twitter:description" content="What the critical path method is, how to calculate early and late dates and float, a worked shop-opening example, ways to shorten a schedule, and its limits." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/blog/what-is-the-critical-path-method-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-the-critical-path-method-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-the-critical-path-method-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-the-critical-path-method-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-the-critical-path-method-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-the-critical-path-method-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-the-critical-path-method-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-the-critical-path-method-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-the-critical-path-method-and-how-do-you-use-it/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "What Is the Critical Path Method and How Do You Use It?",
+    "description": "What the critical path method is, how to calculate early and late dates and float, a worked shop-opening example, ways to shorten a schedule, and its limits.",
+    "datePublished": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/blog/what-is-the-critical-path-method-and-how-do-you-use-it/"
+    },
+    "inLanguage": "en"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://fulcrumgrid.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Critical Path Method",
+        "item": "https://fulcrumgrid.com/blog/what-is-the-critical-path-method-and-how-do-you-use-it/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the difference between total float and free float?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Total float is how long a task can slip without delaying the project. Free float is how long it can slip without delaying the next task. In the example, B has 4 days of total float but no free float, because E is due to start as soon as B ends."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can a project have more than one critical path?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. If two paths are equally long and both are the longest, both are critical. Shortening the project then means shortening both, or a task they share."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need special software for the critical path method?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Up to about 20 or 30 tasks, a spreadsheet or even sticky notes on a wall will do. With more tasks or frequent changes, planning software that recalculates the dates saves time and errors."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between CPM and PERT?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "CPM traditionally uses one duration per task. PERT uses three, optimistic, most likely and pessimistic, and works out a weighted average. PERT suits work with little past experience to go on, and the two are often combined."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/" aria-label="FulcrumGrid home">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/products/">Products</a>
+        <a href="/features/">Grid</a>
+        <a href="/pricing/">Pricing</a>
+        <a href="/regions/">Regions</a>
+        <a href="/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <div class="head-cta">
+        <details class="lang-dd">
+          <summary aria-label="Language">EN ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/blog/" class="active" hreflang="en" lang="en">English</a>
+            <a href="/ar/blog/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/blog/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/blog/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/blog/" hreflang="es" lang="es">Español</a>
+            <a href="/it/blog/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/blog/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/contact/">Request a demo</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/">Home</a> / <a href="/blog/">Blog</a> / Critical Path Method</p>
+        <span class="tag tag-accent">Operations</span>
+        <h1>What Is the Critical Path Method and How Do You Use It?</h1>
+        <p class="hero-intro">What the critical path method is, how to calculate early and late dates and float, a worked shop-opening example, ways to shorten a schedule, and its limits.</p>
+        <p class="mono"><time datetime="2026-12-23">December 23, 2026</time> · 6 min read</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>The critical path method (CPM) is a way of finding which tasks decide when a project will finish. You list the tasks, estimate how long each takes, note which ones must wait for others, and calculate the longest chain from start to end. That chain is the critical path. If a task on it slips by a day, the project finishes a day late, unless you recover the time elsewhere. Tasks off the path have some slack, known as float.</p><h2>When is the critical path method worth using?</h2><p>It pays off when a project has a deadline that matters, several tasks running in parallel, and real dependencies between them: an office move, a shop opening, a system change. For a handful of tasks done one after another, a simple list is enough.</p><h2>How do you find the critical path step by step?</h2><ul><li><strong>List the tasks:</strong> include everything that takes time, also waiting for deliveries or approvals.</li><li><strong>Estimate durations:</strong> use one unit throughout, usually working days, and ask the person who will do the work.</li><li><strong>Set the dependencies:</strong> for each task, write down which tasks must be finished before it can start.</li><li><strong>Do the forward pass:</strong> work from start to end. A task's early start is the latest early finish among its predecessors, and its early finish is early start + duration.</li><li><strong>Do the backward pass:</strong> work from the end back to the start. A task's late finish is the earliest late start among its successors, and its late start is late finish − duration.</li><li><strong>Calculate the float:</strong> late start − early start. Tasks with zero float form the critical path.</li></ul><h2>What does a worked example look like?</h2><p>Imagine a small shop opening with eight tasks. Durations are in working days.</p><ul><li><strong>A. Agree layout and budget:</strong> 5 days, no predecessor</li><li><strong>B. Order shelving and till, await delivery:</strong> 10 days, after A</li><li><strong>C. Fit out the premises:</strong> 15 days, after A</li><li><strong>D. Hire and train staff:</strong> 12 days, after A</li><li><strong>E. Set up and test the till:</strong> 4 days, after B</li><li><strong>F. Install the shelving:</strong> 3 days, after B and C</li><li><strong>G. Stock the shelves and do final checks:</strong> 2 days, after E and F</li><li><strong>H. Open the shop:</strong> 1 day, after D and G</li></ul><p>The two passes give the results below. Times count completed working days, so “start 5” means the task can begin once five days have passed.</p><ul><li><strong>A:</strong> early 0–5, late 0–5, float 0</li><li><strong>B:</strong> early 5–15, late 9–19, float 4</li><li><strong>C:</strong> early 5–20, late 5–20, float 0</li><li><strong>D:</strong> early 5–17, late 13–25, float 8</li><li><strong>E:</strong> early 15–19, late 19–23, float 4</li><li><strong>F:</strong> early 20–23, late 20–23, float 0</li><li><strong>G:</strong> early 23–25, late 23–25, float 0</li><li><strong>H:</strong> early 25–26, late 25–26, float 0</li></ul><p>The critical path is A–C–F–G–H: 5 + 15 + 3 + 2 + 1 = 26 days. The next longest path, A–B–E–G–H, takes 5 + 10 + 4 + 2 + 1 = 22 days.</p><h2>How do you use float?</h2><p>Float tells you where a delay is harmless and where it is not. Hiring can run up to 8 days late without moving the opening, so the fit-out deserves your attention first.</p><p>Be careful, because float is often shared along a path. B and E have 4 days between them, not 4 each. If the delivery arrives 4 days late, setting up the till has no float left.</p><h2>How can you shorten the schedule?</h2><p>Only work on critical tasks shortens the project.</p><h3>Crashing: add resources</h3><p>You pay for extra people, overtime or faster delivery. Start with the critical task that costs least per day saved. If a second crew cuts the fit-out from 15 to 11 days, the opening moves from day 26 to day 22. At that point A–B–E–G–H is also 22 days long, so cutting the fit-out further gains nothing on its own.</p><h3>Fast-tracking: overlap tasks</h3><p>You start a task before the previous one is completely finished. If shelving can go into the finished half of the shop 2 days before the fit-out ends, the original plan drops from 26 to 24 days. It may cost little, but it raises the risk of rework.</p><h2>What is the difference between the critical path and a Gantt chart?</h2><p>The critical path is the result of a calculation; a Gantt chart is a picture of tasks as bars on a calendar. They work well together: calculate the path first, then highlight the critical tasks on the chart.</p><h2>What are the limits of the method?</h2><ul><li><strong>Resources are ignored:</strong> the calculation lets till setup and staff training overlap. If you do both yourself, they cannot, and the real schedule is longer.</li><li><strong>Estimates are uncertain:</strong> a single number hides the range. For risky tasks, note a best and worst case and add a visible buffer.</li><li><strong>The path can change:</strong> if hiring takes 22 days instead of 12, the critical path becomes A–D–H and the opening moves to day 28.</li></ul><h2>What are the most common mistakes?</h2><ul><li><strong>Confusing critical with important:</strong> critical means no float. A vital task can have plenty of it.</li><li><strong>Inventing dependencies:</strong> “we always do it in this order” is a habit, not a constraint.</li><li><strong>Calculating once:</strong> a path that is not updated with actual progress soon misleads.</li></ul><h2>What should be on your critical path checklist?</h2><ul><li><strong>Tasks:</strong> complete, each with one owner and a clear finish.</li><li><strong>Dependencies:</strong> every task except the first has a predecessor, and every task except the last has a successor.</li><li><strong>Review:</strong> a weekly update, and a recalculation whenever a task uses up its float.</li></ul><p>FulcrumGrid Command Center is not critical path scheduling software, so do the calculation in a spreadsheet or a planning tool. What it can do is hold the project afterwards: tasks and subtasks with owners, dependencies and a kanban board. Whatever tools you use, start by asking of each task: what has to be finished before this can begin?</p>
+
+        <h2>Frequently asked questions</h2>
+        <details class="faq-item"><summary>What is the difference between total float and free float?</summary><p>Total float is how long a task can slip without delaying the project. Free float is how long it can slip without delaying the next task. In the example, B has 4 days of total float but no free float, because E is due to start as soon as B ends.</p></details>
+        <details class="faq-item"><summary>Can a project have more than one critical path?</summary><p>Yes. If two paths are equally long and both are the longest, both are critical. Shortening the project then means shortening both, or a task they share.</p></details>
+        <details class="faq-item"><summary>Do I need special software for the critical path method?</summary><p>No. Up to about 20 or 30 tasks, a spreadsheet or even sticky notes on a wall will do. With more tasks or frequent changes, planning software that recalculates the dates saves time and errors.</p></details>
+        <details class="faq-item"><summary>What is the difference between CPM and PERT?</summary><p>CPM traditionally uses one duration per task. PERT uses three, optimistic, most likely and pessimistic, and works out a weighted average. PERT suits work with little past experience to go on, and the two are often combined.</p></details>
+
+        <p style="margin-top:32px"><a href="/blog/"><span aria-hidden="true">←</span> Back to the blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Command Center</p>
+        <h2>Keep the tasks that set your finish date in view</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Command Center keeps projects, tasks and their dependencies in one place, with owners and alerts, so a slipping task is seen early.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/products/command-center/">Explore Command Center</a>
+          <a class="btn btn-secondary" href="/blog/">Back to the blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>The operational backbone for modern teams.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Products</h5>
+          <a href="/products/">All products</a>
+          <a href="/products/hr-suite/">HR Suite</a>
+          <a href="/products/command-center/">Command Center</a>
+          <a href="/products/collection/">Collection</a>
+          <a href="/products/tms/">TMS</a>
+          <a href="/products/assure/">Assure</a>
+          <a href="/products/close/">Close</a>
+          <a href="/products/consolidate/">Consolidate</a>
+          <a href="/products/connect/">Connect</a>
+          <a href="/custom-apps/">Custom apps</a>
+        </div>
+        <div class="foot-col">
+          <h5>Grid</h5>
+          <a href="/features/">Features</a>
+          <a href="/integrations/">Integrations</a>
+          <a href="/how-it-works/">How it works</a>
+          <a href="/pricing/">Pricing</a>
+          <a href="/regions/">Regions</a>
+          <a href="/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Company</h5>
+          <a href="/about/">About</a>
+          <a href="/faq/">FAQ</a>
+          <a href="/contact/">Contact</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. All rights reserved.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>

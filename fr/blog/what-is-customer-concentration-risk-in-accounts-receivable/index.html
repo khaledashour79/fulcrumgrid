@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>Qu'est-ce que le risque de concentration des créances clients ? — FulcrumGrid</title>
+  <meta name="description" content="Le risque de concentration clients expliqué : comment le calculer à partir de vos créances ouvertes, un exemple chiffré, des seuils indicatifs et des solutions." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Qu'est-ce que le risque de concentration des créances clients ?" />
+  <meta property="og:description" content="Le risque de concentration clients expliqué : comment le calculer à partir de vos créances ouvertes, un exemple chiffré, des seuils indicatifs et des solutions." />
+  <meta property="og:url" content="https://fulcrumgrid.com/fr/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-23" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-collection.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Collection — receivables and payments" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Qu'est-ce que le risque de concentration des créances clients ?" />
+  <meta name="twitter:description" content="Le risque de concentration clients expliqué : comment le calculer à partir de vos créances ouvertes, un exemple chiffré, des seuils indicatifs et des solutions." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-collection.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/fr/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Qu'est-ce que le risque de concentration des créances clients ?",
+    "description": "Le risque de concentration clients expliqué : comment le calculer à partir de vos créances ouvertes, un exemple chiffré, des seuils indicatifs et des solutions.",
+    "datePublished": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-collection.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/fr/blog/what-is-customer-concentration-risk-in-accounts-receivable/"
+    },
+    "inLanguage": "fr"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://fulcrumgrid.com/fr/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/fr/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Concentration clients",
+        "item": "https://fulcrumgrid.com/fr/blog/what-is-customer-concentration-risk-in-accounts-receivable/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "La concentration clients est-elle toujours une mauvaise chose ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Non. Un gros client fiable peut apporter un volume régulier et réduire vos coûts commerciaux. Le risque est d'en dépendre sans réserve de trésorerie, sans limite et sans plan en cas de retard de paiement."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Faut-il mesurer la concentration sur les créances ou sur le chiffre d'affaires ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sur les deux. Les créances montrent combien d'argent est exposé aujourd'hui, le chiffre d'affaires combien d'activité future dépend du client. Un écart entre les deux révèle souvent un paiement lent ou des délais plus longs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Le risque de concentration est-il la même chose que le risque de crédit ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pas tout à fait. Le risque de crédit est la probabilité qu'un client donné ne paie pas. Le risque de concentration porte sur l'ampleur des dégâts. Un client financièrement solide peut tout de même représenter une forte concentration."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Que faire si un seul client représente l'essentiel de mon activité ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Cela ne se corrige pas en un mois ; protégez donc d'abord votre trésorerie : facturez souvent et par petits montants, demandez des acomptes, gardez une réserve plus élevée et restez en contact étroit avec le service qui règle vos factures. Fixez ensuite un objectif réaliste pour gagner d'autres clients."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/fr/" aria-label="Accueil FulcrumGrid">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/fr/products/">Produits</a>
+        <a href="/fr/features/">Grille</a>
+        <a href="/fr/pricing/">Tarifs</a>
+        <a href="/fr/regions/">Régions</a>
+        <a href="/fr/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/fr/contact/">Contact</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Langue">FR ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" class="active" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" hreflang="es" lang="es">Español</a>
+            <a href="/it/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/fr/contact/">Demander une démo</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/fr/">Accueil</a> / <a href="/fr/blog/">Blog</a> / Concentration clients</p>
+        <span class="tag tag-accent">Collection</span>
+        <h1>Qu'est-ce que le risque de concentration des créances clients ?</h1>
+        <p class="hero-intro">Le risque de concentration clients expliqué : comment le calculer à partir de vos créances ouvertes, un exemple chiffré, des seuils indicatifs et des solutions.</p>
+        <p class="mono"><time datetime="2026-12-23">23 décembre 2026</time> · 6 min de lecture</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>Le risque de concentration clients apparaît lorsqu'une part trop importante de vos factures impayées est due par un trop petit nombre de clients. Si l'un d'eux paie en retard, conteste une facture ou fait faillite, le trou est assez grand pour compromettre le paiement de vos salariés et de vos fournisseurs. Pour le mesurer, divisez ce que doivent vos plus gros clients par le total de vos créances ouvertes.</p><h2>Comment calculer la concentration clients ?</h2><p>Partez de la liste des créances ouvertes à une date donnée, avec une ligne par client. Calculez ensuite trois chiffres :</p><ul><li><strong>Part du premier client :</strong> solde du plus gros client ÷ total des créances ouvertes.</li><li><strong>Part des cinq premiers :</strong> somme des cinq soldes les plus élevés ÷ total des créances ouvertes.</li><li><strong>Part du chiffre d'affaires :</strong> ventes réalisées avec ce même client sur les 12 derniers mois ÷ ventes totales de la période.</li></ul><p>Comparez le premier et le troisième chiffre. Si la part d'un client dans les créances dépasse nettement sa part du chiffre d'affaires, c'est sans doute qu'il paie plus lentement que les autres, qu'il bénéficie de délais plus longs ou qu'il vient de recevoir une grosse facture.</p><h3>Faut-il aussi calculer l'indice HHI ?</h3><p>L'indice de Herfindahl-Hirschman (HHI) est facultatif. Élevez au carré la part de chaque client, exprimée en pourcentage, puis additionnez les résultats. Le maximum est de 10 000 : un seul client doit alors la totalité. Son avantage est de résumer toute la liste en un seul nombre, ce qui est pratique pour suivre une tendance.</p><h2>À partir de quel niveau la concentration est-elle trop élevée ?</h2><p>Il n'existe pas de limite officielle. Voici des repères empiriques pour la part du premier client dans les créances :</p><ul><li><strong>Moins de 10 % :</strong> en général confortable.</li><li><strong>De 10 à 25 % :</strong> à surveiller, avec un responsable désigné pour ce compte.</li><li><strong>Plus de 25 % :</strong> concentration marquée, qui justifie un plan écrit.</li></ul><p>Une part des cinq premiers supérieure à 50 % environ mérite aussi un examen plus attentif. Adaptez ces repères à votre situation : une entreprise de dix clients paraîtra toujours concentrée, et l'essentiel est de savoir si vous pourriez survivre à un défaut de paiement du plus gros.</p><h2>À quoi ressemble un exemple chiffré ?</h2><p>Un petit fournisseur d'emballages compte 33 clients et 400 000 € de créances ouvertes :</p><ul><li><strong>Client A :</strong> 120 000 € (30 %)</li><li><strong>Client B :</strong> 60 000 € (15 %)</li><li><strong>Client C :</strong> 48 000 € (12 %)</li><li><strong>Client D :</strong> 32 000 € (8 %)</li><li><strong>Client E :</strong> 28 000 € (7 %)</li><li><strong>28 clients plus petits :</strong> 4 000 € chacun, soit 112 000 € au total (28 %)</li></ul><p>La part du premier client est de 30 % et celle des cinq premiers de 72 %. L'indice HHI est de 900 + 225 + 144 + 64 + 49 + 28 = 1 410.</p><p>Comparons maintenant avec le chiffre d'affaires. Le client A a acheté pour 480 000 € sur les 2 400 000 € vendus dans l'année, soit 20 %, mais il représente 30 % des créances. Son solde équivaut à environ 91 jours de ses propres achats (120 000 ÷ 480 000 × 365), contre environ 61 jours pour l'ensemble de l'entreprise.</p><p>Le fournisseur découvre ensuite que B et D appartiennent à la même société mère. Ensemble, ils doivent 92 000 €, soit 23 %. La part des cinq premiers bouge à peine, à 73 %, mais l'indice HHI monte à 1 650 et il y a désormais deux expositions supérieures à 20 %, et non une seule.</p><p>Que signifierait une perte ? Si A ne payait jamais et que le fournisseur dégage une marge brute de 25 %, il lui faudrait 480 000 € de ventes supplémentaires pour compenser les 120 000 €. C'est une année entière d'activité avec A.</p><h2>Pourquoi les banques et les sociétés d'affacturage s'y intéressent-elles ?</h2><p>Une banque qui prête sur des créances, ou un factor qui les achète, compte sur vos clients pour être payé. De nombreux contrats prévoient donc une limite de concentration : la part d'un solde qui dépasse un certain pourcentage du total n'ouvre pas droit au financement. Ce pourcentage varie d'un contrat à l'autre ; vérifiez le vôtre.</p><p>Supposons une limite de 25 % et un taux d'avance de 80 %. Dans l'exemple, seuls 100 000 € du solde de A seraient retenus. Les 20 000 € restants sont exclus, ce qui réduit le financement disponible de 16 000 €. Une commande en hausse de votre meilleur client peut donc vous laisser moins de trésorerie que prévu.</p><h2>Comment réduire le risque de concentration ?</h2><ul><li><strong>Regrouper les clients liés :</strong> fixez une limite globale pour les sociétés d'une même maison mère, en plus d'une limite pour chacune.</li><li><strong>Plafonner l'exposition :</strong> déterminez l'encours maximal que vous pouvez supporter sur un seul client, et pas seulement celui que justifie son dossier de crédit.</li><li><strong>Raccourcir le cycle :</strong> facturez par étapes ou plus souvent, et évitez d'allonger les délais des clients qui pèsent déjà lourd.</li><li><strong>Demander des acomptes :</strong> l'argent reçu d'avance diminue le solde exposé sur les grosses commandes.</li><li><strong>Envisager l'assurance-crédit :</strong> elle peut couvrir une partie de la perte en cas d'insolvabilité ou de non-paiement, mais l'assureur fixe une limite par acheteur et exclut souvent les factures contestées.</li><li><strong>Relancer plus tôt :</strong> vérifiez que les grosses factures sont validées avant l'échéance, et faites remonter tout retard en quelques jours, pas en quelques semaines.</li><li><strong>Diversifier :</strong> développez les petits comptes et gagnez-en de nouveaux. C'est la solution durable, mais elle prend du temps.</li></ul><h2>À quelle fréquence faut-il la contrôler ?</h2><p>Un contrôle mensuel convient à la plupart des entreprises, à partir de la même liste de fin de mois que votre balance âgée. Refaites le calcul avant d'accepter une commande inhabituelle par sa taille, d'allonger des délais ou de renouveler une ligne de financement. Notez les chiffres à chaque fois : un passage de 18 % à 27 % en six mois en dit plus que chacun des deux chiffres pris isolément.</p><h2>Quelles sont les erreurs les plus courantes ?</h2><ul><li><strong>Ne regarder que le chiffre d'affaires :</strong> un client peut peser peu dans les ventes et dominer malgré tout vos impayés.</li><li><strong>Compter les comptes, pas les groupes :</strong> des numéros de compte distincts peuvent cacher un seul payeur.</li><li><strong>Se fier à la taille :</strong> les grandes entreprises aussi paient en retard, contestent des factures et font faillite.</li></ul><h2>Que mettre sur votre liste de contrôle ?</h2><ul><li><strong>Données :</strong> soldes ouverts par client, paiements et avoirs affectés.</li><li><strong>Chiffres :</strong> part du premier client, part des cinq premiers et part du chiffre d'affaires relevées chaque mois.</li><li><strong>Limites :</strong> une exposition maximale convenue et une personne désignée pour autoriser les exceptions.</li><li><strong>Plan :</strong> les mesures à prendre si le plus gros client paie avec 60 jours de retard.</li></ul><p>FulcrumGrid Collection montre qui doit quoi et depuis quand, signale les comptes à risque et automatise les relances, afin que les gros soldes soient traités tôt. C'est toujours à vous de décider quels clients regrouper et quelle exposition est acceptable. Commencez par les cinq premiers de ce mois-ci et demandez-vous ce que vous feriez si le premier cessait de payer.</p>
+
+        <h2>Questions fréquentes</h2>
+        <details class="faq-item"><summary>La concentration clients est-elle toujours une mauvaise chose ?</summary><p>Non. Un gros client fiable peut apporter un volume régulier et réduire vos coûts commerciaux. Le risque est d'en dépendre sans réserve de trésorerie, sans limite et sans plan en cas de retard de paiement.</p></details>
+        <details class="faq-item"><summary>Faut-il mesurer la concentration sur les créances ou sur le chiffre d'affaires ?</summary><p>Sur les deux. Les créances montrent combien d'argent est exposé aujourd'hui, le chiffre d'affaires combien d'activité future dépend du client. Un écart entre les deux révèle souvent un paiement lent ou des délais plus longs.</p></details>
+        <details class="faq-item"><summary>Le risque de concentration est-il la même chose que le risque de crédit ?</summary><p>Pas tout à fait. Le risque de crédit est la probabilité qu'un client donné ne paie pas. Le risque de concentration porte sur l'ampleur des dégâts. Un client financièrement solide peut tout de même représenter une forte concentration.</p></details>
+        <details class="faq-item"><summary>Que faire si un seul client représente l'essentiel de mon activité ?</summary><p>Cela ne se corrige pas en un mois ; protégez donc d'abord votre trésorerie : facturez souvent et par petits montants, demandez des acomptes, gardez une réserve plus élevée et restez en contact étroit avec le service qui règle vos factures. Fixez ensuite un objectif réaliste pour gagner d'autres clients.</p></details>
+
+        <p style="margin-top:32px"><a href="/fr/blog/"><span aria-hidden="true">←</span> Retour au blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Collection</p>
+        <h2>Gardez vos plus gros soldes à l'œil</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Collection suit chaque facture, présente les créances par ancienneté et automatise les relances, pour qu'un retard d'un client majeur ne passe pas inaperçu.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/fr/products/collection/">Découvrir Collection</a>
+          <a class="btn btn-secondary" href="/fr/blog/">Retour au blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>L'épine dorsale opérationnelle des équipes modernes.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Produits</h5>
+          <a href="/fr/products/">Tous les produits</a>
+          <a href="/fr/products/hr-suite/">HR Suite</a>
+          <a href="/fr/products/command-center/">Command Center</a>
+          <a href="/fr/products/collection/">Collection</a>
+          <a href="/fr/products/tms/">TMS</a>
+          <a href="/fr/products/assure/">Assure</a>
+          <a href="/fr/products/close/">Close</a>
+          <a href="/fr/products/consolidate/">Consolidate</a>
+          <a href="/fr/products/connect/">Connect</a>
+          <a href="/fr/custom-apps/">Applications sur mesure</a>
+        </div>
+        <div class="foot-col">
+          <h5>Grille</h5>
+          <a href="/fr/features/">Fonctionnalités</a>
+          <a href="/fr/integrations/">Intégrations</a>
+          <a href="/fr/how-it-works/">Comment ça marche</a>
+          <a href="/fr/pricing/">Tarifs</a>
+          <a href="/fr/regions/">Régions</a>
+          <a href="/fr/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Entreprise</h5>
+          <a href="/fr/about/">À propos</a>
+          <a href="/fr/faq/">FAQ</a>
+          <a href="/fr/contact/">Contact</a>
+          <a href="/fr/privacy/">Confidentialité</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Tous droits réservés.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>

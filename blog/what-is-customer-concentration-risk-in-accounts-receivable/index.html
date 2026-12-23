@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>What Is Customer Concentration Risk in Accounts Receivable? — FulcrumGrid</title>
+  <meta name="description" content="What customer concentration risk is, how to calculate it from your open receivables, a worked example, rule-of-thumb thresholds and practical ways to reduce it." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="What Is Customer Concentration Risk in Accounts Receivable?" />
+  <meta property="og:description" content="What customer concentration risk is, how to calculate it from your open receivables, a worked example, rule-of-thumb thresholds and practical ways to reduce it." />
+  <meta property="og:url" content="https://fulcrumgrid.com/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-23" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-collection.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Collection — receivables and payments" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="What Is Customer Concentration Risk in Accounts Receivable?" />
+  <meta name="twitter:description" content="What customer concentration risk is, how to calculate it from your open receivables, a worked example, rule-of-thumb thresholds and practical ways to reduce it." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-collection.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "What Is Customer Concentration Risk in Accounts Receivable?",
+    "description": "What customer concentration risk is, how to calculate it from your open receivables, a worked example, rule-of-thumb thresholds and practical ways to reduce it.",
+    "datePublished": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-collection.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/blog/what-is-customer-concentration-risk-in-accounts-receivable/"
+    },
+    "inLanguage": "en"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://fulcrumgrid.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Customer Concentration",
+        "item": "https://fulcrumgrid.com/blog/what-is-customer-concentration-risk-in-accounts-receivable/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is customer concentration always a bad thing?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. A large, reliable customer can bring steady volume and lower selling costs. The risk lies in depending on it without a cash buffer, a limit or a plan for late payment."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should I measure concentration by receivables or by revenue?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Use both. Receivables show how much cash is at risk today, while revenue shows how much future business depends on the customer. A gap between the two often points to slow payment or longer terms."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is concentration risk the same as credit risk?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not quite. Credit risk is the chance that a given customer does not pay. Concentration risk is about how much damage it would do. A financially strong customer can still be a serious concentration."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What if one customer makes up most of my business?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You cannot fix that in a month, so protect your cash first: keep invoices small and frequent, ask for deposits, hold a larger reserve and stay close to the customer's payment team. Then set a realistic target for winning other work."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/" aria-label="FulcrumGrid home">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/products/">Products</a>
+        <a href="/features/">Grid</a>
+        <a href="/pricing/">Pricing</a>
+        <a href="/regions/">Regions</a>
+        <a href="/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <div class="head-cta">
+        <details class="lang-dd">
+          <summary aria-label="Language">EN ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/blog/" class="active" hreflang="en" lang="en">English</a>
+            <a href="/ar/blog/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/blog/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/blog/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/blog/" hreflang="es" lang="es">Español</a>
+            <a href="/it/blog/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/blog/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/contact/">Request a demo</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/">Home</a> / <a href="/blog/">Blog</a> / Customer Concentration</p>
+        <span class="tag tag-accent">Collection</span>
+        <h1>What Is Customer Concentration Risk in Accounts Receivable?</h1>
+        <p class="hero-intro">What customer concentration risk is, how to calculate it from your open receivables, a worked example, rule-of-thumb thresholds and practical ways to reduce it.</p>
+        <p class="mono"><time datetime="2026-12-23">December 23, 2026</time> · 6 min read</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>Customer concentration risk is the danger that comes from having too much of your unpaid invoice balance owed by too few customers. If one of them pays late, disputes an invoice or fails, the gap is large enough to hurt your own ability to pay staff and suppliers. You measure it by dividing what your largest customers owe by your total open receivables.</p><h2>How do you calculate customer concentration?</h2><p>Start with an open receivables list on one date, with one line per customer. Then work out three figures:</p><ul><li><strong>Largest customer share:</strong> the biggest customer's balance ÷ total open receivables.</li><li><strong>Top-five share:</strong> the five largest balances added together ÷ total open receivables.</li><li><strong>Share of revenue:</strong> the same customer's sales over the last 12 months ÷ total sales for that period.</li></ul><p>Compare the first and third figures. If a customer's share of receivables is well above its share of revenue, it is probably paying slowly, has longer terms, or has just received a large invoice.</p><h3>Do you need the HHI as well?</h3><p>The Herfindahl-Hirschman Index (HHI) is optional. Square each customer's percentage share and add the results. The maximum is 10,000, meaning one customer owes everything. It sums up the whole list in one number, which is useful for following a trend.</p><h2>What level of concentration is too high?</h2><p>There is no official limit. These bands are rules of thumb for the largest customer's share of receivables:</p><ul><li><strong>Below 10%:</strong> usually comfortable.</li><li><strong>10–25%:</strong> worth watching, with a named owner for the account.</li><li><strong>Above 25%:</strong> concentrated, and a reason to have a written plan.</li></ul><p>A top-five share above about 50% also deserves a closer look. Adjust all of this to your situation: a business with ten customers will always look concentrated, and what matters most is whether you could survive the largest one not paying.</p><h2>What does a worked example look like?</h2><p>A small packaging supplier has 33 customers and $400,000 in open receivables:</p><ul><li><strong>Customer A:</strong> $120,000 (30%)</li><li><strong>Customer B:</strong> $60,000 (15%)</li><li><strong>Customer C:</strong> $48,000 (12%)</li><li><strong>Customer D:</strong> $32,000 (8%)</li><li><strong>Customer E:</strong> $28,000 (7%)</li><li><strong>28 smaller customers:</strong> $4,000 each, $112,000 in total (28%)</li></ul><p>The largest customer share is 30% and the top-five share is 72%. The HHI is 900 + 225 + 144 + 64 + 49 + 28 = 1,410.</p><p>Now compare with revenue. Customer A bought $480,000 of the $2,400,000 sold over the year, or 20%, yet it owes 30% of receivables. Its balance equals about 91 days of its own sales (120,000 ÷ 480,000 × 365), against about 61 days for the business as a whole.</p><p>Then the supplier finds that B and D belong to the same parent company. Together they owe $92,000, or 23%. The top-five share barely moves, to 73%, but the HHI rises to 1,650 and there are now two exposures above 20%, not one.</p><p>What would a loss mean? If A never paid and the supplier earns a 25% gross margin, it would need $480,000 of extra sales to replace the $120,000. That is a full year of business with A.</p><h2>Why do lenders and factors care?</h2><p>A bank lending against receivables, or a factor buying them, is relying on your customers to pay. Many agreements therefore include a concentration limit: any balance above a set share of the total does not count towards funding. The percentage varies by contract, so check yours.</p><p>Suppose the limit is 25% and the advance rate is 80%. In the example, only $100,000 of A's balance would count. The other $20,000 is excluded, which cuts available funding by $16,000. A growing order from your best customer can therefore leave you with less cash than you expected.</p><h2>How can you reduce concentration risk?</h2><ul><li><strong>Group linked customers:</strong> set one overall limit for companies under the same parent, as well as a limit for each.</li><li><strong>Cap the exposure:</strong> decide the most you can afford to have outstanding with one customer, not only what its credit file supports.</li><li><strong>Shorten the cycle:</strong> invoice in stages or more often, and avoid longer terms for customers who are already large.</li><li><strong>Ask for deposits:</strong> money received up front lowers the balance at risk on big orders.</li><li><strong>Consider credit insurance:</strong> it can cover part of a loss from insolvency or non-payment, but insurers set limits for each buyer and commonly exclude disputed invoices.</li><li><strong>Follow up earlier:</strong> confirm that large invoices are approved before the due date, and escalate within days, not weeks.</li><li><strong>Diversify:</strong> grow smaller accounts and win new ones. This is the lasting fix, but it takes time.</li></ul><h2>How often should you check it?</h2><p>Monthly suits most businesses, using the same month-end list as your aging report. Check again before accepting an unusually large order, extending terms or renewing a funding facility. Record the figures each time, because a rise from 18% to 27% over six months tells you more than either number alone.</p><h2>What are the most common mistakes?</h2><ul><li><strong>Looking only at revenue:</strong> a customer can be modest in sales and still dominate your unpaid invoices.</li><li><strong>Counting accounts, not groups:</strong> separate account numbers can hide a single payer.</li><li><strong>Trusting size:</strong> large companies also pay late, dispute invoices and fail.</li></ul><h2>What should be on your checklist?</h2><ul><li><strong>Data:</strong> open balances by customer, with payments and credits allocated.</li><li><strong>Figures:</strong> largest share, top-five share and share of revenue recorded monthly.</li><li><strong>Limits:</strong> a maximum exposure agreed, and a named person who can approve exceptions.</li><li><strong>Plan:</strong> the actions you will take if the largest customer pays 60 days late.</li></ul><p>FulcrumGrid Collection shows who owes what and for how long, flags at-risk accounts and automates reminders, so large balances get attention early. You still decide which customers belong together and how much exposure is acceptable. Start with this month's top five and ask what you would do if the first one stopped paying.</p>
+
+        <h2>Frequently asked questions</h2>
+        <details class="faq-item"><summary>Is customer concentration always a bad thing?</summary><p>No. A large, reliable customer can bring steady volume and lower selling costs. The risk lies in depending on it without a cash buffer, a limit or a plan for late payment.</p></details>
+        <details class="faq-item"><summary>Should I measure concentration by receivables or by revenue?</summary><p>Use both. Receivables show how much cash is at risk today, while revenue shows how much future business depends on the customer. A gap between the two often points to slow payment or longer terms.</p></details>
+        <details class="faq-item"><summary>Is concentration risk the same as credit risk?</summary><p>Not quite. Credit risk is the chance that a given customer does not pay. Concentration risk is about how much damage it would do. A financially strong customer can still be a serious concentration.</p></details>
+        <details class="faq-item"><summary>What if one customer makes up most of my business?</summary><p>You cannot fix that in a month, so protect your cash first: keep invoices small and frequent, ask for deposits, hold a larger reserve and stay close to the customer's payment team. Then set a realistic target for winning other work.</p></details>
+
+        <p style="margin-top:32px"><a href="/blog/"><span aria-hidden="true">←</span> Back to the blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Collection</p>
+        <h2>Keep your largest balances in view</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Collection tracks every invoice, shows receivables by age and automates follow-ups, so a slow payment from a major customer does not go unnoticed.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/products/collection/">Explore Collection</a>
+          <a class="btn btn-secondary" href="/blog/">Back to the blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>The operational backbone for modern teams.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Products</h5>
+          <a href="/products/">All products</a>
+          <a href="/products/hr-suite/">HR Suite</a>
+          <a href="/products/command-center/">Command Center</a>
+          <a href="/products/collection/">Collection</a>
+          <a href="/products/tms/">TMS</a>
+          <a href="/products/assure/">Assure</a>
+          <a href="/products/close/">Close</a>
+          <a href="/products/consolidate/">Consolidate</a>
+          <a href="/products/connect/">Connect</a>
+          <a href="/custom-apps/">Custom apps</a>
+        </div>
+        <div class="foot-col">
+          <h5>Grid</h5>
+          <a href="/features/">Features</a>
+          <a href="/integrations/">Integrations</a>
+          <a href="/how-it-works/">How it works</a>
+          <a href="/pricing/">Pricing</a>
+          <a href="/regions/">Regions</a>
+          <a href="/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Company</h5>
+          <a href="/about/">About</a>
+          <a href="/faq/">FAQ</a>
+          <a href="/contact/">Contact</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. All rights reserved.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>

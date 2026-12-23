@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>Qu'est-ce que la méthode du chemin critique et comment l'utiliser ? — FulcrumGrid</title>
+  <meta name="description" content="La méthode du chemin critique expliquée : calcul des dates au plus tôt et au plus tard, marges, exemple chiffré, réduction des délais, limites et erreurs." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Qu'est-ce que la méthode du chemin critique et comment l'utiliser ?" />
+  <meta property="og:description" content="La méthode du chemin critique expliquée : calcul des dates au plus tôt et au plus tard, marges, exemple chiffré, réduction des délais, limites et erreurs." />
+  <meta property="og:url" content="https://fulcrumgrid.com/fr/blog/what-is-the-critical-path-method-and-how-do-you-use-it/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-23" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Command Center — operations at a glance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Qu'est-ce que la méthode du chemin critique et comment l'utiliser ?" />
+  <meta name="twitter:description" content="La méthode du chemin critique expliquée : calcul des dates au plus tôt et au plus tard, marges, exemple chiffré, réduction des délais, limites et erreurs." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/fr/blog/what-is-the-critical-path-method-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-the-critical-path-method-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-the-critical-path-method-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-the-critical-path-method-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-the-critical-path-method-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-the-critical-path-method-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-the-critical-path-method-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-the-critical-path-method-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-the-critical-path-method-and-how-do-you-use-it/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Qu'est-ce que la méthode du chemin critique et comment l'utiliser ?",
+    "description": "La méthode du chemin critique expliquée : calcul des dates au plus tôt et au plus tard, marges, exemple chiffré, réduction des délais, limites et erreurs.",
+    "datePublished": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/fr/blog/what-is-the-critical-path-method-and-how-do-you-use-it/"
+    },
+    "inLanguage": "fr"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://fulcrumgrid.com/fr/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/fr/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Chemin critique",
+        "item": "https://fulcrumgrid.com/fr/blog/what-is-the-critical-path-method-and-how-do-you-use-it/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quelle est la différence entre marge totale et marge libre ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La marge totale est le retard qu'une tâche peut prendre sans retarder le projet. La marge libre est celui qu'elle peut prendre sans retarder la tâche suivante. Dans l'exemple, B a 4 jours de marge totale mais aucune marge libre, car E doit commencer dès que B se termine."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Un projet peut-il avoir plusieurs chemins critiques ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Si deux chemins ont la même durée et sont tous deux les plus longs, les deux sont critiques. Pour raccourcir le projet, il faut alors raccourcir les deux, ou une tâche qu'ils ont en commun."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Faut-il un logiciel spécial pour la méthode du chemin critique ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Non. Jusqu'à 20 ou 30 tâches environ, un tableur ou même des notes adhésives sur un mur suffisent. Avec davantage de tâches ou des changements fréquents, un logiciel de planification qui recalcule les dates évite des erreurs et fait gagner du temps."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quelle est la différence entre CPM et PERT ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La méthode CPM utilise traditionnellement une seule durée par tâche. PERT en utilise trois, optimiste, la plus probable et pessimiste, et en tire une moyenne pondérée. PERT convient aux travaux pour lesquels on a peu de recul, et les deux méthodes sont souvent combinées."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/fr/" aria-label="Accueil FulcrumGrid">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/fr/products/">Produits</a>
+        <a href="/fr/features/">Grille</a>
+        <a href="/fr/pricing/">Tarifs</a>
+        <a href="/fr/regions/">Régions</a>
+        <a href="/fr/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/fr/contact/">Contact</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Langue">FR ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" class="active" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" hreflang="es" lang="es">Español</a>
+            <a href="/it/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/fr/contact/">Demander une démo</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/fr/">Accueil</a> / <a href="/fr/blog/">Blog</a> / Chemin critique</p>
+        <span class="tag tag-accent">Opérations</span>
+        <h1>Qu'est-ce que la méthode du chemin critique et comment l'utiliser ?</h1>
+        <p class="hero-intro">La méthode du chemin critique expliquée : calcul des dates au plus tôt et au plus tard, marges, exemple chiffré, réduction des délais, limites et erreurs.</p>
+        <p class="mono"><time datetime="2026-12-23">23 décembre 2026</time> · 6 min de lecture</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>La méthode du chemin critique (CPM, pour Critical Path Method) sert à repérer les tâches qui déterminent la date de fin d'un projet. Vous listez les tâches, estimez leur durée, notez celles qui doivent en attendre d'autres, puis calculez l'enchaînement le plus long du début à la fin. Cet enchaînement est le chemin critique. Si l'une de ses tâches prend un jour de retard, le projet se termine un jour plus tard, sauf si vous rattrapez ce temps ailleurs. Les tâches situées hors du chemin disposent d'une certaine latitude, appelée marge.</p><h2>Quand la méthode du chemin critique est-elle utile ?</h2><p>Elle est rentable lorsqu'un projet a une échéance importante, plusieurs tâches menées en parallèle et de vraies dépendances entre elles : un déménagement de bureaux, l'ouverture d'une boutique, un changement de logiciel. Pour quelques tâches qui se suivent, une simple liste suffit.</p><h2>Comment trouver le chemin critique étape par étape ?</h2><ul><li><strong>Lister les tâches :</strong> incluez tout ce qui prend du temps, y compris l'attente d'une livraison ou d'une validation.</li><li><strong>Estimer les durées :</strong> gardez une seule unité, en général le jour ouvré, et interrogez la personne qui fera le travail.</li><li><strong>Définir les dépendances :</strong> pour chaque tâche, notez celles qui doivent être terminées avant qu'elle puisse commencer.</li><li><strong>Faire le calcul au plus tôt :</strong> allez du début vers la fin. Le début au plus tôt d'une tâche est la plus tardive des fins au plus tôt de ses prédécesseurs, et sa fin au plus tôt est égale à début au plus tôt + durée.</li><li><strong>Faire le calcul au plus tard :</strong> remontez de la fin vers le début. La fin au plus tard d'une tâche est le plus précoce des débuts au plus tard de ses successeurs, et son début au plus tard est égal à fin au plus tard − durée.</li><li><strong>Calculer la marge :</strong> début au plus tard − début au plus tôt. Les tâches à marge nulle forment le chemin critique.</li></ul><h2>À quoi ressemble un exemple chiffré ?</h2><p>Imaginez l'ouverture d'une petite boutique en huit tâches. Les durées sont en jours ouvrés.</p><ul><li><strong>A. Valider l'agencement et le budget :</strong> 5 jours, aucun prédécesseur</li><li><strong>B. Commander les rayonnages et la caisse, attendre la livraison :</strong> 10 jours, après A</li><li><strong>C. Aménager le local :</strong> 15 jours, après A</li><li><strong>D. Recruter et former le personnel :</strong> 12 jours, après A</li><li><strong>E. Installer et tester la caisse :</strong> 4 jours, après B</li><li><strong>F. Monter les rayonnages :</strong> 3 jours, après B et C</li><li><strong>G. Garnir les rayons et faire les derniers contrôles :</strong> 2 jours, après E et F</li><li><strong>H. Ouvrir la boutique :</strong> 1 jour, après D et G</li></ul><p>Les deux calculs donnent les résultats ci-dessous. On compte en jours ouvrés écoulés : « début 5 » signifie que la tâche peut commencer une fois cinq jours passés.</p><ul><li><strong>A :</strong> au plus tôt 0–5, au plus tard 0–5, marge 0</li><li><strong>B :</strong> au plus tôt 5–15, au plus tard 9–19, marge 4</li><li><strong>C :</strong> au plus tôt 5–20, au plus tard 5–20, marge 0</li><li><strong>D :</strong> au plus tôt 5–17, au plus tard 13–25, marge 8</li><li><strong>E :</strong> au plus tôt 15–19, au plus tard 19–23, marge 4</li><li><strong>F :</strong> au plus tôt 20–23, au plus tard 20–23, marge 0</li><li><strong>G :</strong> au plus tôt 23–25, au plus tard 23–25, marge 0</li><li><strong>H :</strong> au plus tôt 25–26, au plus tard 25–26, marge 0</li></ul><p>Le chemin critique est A–C–F–G–H : 5 + 15 + 3 + 2 + 1 = 26 jours. Le deuxième chemin le plus long, A–B–E–G–H, dure 5 + 10 + 4 + 2 + 1 = 22 jours.</p><h2>Comment utiliser la marge ?</h2><p>La marge vous indique où un retard est sans conséquence et où il ne l'est pas. Le recrutement peut prendre jusqu'à 8 jours de retard sans décaler l'ouverture : c'est donc l'aménagement qui mérite d'abord votre attention.</p><p>Attention toutefois, la marge est souvent partagée le long d'un chemin. B et E disposent de 4 jours à elles deux, et non de 4 jours chacune. Si la livraison arrive avec 4 jours de retard, l'installation de la caisse n'a plus aucune marge.</p><h2>Comment raccourcir le planning ?</h2><p>Seule une action sur les tâches critiques raccourcit le projet.</p><h3>La compression (crashing) : ajouter des ressources</h3><p>Vous payez du personnel supplémentaire, des heures supplémentaires ou une livraison plus rapide. Commencez par la tâche critique dont chaque jour gagné coûte le moins cher. Si une seconde équipe ramène l'aménagement de 15 à 11 jours, l'ouverture passe du jour 26 au jour 22. À ce stade, A–B–E–G–H dure aussi 22 jours : réduire encore l'aménagement ne fait rien gagner à lui seul.</p><h3>Le chevauchement (fast-tracking) : superposer des tâches</h3><p>Vous commencez une tâche avant que la précédente soit entièrement terminée. Si les rayonnages peuvent être montés dans la moitié déjà prête de la boutique 2 jours avant la fin de l'aménagement, le planning initial passe de 26 à 24 jours. Cela coûte parfois peu, mais augmente le risque de devoir refaire une partie du travail.</p><h2>Quelle différence entre le chemin critique et un diagramme de Gantt ?</h2><p>Le chemin critique est le résultat d'un calcul ; le diagramme de Gantt représente les tâches sous forme de barres sur un calendrier. Les deux se complètent bien : calculez d'abord le chemin, puis mettez les tâches critiques en évidence sur le diagramme.</p><h2>Quelles sont les limites de la méthode ?</h2><ul><li><strong>Les ressources sont ignorées :</strong> le calcul autorise l'installation de la caisse et la formation du personnel en même temps. Si vous vous chargez des deux, c'est impossible, et le planning réel s'allonge.</li><li><strong>Les estimations sont incertaines :</strong> un chiffre unique masque la fourchette. Pour les tâches risquées, notez le meilleur et le pire des cas et prévoyez une réserve de temps visible.</li><li><strong>Le chemin peut changer :</strong> si le recrutement prend 22 jours au lieu de 12, le chemin critique devient A–D–H et l'ouverture passe au jour 28.</li></ul><h2>Quelles sont les erreurs les plus fréquentes ?</h2><ul><li><strong>Confondre critique et important :</strong> critique veut dire sans marge. Une tâche essentielle peut en avoir beaucoup.</li><li><strong>Inventer des dépendances :</strong> « on a toujours fait dans cet ordre » est une habitude, pas une contrainte.</li><li><strong>Ne calculer qu'une fois :</strong> un chemin qui n'est pas actualisé selon l'avancement réel devient vite trompeur.</li></ul><h2>Que doit contenir votre check-list du chemin critique ?</h2><ul><li><strong>Tâches :</strong> une liste complète, avec pour chacune un seul responsable et une fin clairement définie.</li><li><strong>Dépendances :</strong> toute tâche sauf la première a un prédécesseur, et toute tâche sauf la dernière a un successeur.</li><li><strong>Suivi :</strong> une mise à jour hebdomadaire, et un nouveau calcul dès qu'une tâche a épuisé sa marge.</li></ul><p>FulcrumGrid Command Center n'est pas un logiciel de calcul du chemin critique : faites donc ce calcul dans un tableur ou un outil de planification. En revanche, il peut ensuite porter le projet : tâches et sous-tâches avec responsables, dépendances et tableau kanban. Quels que soient vos outils, commencez par poser cette question pour chaque tâche : qu'est-ce qui doit être terminé avant qu'elle puisse commencer ?</p>
+
+        <h2>Questions fréquentes</h2>
+        <details class="faq-item"><summary>Quelle est la différence entre marge totale et marge libre ?</summary><p>La marge totale est le retard qu'une tâche peut prendre sans retarder le projet. La marge libre est celui qu'elle peut prendre sans retarder la tâche suivante. Dans l'exemple, B a 4 jours de marge totale mais aucune marge libre, car E doit commencer dès que B se termine.</p></details>
+        <details class="faq-item"><summary>Un projet peut-il avoir plusieurs chemins critiques ?</summary><p>Oui. Si deux chemins ont la même durée et sont tous deux les plus longs, les deux sont critiques. Pour raccourcir le projet, il faut alors raccourcir les deux, ou une tâche qu'ils ont en commun.</p></details>
+        <details class="faq-item"><summary>Faut-il un logiciel spécial pour la méthode du chemin critique ?</summary><p>Non. Jusqu'à 20 ou 30 tâches environ, un tableur ou même des notes adhésives sur un mur suffisent. Avec davantage de tâches ou des changements fréquents, un logiciel de planification qui recalcule les dates évite des erreurs et fait gagner du temps.</p></details>
+        <details class="faq-item"><summary>Quelle est la différence entre CPM et PERT ?</summary><p>La méthode CPM utilise traditionnellement une seule durée par tâche. PERT en utilise trois, optimiste, la plus probable et pessimiste, et en tire une moyenne pondérée. PERT convient aux travaux pour lesquels on a peu de recul, et les deux méthodes sont souvent combinées.</p></details>
+
+        <p style="margin-top:32px"><a href="/fr/blog/"><span aria-hidden="true">←</span> Retour au blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Command Center</p>
+        <h2>Gardez à l'œil les tâches qui fixent votre date de fin</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Command Center réunit projets, tâches et dépendances au même endroit, avec des responsables et des alertes, pour repérer tôt une tâche qui dérape.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/fr/products/command-center/">Découvrir Command Center</a>
+          <a class="btn btn-secondary" href="/fr/blog/">Retour au blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>L'épine dorsale opérationnelle des équipes modernes.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Produits</h5>
+          <a href="/fr/products/">Tous les produits</a>
+          <a href="/fr/products/hr-suite/">HR Suite</a>
+          <a href="/fr/products/command-center/">Command Center</a>
+          <a href="/fr/products/collection/">Collection</a>
+          <a href="/fr/products/tms/">TMS</a>
+          <a href="/fr/products/assure/">Assure</a>
+          <a href="/fr/products/close/">Close</a>
+          <a href="/fr/products/consolidate/">Consolidate</a>
+          <a href="/fr/products/connect/">Connect</a>
+          <a href="/fr/custom-apps/">Applications sur mesure</a>
+        </div>
+        <div class="foot-col">
+          <h5>Grille</h5>
+          <a href="/fr/features/">Fonctionnalités</a>
+          <a href="/fr/integrations/">Intégrations</a>
+          <a href="/fr/how-it-works/">Comment ça marche</a>
+          <a href="/fr/pricing/">Tarifs</a>
+          <a href="/fr/regions/">Régions</a>
+          <a href="/fr/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Entreprise</h5>
+          <a href="/fr/about/">À propos</a>
+          <a href="/fr/faq/">FAQ</a>
+          <a href="/fr/contact/">Contact</a>
+          <a href="/fr/privacy/">Confidentialité</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Tous droits réservés.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>

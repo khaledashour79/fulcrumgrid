@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>¿Qué es el riesgo de concentración de clientes en cuentas por cobrar? — FulcrumGrid</title>
+  <meta name="description" content="Qué es el riesgo de concentración de clientes, cómo calcularlo con tus saldos pendientes, un ejemplo con cifras, umbrales orientativos y formas de reducirlo." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="¿Qué es el riesgo de concentración de clientes en cuentas por cobrar?" />
+  <meta property="og:description" content="Qué es el riesgo de concentración de clientes, cómo calcularlo con tus saldos pendientes, un ejemplo con cifras, umbrales orientativos y formas de reducirlo." />
+  <meta property="og:url" content="https://fulcrumgrid.com/es/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-23" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-collection.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Collection — receivables and payments" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="¿Qué es el riesgo de concentración de clientes en cuentas por cobrar?" />
+  <meta name="twitter:description" content="Qué es el riesgo de concentración de clientes, cómo calcularlo con tus saldos pendientes, un ejemplo con cifras, umbrales orientativos y formas de reducirlo." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-collection.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/es/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-customer-concentration-risk-in-accounts-receivable/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "¿Qué es el riesgo de concentración de clientes en cuentas por cobrar?",
+    "description": "Qué es el riesgo de concentración de clientes, cómo calcularlo con tus saldos pendientes, un ejemplo con cifras, umbrales orientativos y formas de reducirlo.",
+    "datePublished": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-collection.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/es/blog/what-is-customer-concentration-risk-in-accounts-receivable/"
+    },
+    "inLanguage": "es"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Inicio",
+        "item": "https://fulcrumgrid.com/es/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/es/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Concentración de clientes",
+        "item": "https://fulcrumgrid.com/es/blog/what-is-customer-concentration-risk-in-accounts-receivable/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿La concentración de clientes es siempre mala?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Un cliente grande y fiable puede aportar volumen estable y reducir los costes comerciales. El riesgo está en depender de él sin un colchón de tesorería, sin un límite y sin un plan para los retrasos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Debo medir la concentración por cuentas por cobrar o por ventas?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Por ambas. Las cuentas por cobrar muestran cuánto dinero está en riesgo hoy; las ventas, cuánto negocio futuro depende del cliente. Una diferencia entre las dos suele indicar pagos lentos o plazos más largos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿El riesgo de concentración es lo mismo que el riesgo de crédito?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No exactamente. El riesgo de crédito es la probabilidad de que un cliente concreto no pague. El de concentración se refiere al daño que causaría. Un cliente con finanzas sólidas también puede suponer una concentración seria."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Y si un solo cliente representa la mayor parte de mi negocio?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Eso no se arregla en un mes, así que protege primero tu liquidez: emite facturas pequeñas y frecuentes, pide anticipos, mantén una reserva mayor y ten contacto estrecho con el equipo de pagos del cliente. Después, fija un objetivo realista para conseguir otros trabajos."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/es/" aria-label="Inicio de FulcrumGrid">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/es/products/">Productos</a>
+        <a href="/es/features/">Cuadrícula</a>
+        <a href="/es/pricing/">Precios</a>
+        <a href="/es/regions/">Regiones</a>
+        <a href="/es/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/es/contact/">Contacto</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Idioma">ES ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" class="active" hreflang="es" lang="es">Español</a>
+            <a href="/it/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/es/contact/">Solicitar una demo</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/es/">Inicio</a> / <a href="/es/blog/">Blog</a> / Concentración de clientes</p>
+        <span class="tag tag-accent">Collection</span>
+        <h1>¿Qué es el riesgo de concentración de clientes en cuentas por cobrar?</h1>
+        <p class="hero-intro">Qué es el riesgo de concentración de clientes, cómo calcularlo con tus saldos pendientes, un ejemplo con cifras, umbrales orientativos y formas de reducirlo.</p>
+        <p class="mono"><time datetime="2026-12-23">23 de diciembre de 2026</time> · 6 min de lectura</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>El riesgo de concentración de clientes aparece cuando una parte excesiva de tus facturas pendientes de cobro depende de muy pocos clientes. Si uno de ellos paga tarde, discute una factura o quiebra, el hueco es lo bastante grande como para poner en apuros tus propios pagos a empleados y proveedores. Se mide dividiendo lo que deben tus mayores clientes entre el total de cuentas por cobrar pendientes.</p><h2>¿Cómo se calcula la concentración de clientes?</h2><p>Parte de un listado de saldos pendientes a una fecha concreta, con una línea por cliente. Después, calcula tres cifras:</p><ul><li><strong>Peso del mayor cliente:</strong> saldo del cliente más grande ÷ total de cuentas por cobrar pendientes.</li><li><strong>Peso de los cinco mayores:</strong> suma de los cinco saldos más altos ÷ total de cuentas por cobrar pendientes.</li><li><strong>Peso en las ventas:</strong> ventas a ese mismo cliente en los últimos 12 meses ÷ ventas totales del periodo.</li></ul><p>Compara la primera cifra con la tercera. Si el peso de un cliente en las cuentas por cobrar supera claramente su peso en las ventas, lo más probable es que pague más despacio que los demás, que tenga plazos más largos o que acabes de emitirle una factura grande.</p><h3>¿Necesitas también el índice HHI?</h3><p>El índice de Herfindahl-Hirschman (HHI) es opcional. Eleva al cuadrado el porcentaje de cada cliente y suma los resultados. El máximo es 10.000, que significa que un solo cliente lo debe todo. Su ventaja es que resume toda la lista en un número, lo que resulta útil para seguir una tendencia.</p><h2>¿Qué nivel de concentración es demasiado alto?</h2><p>No hay un límite oficial. Estos tramos son reglas orientativas para el peso del mayor cliente en las cuentas por cobrar:</p><ul><li><strong>Menos del 10 %:</strong> normalmente cómodo.</li><li><strong>Entre el 10 y el 25 %:</strong> conviene vigilarlo y asignar un responsable a la cuenta.</li><li><strong>Más del 25 %:</strong> hay concentración, y motivo para tener un plan por escrito.</li></ul><p>Que los cinco mayores superen aproximadamente el 50 % también merece un análisis más detenido. Adapta todo esto a tu situación: una empresa con diez clientes siempre parecerá concentrada, y lo más importante es si podrías sobrevivir a un impago del mayor.</p><h2>¿Cómo es un ejemplo con cifras?</h2><p>Un pequeño proveedor de embalajes tiene 33 clientes y 400.000 € pendientes de cobro:</p><ul><li><strong>Cliente A:</strong> 120.000 € (30 %)</li><li><strong>Cliente B:</strong> 60.000 € (15 %)</li><li><strong>Cliente C:</strong> 48.000 € (12 %)</li><li><strong>Cliente D:</strong> 32.000 € (8 %)</li><li><strong>Cliente E:</strong> 28.000 € (7 %)</li><li><strong>28 clientes más pequeños:</strong> 4.000 € cada uno, 112.000 € en total (28 %)</li></ul><p>El mayor cliente pesa un 30 % y los cinco mayores, un 72 %. El índice HHI es 900 + 225 + 144 + 64 + 49 + 28 = 1.410.</p><p>Ahora, la comparación con las ventas. El cliente A compró 480.000 € de los 2.400.000 € vendidos en el año, es decir, un 20 %, pero debe el 30 % del saldo pendiente. Su saldo equivale a unos 91 días de sus propias compras (120.000 ÷ 480.000 × 365), frente a unos 61 días en el conjunto de la empresa.</p><p>Luego el proveedor descubre que B y D pertenecen a la misma matriz. Juntos deben 92.000 €, un 23 %. El peso de los cinco mayores apenas cambia, hasta el 73 %, pero el índice HHI sube a 1.650 y ya hay dos exposiciones por encima del 20 %, no una.</p><p>¿Qué supondría una pérdida? Si A no pagara nunca y el proveedor obtiene un margen bruto del 25 %, necesitaría 480.000 € de ventas adicionales para compensar los 120.000 €. Es un año entero de negocio con A.</p><h2>¿Por qué les importa a los bancos y a las empresas de factoring?</h2><p>Un banco que presta con las cuentas por cobrar como garantía, o una empresa de factoring que las compra, depende de que tus clientes paguen. Por eso muchos contratos incluyen un límite de concentración: la parte de un saldo que supera cierto porcentaje del total no cuenta para la financiación. El porcentaje varía según el contrato, así que revisa el tuyo.</p><p>Supongamos que el límite es del 25 % y el porcentaje de anticipo, del 80 %. En el ejemplo, solo contarían 100.000 € del saldo de A. Los otros 20.000 € quedan excluidos, lo que reduce la financiación disponible en 16.000 €. Por eso, un pedido creciente de tu mejor cliente puede dejarte con menos liquidez de la que esperabas.</p><h2>¿Cómo puedes reducir el riesgo de concentración?</h2><ul><li><strong>Agrupa a los clientes vinculados:</strong> fija un límite global para las empresas de una misma matriz, además de un límite para cada una.</li><li><strong>Pon un tope a la exposición:</strong> decide cuánto puedes permitirte tener pendiente con un solo cliente, no solo cuánto justifica su solvencia.</li><li><strong>Acorta el ciclo:</strong> factura por fases o con más frecuencia y evita ampliar plazos a clientes que ya pesan mucho.</li><li><strong>Pide anticipos:</strong> el dinero recibido por adelantado reduce el saldo en riesgo en los pedidos grandes.</li><li><strong>Valora un seguro de crédito:</strong> puede cubrir parte de la pérdida por insolvencia o impago, pero la aseguradora fija un límite por comprador y suele excluir las facturas en disputa.</li><li><strong>Reclama antes:</strong> confirma que las facturas grandes están aprobadas antes del vencimiento y escala el caso en días, no en semanas.</li><li><strong>Diversifica:</strong> haz crecer las cuentas pequeñas y consigue otras nuevas. Es la solución duradera, pero lleva tiempo.</li></ul><h2>¿Cada cuánto conviene revisarla?</h2><p>Una revisión mensual encaja en la mayoría de las empresas, con el mismo listado de cierre de mes que usas para el informe de antigüedad de saldos. Repítela antes de aceptar un pedido inusualmente grande, ampliar plazos o renovar una línea de financiación. Anota las cifras cada vez, porque una subida del 18 % al 27 % en seis meses dice más que cualquiera de los dos datos por separado.</p><h2>¿Cuáles son los errores más comunes?</h2><ul><li><strong>Mirar solo las ventas:</strong> un cliente puede pesar poco en la facturación y aun así dominar tus facturas pendientes.</li><li><strong>Contar cuentas y no grupos:</strong> varios números de cliente pueden esconder a un único pagador.</li><li><strong>Confiar en el tamaño:</strong> las grandes empresas también pagan tarde, discuten facturas y quiebran.</li></ul><h2>¿Qué debe incluir tu lista de comprobación?</h2><ul><li><strong>Datos:</strong> saldos pendientes por cliente, con cobros y abonos aplicados.</li><li><strong>Cifras:</strong> peso del mayor cliente, de los cinco mayores y peso en las ventas, anotados cada mes.</li><li><strong>Límites:</strong> una exposición máxima acordada y una persona concreta que pueda aprobar excepciones.</li><li><strong>Plan:</strong> las medidas que tomarás si el mayor cliente paga con 60 días de retraso.</li></ul><p>FulcrumGrid Collection muestra quién debe qué y desde cuándo, señala las cuentas en riesgo y automatiza los recordatorios, para que los saldos grandes reciban atención pronto. Sigues siendo tú quien decide qué clientes van juntos y cuánta exposición es aceptable. Empieza por los cinco mayores de este mes y pregúntate qué harías si el primero dejara de pagar.</p>
+
+        <h2>Preguntas frecuentes</h2>
+        <details class="faq-item"><summary>¿La concentración de clientes es siempre mala?</summary><p>No. Un cliente grande y fiable puede aportar volumen estable y reducir los costes comerciales. El riesgo está en depender de él sin un colchón de tesorería, sin un límite y sin un plan para los retrasos.</p></details>
+        <details class="faq-item"><summary>¿Debo medir la concentración por cuentas por cobrar o por ventas?</summary><p>Por ambas. Las cuentas por cobrar muestran cuánto dinero está en riesgo hoy; las ventas, cuánto negocio futuro depende del cliente. Una diferencia entre las dos suele indicar pagos lentos o plazos más largos.</p></details>
+        <details class="faq-item"><summary>¿El riesgo de concentración es lo mismo que el riesgo de crédito?</summary><p>No exactamente. El riesgo de crédito es la probabilidad de que un cliente concreto no pague. El de concentración se refiere al daño que causaría. Un cliente con finanzas sólidas también puede suponer una concentración seria.</p></details>
+        <details class="faq-item"><summary>¿Y si un solo cliente representa la mayor parte de mi negocio?</summary><p>Eso no se arregla en un mes, así que protege primero tu liquidez: emite facturas pequeñas y frecuentes, pide anticipos, mantén una reserva mayor y ten contacto estrecho con el equipo de pagos del cliente. Después, fija un objetivo realista para conseguir otros trabajos.</p></details>
+
+        <p style="margin-top:32px"><a href="/es/blog/"><span aria-hidden="true">←</span> Volver al blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Collection</p>
+        <h2>No pierdas de vista tus mayores saldos</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Collection controla cada factura, muestra los saldos por antigüedad y automatiza el seguimiento, para que el retraso de un cliente importante no pase desapercibido.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/es/products/collection/">Explorar Collection</a>
+          <a class="btn btn-secondary" href="/es/blog/">Volver al blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>La columna vertebral operativa de los equipos modernos.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Productos</h5>
+          <a href="/es/products/">Todos los productos</a>
+          <a href="/es/products/hr-suite/">HR Suite</a>
+          <a href="/es/products/command-center/">Command Center</a>
+          <a href="/es/products/collection/">Collection</a>
+          <a href="/es/products/tms/">TMS</a>
+          <a href="/es/products/assure/">Assure</a>
+          <a href="/es/products/close/">Close</a>
+          <a href="/es/products/consolidate/">Consolidate</a>
+          <a href="/es/products/connect/">Connect</a>
+          <a href="/es/custom-apps/">Apps a medida</a>
+        </div>
+        <div class="foot-col">
+          <h5>Cuadrícula</h5>
+          <a href="/es/features/">Funciones</a>
+          <a href="/es/integrations/">Integraciones</a>
+          <a href="/es/how-it-works/">Cómo funciona</a>
+          <a href="/es/pricing/">Precios</a>
+          <a href="/es/regions/">Regiones</a>
+          <a href="/es/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Empresa</h5>
+          <a href="/es/about/">Acerca de</a>
+          <a href="/es/faq/">FAQ</a>
+          <a href="/es/contact/">Contacto</a>
+          <a href="/es/privacy/">Privacidad</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Todos los derechos reservados.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>
