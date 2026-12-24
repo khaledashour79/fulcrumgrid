@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>¿Qué es un análisis de hacer o comprar y cómo se realiza? — FulcrumGrid</title>
+  <meta name="description" content="Qué es un análisis de hacer o comprar (make or buy), qué costes cuentan, cómo hallar el volumen de equilibrio, un ejemplo resuelto y los factores no económicos." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="¿Qué es un análisis de hacer o comprar y cómo se realiza?" />
+  <meta property="og:description" content="Qué es un análisis de hacer o comprar (make or buy), qué costes cuentan, cómo hallar el volumen de equilibrio, un ejemplo resuelto y los factores no económicos." />
+  <meta property="og:url" content="https://fulcrumgrid.com/es/blog/what-is-a-make-or-buy-analysis-and-how-do-you-do-one/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-24" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Command Center — operations at a glance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="¿Qué es un análisis de hacer o comprar y cómo se realiza?" />
+  <meta name="twitter:description" content="Qué es un análisis de hacer o comprar (make or buy), qué costes cuentan, cómo hallar el volumen de equilibrio, un ejemplo resuelto y los factores no económicos." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/es/blog/what-is-a-make-or-buy-analysis-and-how-do-you-do-one/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-a-make-or-buy-analysis-and-how-do-you-do-one/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-a-make-or-buy-analysis-and-how-do-you-do-one/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-a-make-or-buy-analysis-and-how-do-you-do-one/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-a-make-or-buy-analysis-and-how-do-you-do-one/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-a-make-or-buy-analysis-and-how-do-you-do-one/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-a-make-or-buy-analysis-and-how-do-you-do-one/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-a-make-or-buy-analysis-and-how-do-you-do-one/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-a-make-or-buy-analysis-and-how-do-you-do-one/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "¿Qué es un análisis de hacer o comprar y cómo se realiza?",
+    "description": "Qué es un análisis de hacer o comprar (make or buy), qué costes cuentan, cómo hallar el volumen de equilibrio, un ejemplo resuelto y los factores no económicos.",
+    "datePublished": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/es/blog/what-is-a-make-or-buy-analysis-and-how-do-you-do-one/"
+    },
+    "inLanguage": "es"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Inicio",
+        "item": "https://fulcrumgrid.com/es/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/es/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Hacer o comprar",
+        "item": "https://fulcrumgrid.com/es/blog/what-is-a-make-or-buy-analysis-and-how-do-you-do-one/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Es lo mismo hacer o comprar que externalizar?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No exactamente. Externalizar es uno de los resultados posibles: pasar a un proveedor un trabajo que hoy haces tú. El análisis de hacer o comprar es la comparación previa. También puede llevarte a conservar el trabajo, repartirlo o volver a asumir algo internamente."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué pasa si el empleado sigue en plantilla de todos modos?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Entonces su salario no es evitable y no cuenta. En el ejemplo, el coste con medios propios baja de 5.200 € a 2.500 € al mes, frente a 5.420 € de la mensajería. La excepción es que el tiempo liberado te permita ganar más o evitar otra contratación; en ese caso, cuenta ese valor."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Debo incluir la amortización de los equipos que ya tengo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. El precio de compra ya está gastado, decidas lo que decidas. Cuenta lo que recibirías si vendieras los equipos, además de las reparaciones futuras y cualquier sustitución necesaria para seguir haciéndolo tú."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué periodo debe abarcar el análisis?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El tiempo durante el que la decisión te compromete, por ejemplo la duración del contrato con el proveedor o del alquiler. Incluye íntegros los costes puntuales y comprueba cuántos meses de ahorro hacen falta para recuperarlos."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/es/" aria-label="Inicio de FulcrumGrid">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/es/products/">Productos</a>
+        <a href="/es/features/">Cuadrícula</a>
+        <a href="/es/pricing/">Precios</a>
+        <a href="/es/regions/">Regiones</a>
+        <a href="/es/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/es/contact/">Contacto</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Idioma">ES ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" class="active" hreflang="es" lang="es">Español</a>
+            <a href="/it/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/es/contact/">Solicitar una demo</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/es/">Inicio</a> / <a href="/es/blog/">Blog</a> / Hacer o comprar</p>
+        <span class="tag tag-accent">Operaciones</span>
+        <h1>¿Qué es un análisis de hacer o comprar y cómo se realiza?</h1>
+        <p class="hero-intro">Qué es un análisis de hacer o comprar (make or buy), qué costes cuentan, cómo hallar el volumen de equilibrio, un ejemplo resuelto y los factores no económicos.</p>
+        <p class="mono"><time datetime="2026-12-24">24 de diciembre de 2026</time> · 6 min de lectura</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>Un análisis de hacer o comprar (make or buy) compara hacer algo por tu cuenta con pagar a un proveedor para que lo haga. Enfrentas los costes que cambiarían de verdad y luego valoras lo que el dinero no muestra, como la calidad, el control y la dependencia. El nombre viene de la industria, pero la pregunta es la misma en los servicios: repartir tú o usar una empresa de mensajería, preparar los pedidos internamente o contratar a un operador logístico, emplear a un informático o firmar un contrato de soporte.</p><h2>¿Cuándo merece la pena hacer un análisis de hacer o comprar?</h2><p>Hazlo cuando el coste sea importante o la decisión sea difícil de revertir: antes de comprar equipos o contratar personal, cuando un proveedor sube los precios, cuando te quedas sin capacidad o cuando el volumen cambia mucho.</p><h2>¿Cómo se hace un análisis de hacer o comprar paso a paso?</h2><ul><li><strong>Define el alcance:</strong> describe la tarea, el nivel de servicio y dónde empieza y termina exactamente, para que ambas opciones cubran el mismo trabajo.</li><li><strong>Estima el volumen:</strong> usa una cifra realista, además de un caso bajo y otro alto.</li><li><strong>Calcula el coste de hacerlo:</strong> cuenta solo los costes que desaparecerían si dejaras de hacerlo.</li><li><strong>Calcula el coste de comprarlo:</strong> parte de un presupuesto por escrito y añade los costes que no recoge.</li><li><strong>Halla el volumen de equilibrio:</strong> muestra cuánto puede variar el volumen antes de que cambie la respuesta.</li><li><strong>Valora los demás factores y decide:</strong> deja constancia de los supuestos, la decisión y una fecha de revisión.</li></ul><h2>¿Qué costes debes contar?</h2><h3>Solo los costes evitables</h3><p>Un coste cuenta si es distinto en cada opción. Los materiales, el combustible, un alquiler que puedes cancelar y los salarios que dejarías de pagar son evitables. El alquiler del local, la contabilidad y tu propio sueldo suelen seguir ahí en ambos casos, así que déjalos fuera.</p><h3>El valor de la capacidad liberada</h3><p>Si comprar libera espacio, una máquina o personas, pregúntate qué harías realmente con ello. El beneficio o el alquiler adicional que podrías obtener es un coste de oportunidad, y se suma al coste de hacerlo.</p><h3>Los costes ocultos de comprar</h3><ul><li><strong>Gestión del proveedor:</strong> contratos, llamadas, revisión de facturas y reclamaciones.</li><li><strong>Transporte y manipulación:</strong> portes, embalaje, pedidos mínimos y existencias adicionales.</li><li><strong>Control de calidad:</strong> inspección, repetición de trabajos, devoluciones e incidencias.</li><li><strong>Cambio:</strong> puesta en marcha, formación, traspaso de datos y el coste de dar marcha atrás si sale mal.</li></ul><h2>¿Cómo es un ejemplo resuelto?</h2><p>Una tienda hace 800 entregas locales al mes con una furgoneta alquilada y un conductor. Una empresa de mensajería ofrece un precio de 6,20 € por entrega. Las cifras son inventadas y no incluyen IVA. El alquiler de la furgoneta y el contrato temporal del conductor están a punto de terminar, así que ambos costes son evitables.</p><p>Con medios propios, al mes:</p><ul><li><strong>Furgoneta:</strong> 900 € de alquiler, seguro y mantenimiento</li><li><strong>Conductor:</strong> 2.700 € de coste laboral total</li><li><strong>Combustible y aparcamiento:</strong> 800 × 2,00 € = 1.600 €</li><li><strong>Total:</strong> 5.200 €</li></ul><p>Con la mensajería, al mes:</p><ul><li><strong>Precio de las entregas:</strong> 800 × 6,20 € = 4.960 €</li><li><strong>Segundas entregas e incidencias:</strong> 800 × 0,20 € = 160 €</li><li><strong>Gestión del proveedor:</strong> 300 € de horas administrativas adicionales pagadas</li><li><strong>Total:</strong> 5.420 €</li></ul><p>Hacerlo con medios propios cuesta 220 € menos al mes. Fíjate en lo que falta: la contabilidad también carga a las entregas 800 € de alquiler del local y gastos de oficina, que siguen ahí en ambos casos. Si se incluyen, salen 6.000 €, es decir, 7,50 € por entrega. Frente al presupuesto de 6,20 € a secas, parecería que la mensajería ahorra 1.040 € al mes.</p><h3>¿Dónde está el volumen de equilibrio?</h3><p>Divide la diferencia de costes fijos entre la diferencia de coste por entrega. Los medios propios tienen 3.600 € fijos y 2,00 € por entrega; la mensajería, 300 € fijos y 6,40 € por entrega. Por tanto, (3.600 − 300) ÷ (6,40 − 2,00) = 3.300 ÷ 4,40 = 750 entregas al mes. Por debajo de 750 es más barata la mensajería; por encima, la furgoneta, siempre que basten un vehículo y un conductor.</p><h3>¿Y si se libera capacidad?</h3><p>Supón que la tienda pudiera alquilar a otros el garaje de la furgoneta por 400 € al mes. Entonces los medios propios cuestan en realidad 5.600 € y la mensajería gana por 180 €. El volumen de equilibrio sube a unas 841 entregas.</p><h2>¿Qué factores importan además del coste?</h2><ul><li><strong>Calidad:</strong> ¿quién lo hace mejor y cómo notarías que empeora?</li><li><strong>Control:</strong> ¿con qué frecuencia necesitas cambiar prioridades o hacer excepciones?</li><li><strong>Plazo de entrega:</strong> compara toda la espera, con el transporte y las colas, no solo el trabajo en sí.</li><li><strong>Dependencia del proveedor:</strong> ¿cuántas alternativas hay y con qué rapidez podrías cambiar?</li><li><strong>Confidencialidad:</strong> ¿vería el proveedor datos de clientes, diseños o precios?</li><li><strong>Competencias clave:</strong> conserva aquello por lo que te eligen los clientes y ten cuidado de no perder conocimientos difíciles de recuperar.</li></ul><h2>¿Se pueden combinar ambas opciones o hacer antes una prueba?</h2><p>Sí. En una solución mixta te ocupas tú del volumen estable y compras los picos, las zonas alejadas o los trabajos especializados.</p><p>Una prueba piloto pone a prueba los supuestos. Asigna al proveedor una zona o un producto durante tres meses y acuerda de antemano qué vas a medir: coste por entrega, porcentaje de entregas a tiempo y quejas. No prescindas de la furgoneta ni del personal hasta tener los resultados. Si hay empleos afectados, consulta antes la normativa laboral.</p><h2>¿Cuándo conviene revisar la decisión?</h2><p>Fija una fecha, por ejemplo una vez al año y antes de renovar cualquier contrato. Revísala antes si el volumen se acerca al punto de equilibrio, cambian los precios o baja la calidad.</p><h2>¿Cuáles son los errores más comunes?</h2><ul><li><strong>Comparar el presupuesto con el coste completo:</strong> los gastos generales repartidos hacen que tu propio trabajo parezca más caro de lo que es.</li><li><strong>Contar ahorros que nunca llegan:</strong> dos horas menos de trabajo a la semana no ahorran nada si el gasto en salarios sigue igual.</li><li><strong>Olvidar el camino de vuelta:</strong> acuerda el preaviso, la devolución de los datos y el traspaso antes de firmar.</li></ul><h2>¿Qué debe incluir tu lista de comprobación de hacer o comprar?</h2><ul><li><strong>Costes:</strong> solo los que cambian, incluidos los ocultos y los puntuales.</li><li><strong>Volumen de equilibrio:</strong> calculado y comparado con el volumen previsto.</li><li><strong>Decisión:</strong> demás factores valorados, salida acordada, responsable y fecha de revisión fijados.</li></ul><p>FulcrumGrid Command Center no hace el cálculo de hacer o comprar; para eso basta una hoja de cálculo. Lo que sí puede hacer es pasar la decisión por un flujo de aprobaciones para que el visto bueno quede registrado, recoger las tareas de seguimiento y controlar KPI como el coste por entrega con umbrales de alerta.</p>
+
+        <h2>Preguntas frecuentes</h2>
+        <details class="faq-item"><summary>¿Es lo mismo hacer o comprar que externalizar?</summary><p>No exactamente. Externalizar es uno de los resultados posibles: pasar a un proveedor un trabajo que hoy haces tú. El análisis de hacer o comprar es la comparación previa. También puede llevarte a conservar el trabajo, repartirlo o volver a asumir algo internamente.</p></details>
+        <details class="faq-item"><summary>¿Qué pasa si el empleado sigue en plantilla de todos modos?</summary><p>Entonces su salario no es evitable y no cuenta. En el ejemplo, el coste con medios propios baja de 5.200 € a 2.500 € al mes, frente a 5.420 € de la mensajería. La excepción es que el tiempo liberado te permita ganar más o evitar otra contratación; en ese caso, cuenta ese valor.</p></details>
+        <details class="faq-item"><summary>¿Debo incluir la amortización de los equipos que ya tengo?</summary><p>No. El precio de compra ya está gastado, decidas lo que decidas. Cuenta lo que recibirías si vendieras los equipos, además de las reparaciones futuras y cualquier sustitución necesaria para seguir haciéndolo tú.</p></details>
+        <details class="faq-item"><summary>¿Qué periodo debe abarcar el análisis?</summary><p>El tiempo durante el que la decisión te compromete, por ejemplo la duración del contrato con el proveedor o del alquiler. Incluye íntegros los costes puntuales y comprueba cuántos meses de ahorro hacen falta para recuperarlos.</p></details>
+
+        <p style="margin-top:32px"><a href="/es/blog/"><span aria-hidden="true">←</span> Volver al blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Command Center</p>
+        <h2>Consigue el visto bueno y no pierdas de vista la decisión</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Command Center registra las aprobaciones, reúne las tareas de seguimiento y controla tus KPI con umbrales de alerta, para saber cuándo volver a revisar.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/es/products/command-center/">Explorar Command Center</a>
+          <a class="btn btn-secondary" href="/es/blog/">Volver al blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>La columna vertebral operativa de los equipos modernos.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Productos</h5>
+          <a href="/es/products/">Todos los productos</a>
+          <a href="/es/products/hr-suite/">HR Suite</a>
+          <a href="/es/products/command-center/">Command Center</a>
+          <a href="/es/products/collection/">Collection</a>
+          <a href="/es/products/tms/">TMS</a>
+          <a href="/es/products/assure/">Assure</a>
+          <a href="/es/products/close/">Close</a>
+          <a href="/es/products/consolidate/">Consolidate</a>
+          <a href="/es/products/connect/">Connect</a>
+          <a href="/es/custom-apps/">Apps a medida</a>
+        </div>
+        <div class="foot-col">
+          <h5>Cuadrícula</h5>
+          <a href="/es/features/">Funciones</a>
+          <a href="/es/integrations/">Integraciones</a>
+          <a href="/es/how-it-works/">Cómo funciona</a>
+          <a href="/es/pricing/">Precios</a>
+          <a href="/es/regions/">Regiones</a>
+          <a href="/es/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Empresa</h5>
+          <a href="/es/about/">Acerca de</a>
+          <a href="/es/faq/">FAQ</a>
+          <a href="/es/contact/">Contacto</a>
+          <a href="/es/privacy/">Privacidad</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Todos los derechos reservados.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>

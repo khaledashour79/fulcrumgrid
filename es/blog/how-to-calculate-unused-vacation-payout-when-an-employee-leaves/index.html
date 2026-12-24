@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>¿Cómo calcular las vacaciones no disfrutadas cuando alguien se va? — FulcrumGrid</title>
+  <meta name="description" content="Cómo calcular el pago de vacaciones no disfrutadas al irse un empleado: cuándo se debe, la fórmula, un ejemplo resuelto, la tarifa diaria y errores comunes." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="¿Cómo calcular las vacaciones no disfrutadas cuando alguien se va?" />
+  <meta property="og:description" content="Cómo calcular el pago de vacaciones no disfrutadas al irse un empleado: cuándo se debe, la fórmula, un ejemplo resuelto, la tarifa diaria y errores comunes." />
+  <meta property="og:url" content="https://fulcrumgrid.com/es/blog/how-to-calculate-unused-vacation-payout-when-an-employee-leaves/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-24" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-hr-suite.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid HR Suite — people operations" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="¿Cómo calcular las vacaciones no disfrutadas cuando alguien se va?" />
+  <meta name="twitter:description" content="Cómo calcular el pago de vacaciones no disfrutadas al irse un empleado: cuándo se debe, la fórmula, un ejemplo resuelto, la tarifa diaria y errores comunes." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-hr-suite.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/es/blog/how-to-calculate-unused-vacation-payout-when-an-employee-leaves/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/how-to-calculate-unused-vacation-payout-when-an-employee-leaves/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/how-to-calculate-unused-vacation-payout-when-an-employee-leaves/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/how-to-calculate-unused-vacation-payout-when-an-employee-leaves/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/how-to-calculate-unused-vacation-payout-when-an-employee-leaves/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/how-to-calculate-unused-vacation-payout-when-an-employee-leaves/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/how-to-calculate-unused-vacation-payout-when-an-employee-leaves/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/how-to-calculate-unused-vacation-payout-when-an-employee-leaves/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/how-to-calculate-unused-vacation-payout-when-an-employee-leaves/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "¿Cómo calcular las vacaciones no disfrutadas cuando alguien se va?",
+    "description": "Cómo calcular el pago de vacaciones no disfrutadas al irse un empleado: cuándo se debe, la fórmula, un ejemplo resuelto, la tarifa diaria y errores comunes.",
+    "datePublished": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-hr-suite.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/es/blog/how-to-calculate-unused-vacation-payout-when-an-employee-leaves/"
+    },
+    "inLanguage": "es"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Inicio",
+        "item": "https://fulcrumgrid.com/es/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/es/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Vacaciones no disfrutadas",
+        "item": "https://fulcrumgrid.com/es/blog/how-to-calculate-unused-vacation-payout-when-an-employee-leaves/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Es obligatorio pagar las vacaciones no disfrutadas?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Depende de dónde trabaje la persona. En la UE, las vacaciones mínimas legales no disfrutadas deben pagarse al terminar la relación laboral. En Estados Unidos no hay obligación federal y las normas varían según el estado. En otros lugares, consulta la ley local, el contrato y tu política."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué tarifa diaria se usa para pagar las vacaciones pendientes?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La que fije la ley, el convenio colectivo o el contrato. Si no hay ninguna, haz que coincida con la unidad de las vacaciones: salario anual ÷ 260 para días laborables en una semana de cinco días, o una tarifa por día natural para días naturales."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Importa el motivo de la salida?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "En el caso de las vacaciones mínimas legales en la UE, el pago se debe tanto si la persona renuncia como si es despedida. En otros lugares, y para los días por encima de un mínimo legal, el motivo puede influir: consulta la ley, el contrato y la política."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Puedo descontar del último pago las vacaciones disfrutadas por adelantado?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Solo si la ley y el contrato lo permiten. En algunos lugares los descuentos están limitados o exigen consentimiento por escrito, y puede que haya que respetar un salario mínimo. Compruébalo antes de cerrar la última nómina."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/es/" aria-label="Inicio de FulcrumGrid">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/es/products/">Productos</a>
+        <a href="/es/features/">Cuadrícula</a>
+        <a href="/es/pricing/">Precios</a>
+        <a href="/es/regions/">Regiones</a>
+        <a href="/es/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/es/contact/">Contacto</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Idioma">ES ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" class="active" hreflang="es" lang="es">Español</a>
+            <a href="/it/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/es/contact/">Solicitar una demo</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/es/">Inicio</a> / <a href="/es/blog/">Blog</a> / Vacaciones no disfrutadas</p>
+        <span class="tag tag-accent">RRHH</span>
+        <h1>¿Cómo calcular las vacaciones no disfrutadas cuando alguien se va?</h1>
+        <p class="hero-intro">Cómo calcular el pago de vacaciones no disfrutadas al irse un empleado: cuándo se debe, la fórmula, un ejemplo resuelto, la tarifa diaria y errores comunes.</p>
+        <p class="mono"><time datetime="2026-12-24">24 de diciembre de 2026</time> · 6 min de lectura</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>Para calcular el pago de las vacaciones no disfrutadas, averigua cuántos días le quedan a la persona en su último día y multiplícalos por su tarifa diaria. La fórmula es corta. Los errores vienen de los datos: un saldo sin actualizar o una tarifa diaria que no encaja con la forma en que cuentas las vacaciones.</p><h2>¿Hay que pagar las vacaciones no disfrutadas?</h2><p>Depende de dónde trabaje la persona y, después, del contrato y de tu política.</p><ul><li><strong>Unión Europea:</strong> según la Directiva sobre el tiempo de trabajo, los trabajadores tienen derecho a una compensación por las vacaciones anuales mínimas legales no disfrutadas cuando termina la relación laboral. Los días por encima del mínimo pueden seguir otras reglas.</li><li><strong>Estados Unidos:</strong> ninguna ley federal obliga a pagarlas. Algunos estados tratan las vacaciones generadas como salario que debe abonarse; otros lo dejan a la política de la empresa o a lo pactado.</li><li><strong>Otros países:</strong> muchos exigen algún tipo de pago, pero varían los días incluidos, la fórmula y el plazo. Consulta la normativa local o pregunta a un especialista en derecho laboral.</li></ul><p>Un contrato o un convenio colectivo puede ser más generoso que la ley. Por lo general, no puede eliminar un mínimo legal.</p><h2>¿Qué datos necesitas?</h2><ul><li><strong>Vacaciones generadas:</strong> los días acumulados desde el inicio del año de vacaciones hasta el último día de contrato, no hasta el día en que se comunicó la salida.</li><li><strong>Días disfrutados:</strong> todas las vacaciones aprobadas, incluidas las que aún se vayan a disfrutar antes del último día.</li><li><strong>Días traspasados:</strong> los del periodo anterior que sigan vigentes. Comprueba que los días antiguos han caducado de verdad antes de descartarlos.</li><li><strong>Tarifa diaria:</strong> el salario bruto por día, en el mismo tipo de día que las vacaciones. Puede que haya que incluir comisiones o complementos habituales, como puede ocurrir con las vacaciones legales en la UE.</li></ul><h2>¿Cómo se calcula el pago paso a paso?</h2><ul><li><strong>Paso 1, vacaciones generadas:</strong> días anuales ÷ 12 × meses trabajados en el año de vacaciones. Para un mes incompleto, aplica la regla de la ley o de tu política.</li><li><strong>Paso 2, saldo:</strong> días traspasados + vacaciones generadas − días disfrutados.</li><li><strong>Paso 3, tarifa diaria:</strong> salario anual ÷ días laborables del año, o la fórmula que imponga la ley local.</li><li><strong>Paso 4, pago:</strong> saldo × tarifa diaria = importe bruto.</li></ul><h2>¿Cómo queda un ejemplo resuelto?</h2><p>Sara cobra 3.900 al mes (46.800 al año) y trabaja de lunes a viernes. Tiene 24 días laborables de vacaciones por año natural, traspasó 3 días y ha disfrutado 11. Su último día es el martes 31 de agosto de 2027.</p><ul><li><strong>Generadas:</strong> 24 ÷ 12 × 8 meses = 16 días</li><li><strong>Saldo:</strong> 3 + 16 − 11 = 8 días</li><li><strong>Tarifa diaria:</strong> 46.800 ÷ 260 = 180</li><li><strong>Pago:</strong> 8 × 180 = <strong>1.440 brutos</strong></li></ul><h2>¿Cómo cambia el resultado según la tarifa diaria?</h2><p>El 260 sale de 52 semanas × 5 días, así que da una tarifa por día laborable. Dividir el mes entre 30 da una tarifa por día natural: 3.900 ÷ 30 = 130. Los 8 días laborables de Sara equivalen a 8 × 7 ÷ 5 = 11,2 días naturales. Compara:</p><ul><li><strong>Anual ÷ 260, días laborables:</strong> 180 × 8 = <strong>1.440,00</strong></li><li><strong>Mes ÷ 22 días laborables de agosto de 2027:</strong> 3.900 ÷ 22 × 8 = <strong>1.418,18</strong></li><li><strong>Mes ÷ 30, días naturales:</strong> 130 × 11,2 = <strong>1.456,00</strong></li><li><strong>Bases mezcladas, mes ÷ 30 con días laborables:</strong> 130 × 8 = <strong>1.040,00</strong></li></ul><p>Entre los tres métodos coherentes hay menos de 38 de diferencia. El que mezcla bases paga 400 menos que el método de 260. Si cuentas las vacaciones en días laborables, usa una tarifa por día laborable. Con jornada parcial, adapta el divisor: quien trabaja tres días por semana tiene 52 × 3 = 156 días laborables, no 260.</p><p>Las convenciones también cambian según la ley. Algunos países fijan el divisor, cuentan las vacaciones sobre una semana de seis días o usan la remuneración media de un periodo anterior. Una fórmula obligatoria prevalece sobre la que tú prefieras, así que aplícala al pie de la letra, también en el tipo de día que exige.</p><h2>¿Y si la persona ha disfrutado más días de los generados?</h2><p>Supongamos que Sara hubiera disfrutado 21 días en vez de 11. Habría usado 2 días más de los 19 disponibles, por valor de 2 × 180 = 360. Descuéntalos del último pago solo si la ley y el contrato lo permiten. En algunos lugares se limitan los descuentos, se exige consentimiento por escrito o se protege un salario mínimo.</p><h2>¿Se pueden disfrutar las vacaciones durante el preaviso?</h2><p>Muchas veces sí, y así la persona descansa de verdad. Si Sara disfruta 5 de sus 8 días antes del 31 de agosto, quedan 3 y el pago baja a 3 × 180 = 540. Que puedas imponer o denegar vacaciones durante el preaviso depende de la ley local y del contrato. Confirma las fechas por escrito. Si pagas el preaviso en lugar de que se trabaje, comprueba si durante ese periodo se siguen generando vacaciones.</p><h2>¿Cuándo se paga y cómo tributa?</h2><p>Muchas empresas lo incluyen en la última nómina, pero en algunos lugares hay un plazo corto para el pago final, así que compruébalo antes del último día. Donde los salarios tributan, este importe suele tributar también, aunque las retenciones y cotizaciones pueden tratarse de forma distinta a las del sueldo normal. Muéstralo en una línea propia de la nómina con los días, la tarifa y el importe bruto, por ejemplo: «Vacaciones no disfrutadas: 8 días × 180 = 1.440».</p><h2>¿Cuáles son los errores más frecuentes?</h2><ul><li><strong>Usar todos los días anuales:</strong> quien se va a mitad de año normalmente solo ha generado una parte, salvo que la normativa local diga otra cosa.</li><li><strong>Mezclar tipos de día:</strong> multiplicar días laborables de vacaciones por una tarifa de día natural.</li><li><strong>Usar un salario antiguo:</strong> comprueba a qué remuneración se refieren las reglas, sobre todo tras una subida reciente.</li><li><strong>Olvidar las vacaciones previstas:</strong> los días reservados durante el preaviso reducen el saldo una vez disfrutados.</li></ul><h2>¿Qué debe incluir tu lista de comprobación?</h2><ul><li><strong>Reglas:</strong> ley, contrato y política revisados para ese lugar de trabajo.</li><li><strong>Último día:</strong> confirmado por escrito.</li><li><strong>Saldo:</strong> días generados, traspasados y disfrutados acordados con la persona.</li><li><strong>Tarifa:</strong> acorde con la unidad de las vacaciones y el horario de trabajo.</li><li><strong>Pago:</strong> plazo, tratamiento fiscal y línea de la nómina confirmados.</li></ul><p>FulcrumGrid HR Suite guarda las solicitudes, las aprobaciones, los saldos de vacaciones y los expedientes de personal, y también cubre las nóminas y las salidas, así que los datos son fáciles de encontrar. Sigues siendo tú quien elige el método de la tarifa diaria y comprueba el importe según las reglas aplicables.</p>
+
+        <h2>Preguntas frecuentes</h2>
+        <details class="faq-item"><summary>¿Es obligatorio pagar las vacaciones no disfrutadas?</summary><p>Depende de dónde trabaje la persona. En la UE, las vacaciones mínimas legales no disfrutadas deben pagarse al terminar la relación laboral. En Estados Unidos no hay obligación federal y las normas varían según el estado. En otros lugares, consulta la ley local, el contrato y tu política.</p></details>
+        <details class="faq-item"><summary>¿Qué tarifa diaria se usa para pagar las vacaciones pendientes?</summary><p>La que fije la ley, el convenio colectivo o el contrato. Si no hay ninguna, haz que coincida con la unidad de las vacaciones: salario anual ÷ 260 para días laborables en una semana de cinco días, o una tarifa por día natural para días naturales.</p></details>
+        <details class="faq-item"><summary>¿Importa el motivo de la salida?</summary><p>En el caso de las vacaciones mínimas legales en la UE, el pago se debe tanto si la persona renuncia como si es despedida. En otros lugares, y para los días por encima de un mínimo legal, el motivo puede influir: consulta la ley, el contrato y la política.</p></details>
+        <details class="faq-item"><summary>¿Puedo descontar del último pago las vacaciones disfrutadas por adelantado?</summary><p>Solo si la ley y el contrato lo permiten. En algunos lugares los descuentos están limitados o exigen consentimiento por escrito, y puede que haya que respetar un salario mínimo. Compruébalo antes de cerrar la última nómina.</p></details>
+
+        <p style="margin-top:32px"><a href="/es/blog/"><span aria-hidden="true">←</span> Volver al blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid HR Suite</p>
+        <h2>Ten listo el saldo antes del último día</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid HR Suite guarda solicitudes, aprobaciones y saldos de vacaciones y expedientes de personal, para que los datos del pago final sean fáciles de encontrar y comprobar.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/es/products/hr-suite/">Explorar HR Suite</a>
+          <a class="btn btn-secondary" href="/es/blog/">Volver al blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>La columna vertebral operativa de los equipos modernos.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Productos</h5>
+          <a href="/es/products/">Todos los productos</a>
+          <a href="/es/products/hr-suite/">HR Suite</a>
+          <a href="/es/products/command-center/">Command Center</a>
+          <a href="/es/products/collection/">Collection</a>
+          <a href="/es/products/tms/">TMS</a>
+          <a href="/es/products/assure/">Assure</a>
+          <a href="/es/products/close/">Close</a>
+          <a href="/es/products/consolidate/">Consolidate</a>
+          <a href="/es/products/connect/">Connect</a>
+          <a href="/es/custom-apps/">Apps a medida</a>
+        </div>
+        <div class="foot-col">
+          <h5>Cuadrícula</h5>
+          <a href="/es/features/">Funciones</a>
+          <a href="/es/integrations/">Integraciones</a>
+          <a href="/es/how-it-works/">Cómo funciona</a>
+          <a href="/es/pricing/">Precios</a>
+          <a href="/es/regions/">Regiones</a>
+          <a href="/es/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Empresa</h5>
+          <a href="/es/about/">Acerca de</a>
+          <a href="/es/faq/">FAQ</a>
+          <a href="/es/contact/">Contacto</a>
+          <a href="/es/privacy/">Privacidad</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Todos los derechos reservados.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>
