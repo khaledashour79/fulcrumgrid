@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>Qu'est-ce que le délai fournisseur et comment le réduire ? — FulcrumGrid</title>
+  <meta name="description" content="Définition du délai fournisseur, début et fin du décompte, calcul de la moyenne et de la variabilité sur vos commandes passées, et moyens de le réduire." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Qu'est-ce que le délai fournisseur et comment le réduire ?" />
+  <meta property="og:description" content="Définition du délai fournisseur, début et fin du décompte, calcul de la moyenne et de la variabilité sur vos commandes passées, et moyens de le réduire." />
+  <meta property="og:url" content="https://fulcrumgrid.com/fr/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-25" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Command Center — operations at a glance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Qu'est-ce que le délai fournisseur et comment le réduire ?" />
+  <meta name="twitter:description" content="Définition du délai fournisseur, début et fin du décompte, calcul de la moyenne et de la variabilité sur vos commandes passées, et moyens de le réduire." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/fr/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Qu'est-ce que le délai fournisseur et comment le réduire ?",
+    "description": "Définition du délai fournisseur, début et fin du décompte, calcul de la moyenne et de la variabilité sur vos commandes passées, et moyens de le réduire.",
+    "datePublished": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/fr/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/"
+    },
+    "inLanguage": "fr"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://fulcrumgrid.com/fr/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/fr/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Délai fournisseur",
+        "item": "https://fulcrumgrid.com/fr/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quelle est la différence entre délai fournisseur et délai de livraison ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Le délai de livraison désigne souvent le seul transport, de l'expédition à votre porte. Le délai fournisseur comprend aussi le traitement de la commande et la production. L'usage varie : demandez au fournisseur quelles dates couvre le chiffre annoncé."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Combien de commandes faut-il pour une moyenne fiable ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Cinq suffisent pour commencer, dix ou plus valent mieux. Prenez des commandes récentes du même article, du même fournisseur et du même mode de transport, et regardez la plus lente autant que la moyenne."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Faut-il exclure du calcul une commande exceptionnellement en retard ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Seulement si la cause était vraiment exceptionnelle et a peu de chances de se reproduire. Notez la raison et présentez le résultat avec et sans cette commande. Si les retards sont sans cesse qualifiés d'exceptions, ils font partie de la tendance."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Puis-je obliger un fournisseur à s'engager sur un délai ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Vous pouvez le demander dans le contrat ou la confirmation de commande, parfois avec une pénalité de retard. Ce qui est applicable dépend du pays et de la rédaction : prenez conseil localement. Un petit acheteur obtient souvent davantage en partageant ses prévisions et en payant à l'heure."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/fr/" aria-label="Accueil FulcrumGrid">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/fr/products/">Produits</a>
+        <a href="/fr/features/">Grille</a>
+        <a href="/fr/pricing/">Tarifs</a>
+        <a href="/fr/regions/">Régions</a>
+        <a href="/fr/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/fr/contact/">Contact</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Langue">FR ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" class="active" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" hreflang="es" lang="es">Español</a>
+            <a href="/it/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/fr/contact/">Demander une démo</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/fr/">Accueil</a> / <a href="/fr/blog/">Blog</a> / Délai fournisseur</p>
+        <span class="tag tag-accent">Opérations</span>
+        <h1>Qu'est-ce que le délai fournisseur et comment le réduire ?</h1>
+        <p class="hero-intro">Définition du délai fournisseur, début et fin du décompte, calcul de la moyenne et de la variabilité sur vos commandes passées, et moyens de le réduire.</p>
+        <p class="mono"><time datetime="2026-12-25">25 décembre 2026</time> · 6 min de lecture</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>Le délai fournisseur est le nombre de jours entre l'envoi d'un bon de commande et la réception de la marchandise. Pour le réduire, notez les dates réelles, repérez où passent les jours et commencez par les retards que vous maîtrisez : validations, prévisions tardives et réception trop lente. Travaillez ensuite le reste avec le fournisseur.</p><h2>Quand le décompte commence-t-il et s'arrête-t-il ?</h2><p>Deux mesures sont utiles, à condition de ne jamais les mélanger :</p><ul><li><strong>Délai fournisseur :</strong> du jour où vous envoyez la commande au jour où la marchandise arrive chez vous.</li><li><strong>Délai total d'approvisionnement :</strong> du jour où quelqu'un constate le besoin au jour où la marchandise est contrôlée et utilisable.</li></ul><p>La première est équitable pour juger un fournisseur. La seconde est celle que votre stock doit couvrir. Précisez par écrit laquelle vous utilisez, et si vous comptez en jours calendaires ou ouvrés. Demandez aussi quand commence le décompte du fournisseur : certains partent de la confirmation de commande ou de l'encaissement de l'acompte, et non de votre e-mail.</p><h2>De quoi se compose le délai ?</h2><ul><li><strong>Votre délai interne :</strong> constater le besoin, rédiger la demande, obtenir la validation et envoyer la commande.</li><li><strong>Traitement chez le fournisseur :</strong> confirmer la commande, vérifier l'encours client et planifier le travail.</li><li><strong>Production ou préparation :</strong> fabriquer la marchandise ou la prélever en stock.</li><li><strong>Transport :</strong> enlèvement, acheminement et, à l'importation, dédouanement.</li><li><strong>Réception et contrôle :</strong> décharger, compter, vérifier la qualité et mettre la marchandise à disposition.</li></ul><h2>Comment le calculer à partir des commandes passées ?</h2><p>Prenez au moins les cinq dernières commandes du même article chez le même fournisseur. Dans cet exemple, le fournisseur annonce 14 jours calendaires et toutes les dates sont en 2026 :</p><ul><li><strong>Commande 1 :</strong> envoyée le 1er juin, livrée le 15 juin. Fournisseur : 14 jours. Interne : 3 avant, 1 après. Total : 18.</li><li><strong>Commande 2 :</strong> envoyée le 6 juillet, livrée le 22 juillet. Fournisseur : 16 jours. Interne : 5 avant, 2 après. Total : 23.</li><li><strong>Commande 3 :</strong> envoyée le 4 août, livrée le 24 août. Fournisseur : 20 jours. Interne : 2 avant, 3 après. Total : 25.</li><li><strong>Commande 4 :</strong> envoyée le 7 septembre, livrée le 23 septembre. Fournisseur : 16 jours. Interne : 6 avant, 1 après. Total : 23.</li><li><strong>Commande 5 :</strong> envoyée le 5 octobre, livrée le 29 octobre. Fournisseur : 24 jours. Interne : 4 avant, 3 après. Total : 31.</li></ul><h3>Quelle est la moyenne ?</h3><p>Délai fournisseur : 14 + 16 + 20 + 16 + 24 = 90 jours, et 90 ÷ 5 = <strong>18 jours</strong>. C'est 4 jours de plus qu'annoncé, et une seule commande sur cinq a respecté le délai prévu. Délai total : 120 ÷ 5 = <strong>24 jours</strong>, car votre entreprise ajoute en moyenne 4 jours avant la commande et 2 après la livraison.</p><h3>Quelle est la variabilité ?</h3><p>La mesure la plus simple est l'étendue : 24 − 14 = <strong>10 jours</strong>. Pour une mesure plus stable, utilisez l'écart type. Les écarts à la moyenne sont −4, −2, 2, −2 et 6. La somme de leurs carrés est 64. Divisez par 4 (le nombre de commandes moins une) pour obtenir 16, dont la racine carrée est <strong>4 jours</strong>. Un tableur le fait en une formule : choisissez la version pour un échantillon.</p><p>Cinq commandes donnent une indication, pas une certitude.</p><h2>Pourquoi la variabilité coûte-t-elle plus cher que la durée ?</h2><p>Un délai long mais régulier se gère en commandant plus tôt. Un délai irrégulier vous oblige à garder à chaque fois du stock pour le cas défavorable.</p><p>Supposons que vous consommiez 10 unités par jour, en ne regardant que la part du fournisseur. Une livraison moyenne demande 18 × 10 = 180 unités. Pour couvrir une livraison en 24 jours, il en faut 240, dont 60 servent uniquement de marge. Un fournisseur qui met toujours exactement 24 jours demande les mêmes 240 unités, alors que sa moyenne est plus longue de 6 jours. La durée compte aussi, car elle immobilise de la trésorerie et vous oblige à prévoir plus loin, mais une date fiable vaut souvent mieux qu'une promesse rapide. Notre guide sur le point de commande montre comment en tirer un seuil de déclenchement.</p><h2>Comment le réduire ?</h2><ul><li><strong>Accélérer les validations :</strong> préapprouvez les articles courants jusqu'à un certain montant. Contrepartie : moins de contrôle par commande, donc une revue mensuelle des dépenses.</li><li><strong>Partager vos prévisions :</strong> donnez au fournisseur une vision glissante des trois prochains mois. Contrepartie : il faut préciser par écrit ce qui vous engage et ce qui n'est qu'une estimation.</li><li><strong>Passer des commandes-cadres :</strong> convenez d'une quantité annuelle et d'un prix, puis appelez les livraisons au fil des besoins. Contrepartie : vous pouvez être lié à un volume devenu inutile.</li><li><strong>Commander moins, mais plus souvent :</strong> les petits lots peuvent être plus faciles à planifier et plus rapides à contrôler. Contrepartie : plus de transport et d'administratif, et peut-être des remises sur volume perdues.</li><li><strong>Ajouter une source locale ou une seconde source :</strong> un transport plus court et une solution de repli. Contrepartie : un prix unitaire souvent plus élevé et une nouvelle validation de la qualité.</li><li><strong>Réceptionner plus vite :</strong> réservez le créneau, préparez le bon de commande et contrôlez par échantillon les fournisseurs éprouvés. Contrepartie : certains défauts apparaîtront plus tard.</li></ul><p>Dans l'exemple, ramener le délai interne de 4 jours à 1 et la réception de 2 à 1 fait passer le total de 24 à 20 jours, sans rien demander au fournisseur.</p><h2>Que suivre chaque mois ?</h2><ul><li><strong>Le délai réel moyen</strong> comparé au délai annoncé, pour chaque fournisseur clé.</li><li><strong>L'étendue ou l'écart type</strong> sur les commandes récentes.</li><li><strong>Les jours internes</strong> avant l'envoi de la commande et après la livraison.</li><li><strong>Les commandes en cours</strong> qui ont dépassé la date confirmée, avec un responsable pour chacune.</li></ul><p>Si vous passez peu de commandes par mois, basez-vous sur les cinq à dix dernières plutôt que sur le seul mois. FulcrumGrid Command Center peut suivre ces chiffres sous forme de KPI importés par CSV, avec des alertes en cas de dépassement d'un seuil et un circuit d'approbation qui garde la trace de qui a validé. Les chiffres ne valent que ce que valent les dates saisies.</p><h2>Quelles sont les erreurs courantes ?</h2><ul><li><strong>Se fier au délai annoncé :</strong> planifiez avec les dates réelles et servez-vous de l'écart pour ouvrir la discussion.</li><li><strong>Mélanger les cas :</strong> séparez les articles en stock de ceux fabriqués à la commande, et le maritime de l'aérien.</li><li><strong>Ignorer les livraisons partielles :</strong> décidez si le décompte s'arrête à la première livraison ou à la dernière. La dernière est plus prudente.</li></ul>
+
+        <h2>Questions fréquentes</h2>
+        <details class="faq-item"><summary>Quelle est la différence entre délai fournisseur et délai de livraison ?</summary><p>Le délai de livraison désigne souvent le seul transport, de l'expédition à votre porte. Le délai fournisseur comprend aussi le traitement de la commande et la production. L'usage varie : demandez au fournisseur quelles dates couvre le chiffre annoncé.</p></details>
+        <details class="faq-item"><summary>Combien de commandes faut-il pour une moyenne fiable ?</summary><p>Cinq suffisent pour commencer, dix ou plus valent mieux. Prenez des commandes récentes du même article, du même fournisseur et du même mode de transport, et regardez la plus lente autant que la moyenne.</p></details>
+        <details class="faq-item"><summary>Faut-il exclure du calcul une commande exceptionnellement en retard ?</summary><p>Seulement si la cause était vraiment exceptionnelle et a peu de chances de se reproduire. Notez la raison et présentez le résultat avec et sans cette commande. Si les retards sont sans cesse qualifiés d'exceptions, ils font partie de la tendance.</p></details>
+        <details class="faq-item"><summary>Puis-je obliger un fournisseur à s'engager sur un délai ?</summary><p>Vous pouvez le demander dans le contrat ou la confirmation de commande, parfois avec une pénalité de retard. Ce qui est applicable dépend du pays et de la rédaction : prenez conseil localement. Un petit acheteur obtient souvent davantage en partageant ses prévisions et en payant à l'heure.</p></details>
+
+        <p style="margin-top:32px"><a href="/fr/blog/"><span aria-hidden="true">←</span> Retour au blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Command Center</p>
+        <h2>Repérez le retard avant que le rayon soit vide</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Command Center réunit vos KPI, vos alertes de seuil et vos approbations dans une seule vue, pour traiter une commande lente tant qu'il est encore temps.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/fr/products/command-center/">Découvrir Command Center</a>
+          <a class="btn btn-secondary" href="/fr/blog/">Retour au blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>L'épine dorsale opérationnelle des équipes modernes.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Produits</h5>
+          <a href="/fr/products/">Tous les produits</a>
+          <a href="/fr/products/hr-suite/">HR Suite</a>
+          <a href="/fr/products/command-center/">Command Center</a>
+          <a href="/fr/products/collection/">Collection</a>
+          <a href="/fr/products/tms/">TMS</a>
+          <a href="/fr/products/assure/">Assure</a>
+          <a href="/fr/products/close/">Close</a>
+          <a href="/fr/products/consolidate/">Consolidate</a>
+          <a href="/fr/products/connect/">Connect</a>
+          <a href="/fr/custom-apps/">Applications sur mesure</a>
+        </div>
+        <div class="foot-col">
+          <h5>Grille</h5>
+          <a href="/fr/features/">Fonctionnalités</a>
+          <a href="/fr/integrations/">Intégrations</a>
+          <a href="/fr/how-it-works/">Comment ça marche</a>
+          <a href="/fr/pricing/">Tarifs</a>
+          <a href="/fr/regions/">Régions</a>
+          <a href="/fr/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Entreprise</h5>
+          <a href="/fr/about/">À propos</a>
+          <a href="/fr/faq/">FAQ</a>
+          <a href="/fr/contact/">Contact</a>
+          <a href="/fr/privacy/">Confidentialité</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Tous droits réservés.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>

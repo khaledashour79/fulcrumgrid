@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>¿Qué es el plazo de entrega del proveedor y cómo reducirlo? — FulcrumGrid</title>
+  <meta name="description" content="Qué es el plazo de entrega del proveedor, cuándo empieza y termina, cómo calcular su media y su variabilidad con pedidos anteriores y cómo acortarlo." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="¿Qué es el plazo de entrega del proveedor y cómo reducirlo?" />
+  <meta property="og:description" content="Qué es el plazo de entrega del proveedor, cuándo empieza y termina, cómo calcular su media y su variabilidad con pedidos anteriores y cómo acortarlo." />
+  <meta property="og:url" content="https://fulcrumgrid.com/es/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-25" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Command Center — operations at a glance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="¿Qué es el plazo de entrega del proveedor y cómo reducirlo?" />
+  <meta name="twitter:description" content="Qué es el plazo de entrega del proveedor, cuándo empieza y termina, cómo calcular su media y su variabilidad con pedidos anteriores y cómo acortarlo." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/es/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "¿Qué es el plazo de entrega del proveedor y cómo reducirlo?",
+    "description": "Qué es el plazo de entrega del proveedor, cuándo empieza y termina, cómo calcular su media y su variabilidad con pedidos anteriores y cómo acortarlo.",
+    "datePublished": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/es/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/"
+    },
+    "inLanguage": "es"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Inicio",
+        "item": "https://fulcrumgrid.com/es/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/es/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Plazo de entrega",
+        "item": "https://fulcrumgrid.com/es/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿En qué se diferencian el plazo de entrega y el tiempo de transporte?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El tiempo de transporte va solo de la expedición a tu puerta. El plazo de entrega del proveedor incluye también la gestión del pedido y la producción. El uso varía, así que pregunta al proveedor qué fechas cubre la cifra que te da."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cuántos pedidos necesito para una media fiable?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Cinco sirven para empezar y diez o más es mejor. Usa pedidos recientes del mismo artículo, proveedor y medio de transporte, y fíjate en el más lento además de en la media."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Debo excluir del cálculo un pedido con un retraso fuera de lo normal?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Solo si la causa fue realmente excepcional y es difícil que se repita. Anota el motivo y muestra el resultado con y sin ese pedido. Si los retrasos siempre se consideran excepciones, forman parte del patrón."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Puedo exigir a un proveedor que se comprometa con un plazo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Puedes pedirlo en el contrato o en la confirmación del pedido, a veces con una penalización por retraso. Lo que se puede exigir depende del país y de la redacción, así que busca asesoramiento local. Un comprador pequeño suele lograr más con previsiones y pagos puntuales."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/es/" aria-label="Inicio de FulcrumGrid">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/es/products/">Productos</a>
+        <a href="/es/features/">Cuadrícula</a>
+        <a href="/es/pricing/">Precios</a>
+        <a href="/es/regions/">Regiones</a>
+        <a href="/es/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/es/contact/">Contacto</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Idioma">ES ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" class="active" hreflang="es" lang="es">Español</a>
+            <a href="/it/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/es/contact/">Solicitar una demo</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/es/">Inicio</a> / <a href="/es/blog/">Blog</a> / Plazo de entrega</p>
+        <span class="tag tag-accent">Operaciones</span>
+        <h1>¿Qué es el plazo de entrega del proveedor y cómo reducirlo?</h1>
+        <p class="hero-intro">Qué es el plazo de entrega del proveedor, cuándo empieza y termina, cómo calcular su media y su variabilidad con pedidos anteriores y cómo acortarlo.</p>
+        <p class="mono"><time datetime="2026-12-25">25 de diciembre de 2026</time> · 6 min de lectura</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>El plazo de entrega del proveedor es el número de días entre el envío de un pedido de compra y la recepción de la mercancía. Para reducirlo, registra las fechas reales, averigua en qué se van los días y empieza por los retrasos que controlas: aprobaciones, previsiones tardías y recepción lenta. Después trabaja el resto con el proveedor.</p><h2>¿Cuándo empieza y cuándo termina el plazo?</h2><p>Hay dos medidas útiles, siempre que no las mezcles:</p><ul><li><strong>Plazo de entrega del proveedor:</strong> desde el día en que envías el pedido hasta el día en que la mercancía llega a tu puerta.</li><li><strong>Plazo total de aprovisionamiento:</strong> desde el día en que alguien detecta la necesidad hasta el día en que la mercancía está revisada y lista para usar.</li></ul><p>La primera es justa para valorar a un proveedor. La segunda es la que tu stock tiene que cubrir. Deja por escrito cuál usas y si cuentas días naturales o laborables. Pregunta también cuándo empieza a contar el proveedor: algunos lo hacen desde la confirmación del pedido o desde el cobro del anticipo, no desde tu correo.</p><h2>¿De qué se compone el plazo?</h2><ul><li><strong>Tu demora interna:</strong> detectar la necesidad, redactar la solicitud, conseguir la aprobación y enviar el pedido.</li><li><strong>Gestión del proveedor:</strong> confirmar el pedido, revisar el crédito y planificar el trabajo.</li><li><strong>Producción o preparación:</strong> fabricar la mercancía o sacarla del almacén.</li><li><strong>Transporte:</strong> recogida, traslado y, en las importaciones, aduana.</li><li><strong>Recepción e inspección:</strong> descargar, contar, revisar la calidad y dejar la mercancía disponible.</li></ul><h2>¿Cómo se calcula con pedidos anteriores?</h2><p>Toma al menos los cinco últimos pedidos del mismo artículo al mismo proveedor. En este ejemplo, el proveedor promete 14 días naturales y todas las fechas son de 2026:</p><ul><li><strong>Pedido 1:</strong> enviado el 1 de junio, entregado el 15 de junio. Proveedor: 14 días. Interno: 3 antes, 1 después. Total: 18.</li><li><strong>Pedido 2:</strong> enviado el 6 de julio, entregado el 22 de julio. Proveedor: 16 días. Interno: 5 antes, 2 después. Total: 23.</li><li><strong>Pedido 3:</strong> enviado el 4 de agosto, entregado el 24 de agosto. Proveedor: 20 días. Interno: 2 antes, 3 después. Total: 25.</li><li><strong>Pedido 4:</strong> enviado el 7 de septiembre, entregado el 23 de septiembre. Proveedor: 16 días. Interno: 6 antes, 1 después. Total: 23.</li><li><strong>Pedido 5:</strong> enviado el 5 de octubre, entregado el 29 de octubre. Proveedor: 24 días. Interno: 4 antes, 3 después. Total: 31.</li></ul><h3>¿Cuál es la media?</h3><p>Plazo del proveedor: 14 + 16 + 20 + 16 + 24 = 90 días, y 90 ÷ 5 = <strong>18 días</strong>. Son 4 días más de lo prometido, y solo uno de cada cinco pedidos cumplió. Plazo total: 120 ÷ 5 = <strong>24 días</strong>, porque tu empresa añade de media 4 días antes del pedido y 2 después de la entrega.</p><h3>¿Cuánto varía?</h3><p>La medida más sencilla es el rango: 24 − 14 = <strong>10 días</strong>. Para una medida más estable, usa la desviación estándar. Las diferencias respecto a la media son −4, −2, 2, −2 y 6. La suma de sus cuadrados es 64. Divide entre 4 (el número de pedidos menos uno) y obtienes 16, cuya raíz cuadrada es <strong>4 días</strong>. Una hoja de cálculo lo hace con una fórmula: elige la versión para muestras.</p><p>Cinco pedidos dan una orientación, no una certeza.</p><h2>¿Por qué la variabilidad perjudica más que la duración?</h2><p>Un plazo largo pero estable se resuelve pidiendo antes. Uno irregular te obliga a tener siempre stock para el caso malo.</p><p>Supón que consumes 10 unidades al día y mira solo la parte del proveedor. Una entrega media requiere 18 × 10 = 180 unidades. Para cubrir una entrega de 24 días necesitas 240, así que 60 unidades son puro colchón. Un proveedor que siempre tarda exactamente 24 días exige las mismas 240 unidades, aunque su media sea 6 días más larga. La duración también importa, porque inmoviliza dinero y te obliga a prever con más antelación, pero una fecha fiable suele valer más que una promesa rápida. Nuestra guía sobre el punto de reorden explica cómo convertir esto en una señal para pedir.</p><h2>¿Cómo puedes reducirlo?</h2><ul><li><strong>Agiliza las aprobaciones:</strong> preaprueba los artículos habituales hasta un importe fijo. Contrapartida: menos control por pedido, así que revisa el gasto cada mes.</li><li><strong>Comparte previsiones:</strong> da al proveedor una visión móvil de los próximos tres meses. Contrapartida: hay que acordar por escrito qué parte es un compromiso y cuál una estimación.</li><li><strong>Usa pedidos abiertos:</strong> acuerda una cantidad anual y un precio, y solicita entregas parciales según necesites. Contrapartida: puedes quedar atado a un volumen que ya no te hace falta.</li><li><strong>Pide menos cantidad y más a menudo:</strong> los lotes pequeños pueden ser más fáciles de planificar y más rápidos de revisar. Contrapartida: más portes y gestión, y quizá pierdas descuentos por volumen.</li><li><strong>Suma un proveedor local o alternativo:</strong> transporte más corto y un plan B. Contrapartida: a menudo un precio unitario mayor, y hay que volver a validar la calidad.</li><li><strong>Recibe más rápido:</strong> reserva la franja, ten el pedido a mano e inspecciona por muestreo a los proveedores de confianza. Contrapartida: algunos defectos aparecerán más tarde.</li></ul><p>En el ejemplo, bajar la demora interna de 4 días a 1 y la recepción de 2 a 1 reduce el total de 24 a 20 días, sin pedirle nada al proveedor.</p><h2>¿Qué conviene seguir cada mes?</h2><ul><li><strong>El plazo real medio</strong> frente al prometido, por cada proveedor clave.</li><li><strong>El rango o la desviación estándar</strong> de los pedidos recientes.</li><li><strong>Los días internos</strong> antes de enviar el pedido y después de la entrega.</li><li><strong>Los pedidos abiertos</strong> que han superado la fecha confirmada, con un responsable para cada uno.</li></ul><p>Si haces pocos pedidos al mes, usa los últimos cinco a diez en lugar de solo ese mes. FulcrumGrid Command Center puede recoger estas cifras como KPI importados por CSV, con alertas al superar un umbral y un flujo de aprobaciones que registra quién dio el visto bueno. Las cifras solo son tan buenas como las fechas que registres.</p><h2>¿Cuáles son los errores habituales?</h2><ul><li><strong>Fiarte del plazo prometido:</strong> planifica con fechas reales y usa la diferencia para abrir la conversación.</li><li><strong>Mezclar casos:</strong> separa los artículos en stock de los fabricados bajo pedido, y el transporte marítimo del aéreo.</li><li><strong>Ignorar las entregas parciales:</strong> decide si el plazo termina con la primera entrega o con la última. La última es más segura.</li></ul>
+
+        <h2>Preguntas frecuentes</h2>
+        <details class="faq-item"><summary>¿En qué se diferencian el plazo de entrega y el tiempo de transporte?</summary><p>El tiempo de transporte va solo de la expedición a tu puerta. El plazo de entrega del proveedor incluye también la gestión del pedido y la producción. El uso varía, así que pregunta al proveedor qué fechas cubre la cifra que te da.</p></details>
+        <details class="faq-item"><summary>¿Cuántos pedidos necesito para una media fiable?</summary><p>Cinco sirven para empezar y diez o más es mejor. Usa pedidos recientes del mismo artículo, proveedor y medio de transporte, y fíjate en el más lento además de en la media.</p></details>
+        <details class="faq-item"><summary>¿Debo excluir del cálculo un pedido con un retraso fuera de lo normal?</summary><p>Solo si la causa fue realmente excepcional y es difícil que se repita. Anota el motivo y muestra el resultado con y sin ese pedido. Si los retrasos siempre se consideran excepciones, forman parte del patrón.</p></details>
+        <details class="faq-item"><summary>¿Puedo exigir a un proveedor que se comprometa con un plazo?</summary><p>Puedes pedirlo en el contrato o en la confirmación del pedido, a veces con una penalización por retraso. Lo que se puede exigir depende del país y de la redacción, así que busca asesoramiento local. Un comprador pequeño suele lograr más con previsiones y pagos puntuales.</p></details>
+
+        <p style="margin-top:32px"><a href="/es/blog/"><span aria-hidden="true">←</span> Volver al blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Command Center</p>
+        <h2>Detecta el retraso antes de que se vacíe el estante</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Command Center reúne tus KPI, alertas por umbral y aprobaciones en una sola vista, para que atiendas un pedido lento cuando aún puedes actuar.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/es/products/command-center/">Explorar Command Center</a>
+          <a class="btn btn-secondary" href="/es/blog/">Volver al blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>La columna vertebral operativa de los equipos modernos.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Productos</h5>
+          <a href="/es/products/">Todos los productos</a>
+          <a href="/es/products/hr-suite/">HR Suite</a>
+          <a href="/es/products/command-center/">Command Center</a>
+          <a href="/es/products/collection/">Collection</a>
+          <a href="/es/products/tms/">TMS</a>
+          <a href="/es/products/assure/">Assure</a>
+          <a href="/es/products/close/">Close</a>
+          <a href="/es/products/consolidate/">Consolidate</a>
+          <a href="/es/products/connect/">Connect</a>
+          <a href="/es/custom-apps/">Apps a medida</a>
+        </div>
+        <div class="foot-col">
+          <h5>Cuadrícula</h5>
+          <a href="/es/features/">Funciones</a>
+          <a href="/es/integrations/">Integraciones</a>
+          <a href="/es/how-it-works/">Cómo funciona</a>
+          <a href="/es/pricing/">Precios</a>
+          <a href="/es/regions/">Regiones</a>
+          <a href="/es/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Empresa</h5>
+          <a href="/es/about/">Acerca de</a>
+          <a href="/es/faq/">FAQ</a>
+          <a href="/es/contact/">Contacto</a>
+          <a href="/es/privacy/">Privacidad</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Todos los derechos reservados.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>

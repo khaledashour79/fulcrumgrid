@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>Wat is de levertijd van een leverancier en hoe verkort je die? — FulcrumGrid</title>
+  <meta name="description" content="Wat de levertijd van een leverancier is, wanneer die begint en eindigt, hoe je gemiddelde en spreiding uit oude bestellingen berekent en hoe je die verkort." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Wat is de levertijd van een leverancier en hoe verkort je die?" />
+  <meta property="og:description" content="Wat de levertijd van een leverancier is, wanneer die begint en eindigt, hoe je gemiddelde en spreiding uit oude bestellingen berekent en hoe je die verkort." />
+  <meta property="og:url" content="https://fulcrumgrid.com/nl/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="nl_NL" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="article:published_time" content="2026-12-25" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Command Center — operations at a glance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Wat is de levertijd van een leverancier en hoe verkort je die?" />
+  <meta name="twitter:description" content="Wat de levertijd van een leverancier is, wanneer die begint en eindigt, hoe je gemiddelde en spreiding uit oude bestellingen berekent en hoe je die verkort." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/nl/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Wat is de levertijd van een leverancier en hoe verkort je die?",
+    "description": "Wat de levertijd van een leverancier is, wanneer die begint en eindigt, hoe je gemiddelde en spreiding uit oude bestellingen berekent en hoe je die verkort.",
+    "datePublished": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/nl/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/"
+    },
+    "inLanguage": "nl"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://fulcrumgrid.com/nl/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/nl/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Levertijd leverancier",
+        "item": "https://fulcrumgrid.com/nl/blog/what-is-supplier-lead-time-and-how-do-you-reduce-it/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Wat is het verschil tussen levertijd en transporttijd?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Transporttijd loopt alleen van verzending tot aan je deur. De levertijd van de leverancier omvat ook orderverwerking en productie. Het gebruik verschilt, dus vraag de leverancier welke periode de opgegeven levertijd dekt."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Hoeveel orders heb ik nodig voor een betrouwbaar gemiddelde?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Vijf is een werkbaar begin, tien of meer is beter. Gebruik recente orders voor hetzelfde artikel, dezelfde leverancier en dezelfde transportwijze, en kijk naast het gemiddelde ook naar de traagste order."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Moet ik een uitzonderlijk late order uit de berekening halen?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Alleen als de oorzaak echt uitzonderlijk was en niet snel terugkomt. Noteer de reden en laat het resultaat met en zonder die order zien. Worden late orders steeds uitzonderingen genoemd, dan horen ze bij het patroon."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kan ik een leverancier aan een levertijd binden?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Je kunt erom vragen in het contract of de orderbevestiging, soms met een boete bij te late levering. Wat afdwingbaar is, hangt af van het land en de formulering, dus win lokaal advies in. Een kleine afnemer bereikt vaak meer met prognoses en stipte betaling."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/nl/" aria-label="FulcrumGrid home">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/nl/products/">Producten</a>
+        <a href="/nl/features/">Grid</a>
+        <a href="/nl/pricing/">Prijzen</a>
+        <a href="/nl/regions/">Regio's</a>
+        <a href="/nl/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/nl/contact/">Contact</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Taal">NL ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" hreflang="es" lang="es">Español</a>
+            <a href="/it/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" class="active" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/nl/contact/">Vraag een demo aan</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/nl/">Home</a> / <a href="/nl/blog/">Blog</a> / Levertijd leverancier</p>
+        <span class="tag tag-accent">Operaties</span>
+        <h1>Wat is de levertijd van een leverancier en hoe verkort je die?</h1>
+        <p class="hero-intro">Wat de levertijd van een leverancier is, wanneer die begint en eindigt, hoe je gemiddelde en spreiding uit oude bestellingen berekent en hoe je die verkort.</p>
+        <p class="mono"><time datetime="2026-12-25">25 december 2026</time> · 6 min lezen</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>De levertijd van een leverancier is het aantal dagen tussen het versturen van een inkooporder en de ontvangst van de goederen. Wil je die verkorten, leg dan de werkelijke datums vast, zoek uit waar de dagen blijven en begin met de vertraging die je zelf in de hand hebt: goedkeuringen, late prognoses en trage goederenontvangst. Pak de rest daarna samen met de leverancier aan.</p><h2>Wanneer begint en eindigt de telling?</h2><p>Twee maten zijn nuttig, zolang je ze nooit door elkaar haalt:</p><ul><li><strong>Levertijd van de leverancier:</strong> van de dag waarop je de order verstuurt tot de dag waarop de goederen bij je aankomen.</li><li><strong>Totale doorlooptijd:</strong> van de dag waarop iemand de behoefte opmerkt tot de dag waarop de goederen gecontroleerd en klaar voor gebruik zijn.</li></ul><p>De eerste is eerlijk om een leverancier te beoordelen. De tweede is de periode die je voorraad moet overbruggen. Leg vast welke je gebruikt en of je kalenderdagen of werkdagen telt. Vraag ook wanneer de leverancier zelf begint te tellen: sommige rekenen vanaf de orderbevestiging of de ontvangst van een aanbetaling, niet vanaf jouw e-mail.</p><h2>Waaruit bestaat de levertijd?</h2><ul><li><strong>Interne vertraging:</strong> de behoefte opmerken, de aanvraag schrijven, goedkeuring krijgen en de order versturen.</li><li><strong>Verwerking bij de leverancier:</strong> de order bevestigen, de kredietwaardigheid controleren en het werk inplannen.</li><li><strong>Productie of orderpicking:</strong> de goederen maken of uit voorraad halen.</li><li><strong>Transport:</strong> ophalen, vervoeren en bij import de douane.</li><li><strong>Ontvangst en controle:</strong> lossen, tellen, de kwaliteit controleren en de goederen beschikbaar maken.</li></ul><h2>Hoe bereken je die uit eerdere orders?</h2><p>Neem minstens de laatste vijf inkooporders voor hetzelfde artikel bij dezelfde leverancier. In dit voorbeeld geeft de leverancier 14 kalenderdagen op en vallen alle datums in 2026:</p><ul><li><strong>Order 1:</strong> verstuurd op 1 juni, geleverd op 15 juni. Leverancier: 14 dagen. Intern: 3 ervoor, 1 erna. Totaal: 18.</li><li><strong>Order 2:</strong> verstuurd op 6 juli, geleverd op 22 juli. Leverancier: 16 dagen. Intern: 5 ervoor, 2 erna. Totaal: 23.</li><li><strong>Order 3:</strong> verstuurd op 4 augustus, geleverd op 24 augustus. Leverancier: 20 dagen. Intern: 2 ervoor, 3 erna. Totaal: 25.</li><li><strong>Order 4:</strong> verstuurd op 7 september, geleverd op 23 september. Leverancier: 16 dagen. Intern: 6 ervoor, 1 erna. Totaal: 23.</li><li><strong>Order 5:</strong> verstuurd op 5 oktober, geleverd op 29 oktober. Leverancier: 24 dagen. Intern: 4 ervoor, 3 erna. Totaal: 31.</li></ul><h3>Wat is het gemiddelde?</h3><p>Levertijd van de leverancier: 14 + 16 + 20 + 16 + 24 = 90 dagen, en 90 ÷ 5 = <strong>18 dagen</strong>. Dat is 4 dagen meer dan opgegeven, en maar één op de vijf orders haalde de opgegeven termijn. Totale doorlooptijd: 120 ÷ 5 = <strong>24 dagen</strong>, omdat je eigen bedrijf gemiddeld 4 dagen vóór de order en 2 na de levering toevoegt.</p><h3>Hoe groot is de spreiding?</h3><p>De eenvoudigste maat is het verschil tussen de langste en de kortste: 24 − 14 = <strong>10 dagen</strong>. Een stabielere maat is de standaardafwijking. De afwijkingen van het gemiddelde zijn −4, −2, 2, −2 en 6. De som van hun kwadraten is 64. Deel dat door 4 (het aantal orders min één) en je krijgt 16, met als vierkantswortel <strong>4 dagen</strong>. Een spreadsheet doet dit met één formule: kies de versie voor een steekproef.</p><p>Vijf orders geven een indicatie, geen zekerheid.</p><h2>Waarom doet spreiding meer pijn dan lengte?</h2><p>Een lange maar stabiele levertijd vang je op door eerder te bestellen. Een wisselende levertijd dwingt je om altijd voorraad aan te houden voor het slechte geval.</p><p>Stel dat je 10 stuks per dag verbruikt en kijk alleen naar het deel van de leverancier. Een gemiddelde levering vraagt 18 × 10 = 180 stuks. Om een levering van 24 dagen op te vangen heb je er 240 nodig, dus 60 stuks zijn pure buffer. Een leverancier die er altijd precies 24 dagen over doet, vraagt dezelfde 240 stuks, terwijl zijn gemiddelde 6 dagen langer is. De lengte telt ook mee, want die legt geld vast en dwingt je verder vooruit te plannen, maar een betrouwbare datum is vaak meer waard dan een snelle belofte. Onze gids over het bestelpunt laat zien hoe je hier een bestelsignaal van maakt.</p><h2>Hoe kun je de levertijd verkorten?</h2><ul><li><strong>Versnel goedkeuringen:</strong> keur vaste artikelen vooraf goed tot een bepaald bedrag. Keerzijde: minder controle per order, dus bekijk de uitgaven maandelijks.</li><li><strong>Deel een prognose:</strong> geef de leverancier een voortschrijdend beeld van de komende drie maanden. Keerzijde: je moet schriftelijk afspreken wat een verplichting is en wat alleen een schatting.</li><li><strong>Werk met raamorders:</strong> spreek een jaarhoeveelheid en prijs af en roep leveringen af wanneer je ze nodig hebt. Keerzijde: je zit mogelijk vast aan een volume dat je niet meer nodig hebt.</li><li><strong>Bestel kleiner en vaker:</strong> kleine partijen zijn soms makkelijker in te plannen en sneller te controleren. Keerzijde: meer vracht en administratie, en misschien geen volumekorting meer.</li><li><strong>Zoek een lokale of tweede leverancier:</strong> korter transport en een alternatief achter de hand. Keerzijde: vaak een hogere stukprijs, en de kwaliteit moet opnieuw worden goedgekeurd.</li><li><strong>Ontvang sneller:</strong> reserveer een tijdvak, houd de order klaar en controleer bij bewezen leveranciers een steekproef. Keerzijde: sommige gebreken komen pas later aan het licht.</li></ul><p>Breng je in het voorbeeld de interne vertraging terug van 4 dagen naar 1 en de ontvangst van 2 naar 1, dan daalt het totaal van 24 naar 20 dagen, zonder dat je de leverancier iets vraagt.</p><h2>Wat houd je elke maand bij?</h2><ul><li><strong>De gemiddelde werkelijke levertijd</strong> tegenover de opgegeven levertijd, per belangrijke leverancier.</li><li><strong>Het verschil tussen langste en kortste of de standaardafwijking</strong> over recente orders.</li><li><strong>De interne dagen</strong> voordat de order wordt verstuurd en na de levering.</li><li><strong>Openstaande orders</strong> die over de bevestigde datum heen zijn, elk met een verantwoordelijke.</li></ul><p>Heb je weinig orders per maand, gebruik dan de laatste vijf tot tien in plaats van alleen die maand. FulcrumGrid Command Center kan deze cijfers bijhouden als KPI's die je via CSV importeert, met meldingen bij het overschrijden van een drempel en een goedkeuringsworkflow die vastlegt wie akkoord gaf. De cijfers zijn alleen zo goed als de datums die je vastlegt.</p><h2>Wat zijn veelgemaakte fouten?</h2><ul><li><strong>Vertrouwen op de opgegeven levertijd:</strong> plan met werkelijke datums en gebruik het verschil om het gesprek te openen.</li><li><strong>Situaties door elkaar halen:</strong> scheid voorraadartikelen van maatwerk op bestelling, en zeevracht van luchtvracht.</li><li><strong>Deelleveringen negeren:</strong> bepaal of de telling stopt bij de eerste of de laatste levering. De laatste is veiliger.</li></ul>
+
+        <h2>Veelgestelde vragen</h2>
+        <details class="faq-item"><summary>Wat is het verschil tussen levertijd en transporttijd?</summary><p>Transporttijd loopt alleen van verzending tot aan je deur. De levertijd van de leverancier omvat ook orderverwerking en productie. Het gebruik verschilt, dus vraag de leverancier welke periode de opgegeven levertijd dekt.</p></details>
+        <details class="faq-item"><summary>Hoeveel orders heb ik nodig voor een betrouwbaar gemiddelde?</summary><p>Vijf is een werkbaar begin, tien of meer is beter. Gebruik recente orders voor hetzelfde artikel, dezelfde leverancier en dezelfde transportwijze, en kijk naast het gemiddelde ook naar de traagste order.</p></details>
+        <details class="faq-item"><summary>Moet ik een uitzonderlijk late order uit de berekening halen?</summary><p>Alleen als de oorzaak echt uitzonderlijk was en niet snel terugkomt. Noteer de reden en laat het resultaat met en zonder die order zien. Worden late orders steeds uitzonderingen genoemd, dan horen ze bij het patroon.</p></details>
+        <details class="faq-item"><summary>Kan ik een leverancier aan een levertijd binden?</summary><p>Je kunt erom vragen in het contract of de orderbevestiging, soms met een boete bij te late levering. Wat afdwingbaar is, hangt af van het land en de formulering, dus win lokaal advies in. Een kleine afnemer bereikt vaak meer met prognoses en stipte betaling.</p></details>
+
+        <p style="margin-top:32px"><a href="/nl/blog/"><span aria-hidden="true">←</span> Terug naar de blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Command Center</p>
+        <h2>Zie vertraging voordat het schap leeg is</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Command Center brengt je KPI's, drempelmeldingen en goedkeuringen samen in één overzicht, zodat een trage order opvalt terwijl je nog kunt ingrijpen.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/nl/products/command-center/">Ontdek Command Center</a>
+          <a class="btn btn-secondary" href="/nl/blog/">Terug naar de blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>De operationele ruggengraat voor moderne teams.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Producten</h5>
+          <a href="/nl/products/">Alle producten</a>
+          <a href="/nl/products/hr-suite/">HR Suite</a>
+          <a href="/nl/products/command-center/">Command Center</a>
+          <a href="/nl/products/collection/">Collection</a>
+          <a href="/nl/products/tms/">TMS</a>
+          <a href="/nl/products/assure/">Assure</a>
+          <a href="/nl/products/close/">Close</a>
+          <a href="/nl/products/consolidate/">Consolidate</a>
+          <a href="/nl/products/connect/">Connect</a>
+          <a href="/nl/custom-apps/">Apps op maat</a>
+        </div>
+        <div class="foot-col">
+          <h5>Grid</h5>
+          <a href="/nl/features/">Functies</a>
+          <a href="/nl/integrations/">Integraties</a>
+          <a href="/nl/how-it-works/">Hoe het werkt</a>
+          <a href="/nl/pricing/">Prijzen</a>
+          <a href="/nl/regions/">Regio's</a>
+          <a href="/nl/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Bedrijf</h5>
+          <a href="/nl/about/">Over ons</a>
+          <a href="/nl/faq/">FAQ</a>
+          <a href="/nl/contact/">Contact</a>
+          <a href="/nl/privacy/">Privacy</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Alle rechten voorbehouden.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>
