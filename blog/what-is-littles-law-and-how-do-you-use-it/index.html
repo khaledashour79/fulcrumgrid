@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>What Is Little's Law, and How Do You Use It in Operations? — FulcrumGrid</title>
+  <meta name="description" content="What Little's Law means, how its three averages fit together, and how a small team can use it to estimate dates, limit open work and check its own data." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="What Is Little's Law, and How Do You Use It in Operations?" />
+  <meta property="og:description" content="What Little's Law means, how its three averages fit together, and how a small team can use it to estimate dates, limit open work and check its own data." />
+  <meta property="og:url" content="https://fulcrumgrid.com/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-26" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Command Center — operations at a glance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="What Is Little's Law, and How Do You Use It in Operations?" />
+  <meta name="twitter:description" content="What Little's Law means, how its three averages fit together, and how a small team can use it to estimate dates, limit open work and check its own data." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-littles-law-and-how-do-you-use-it/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "What Is Little's Law, and How Do You Use It in Operations?",
+    "description": "What Little's Law means, how its three averages fit together, and how a small team can use it to estimate dates, limit open work and check its own data.",
+    "datePublished": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/blog/what-is-littles-law-and-how-do-you-use-it/"
+    },
+    "inLanguage": "en"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://fulcrumgrid.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Little's Law",
+        "item": "https://fulcrumgrid.com/blog/what-is-littles-law-and-how-do-you-use-it/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Who is Little's Law named after?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "John Little, a professor at MIT, who published a proof of it in 1961. The idea comes from the study of queues, but it applies to any stable flow of items, such as tickets, orders or quotes."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is time in the system the same as cycle time or lead time?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on where you draw the boundary. Start the clock when the request arrives and you get something close to lead time. Start it when work begins and you get cycle time. Count the open items with the same boundary."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does work have to be handled in order of arrival?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not for the law itself: the averages fit together whatever the order. Order does matter when you use the queue to estimate a date for one item, because urgent work that jumps ahead pushes the others back."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it work for a team with only a few items?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, but the averages move a lot. If you finish only a handful of items a month, measure over a quarter instead, and treat the result as a rough guide rather than a precise figure."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/" aria-label="FulcrumGrid home">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/products/">Products</a>
+        <a href="/features/">Grid</a>
+        <a href="/pricing/">Pricing</a>
+        <a href="/regions/">Regions</a>
+        <a href="/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <div class="head-cta">
+        <details class="lang-dd">
+          <summary aria-label="Language">EN ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/blog/" class="active" hreflang="en" lang="en">English</a>
+            <a href="/ar/blog/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/blog/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/blog/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/blog/" hreflang="es" lang="es">Español</a>
+            <a href="/it/blog/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/blog/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/contact/">Request a demo</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/">Home</a> / <a href="/blog/">Blog</a> / Little's Law</p>
+        <span class="tag tag-accent">Operations</span>
+        <h1>What Is Little's Law, and How Do You Use It in Operations?</h1>
+        <p class="hero-intro">What Little's Law means, how its three averages fit together, and how a small team can use it to estimate dates, limit open work and check its own data.</p>
+        <p class="mono"><time datetime="2026-12-26">December 26, 2026</time> · 6 min read</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>Little's Law says that <strong>average work in progress = average throughput × average time in the system</strong>. If you know two of the three, you can work out the third. An operations team can use it to estimate dates, decide how much work to have open, and spot figures that cannot all be true.</p><h2>What do the three terms mean?</h2><ul><li><strong>Work in progress:</strong> how many items have entered but not yet left, on average. Items that are waiting count too.</li><li><strong>Throughput:</strong> how many items leave per day or per week, on average.</li><li><strong>Time in the system:</strong> how long an item takes from entering to leaving, on average, including all the waiting.</li></ul><p>The units must match. If throughput is per working day, time must be in working days. Mix a weekly throughput with a time in days and, in a week of 5 working days, the answer is wrong by a factor of 5.</p><h2>What does it look like in practice?</h2><p>A small team prepares customer quotes. An item enters when the request arrives and leaves when the quote is sent. Over the past month the team had 30 quotes open on average and sent 4 per working day. The formula can be arranged in three ways:</p><ul><li><strong>Time</strong> = work in progress ÷ throughput: 30 ÷ 4 = 7.5 working days.</li><li><strong>Work in progress</strong> = throughput × time: 4 × 7.5 = 30 quotes.</li><li><strong>Throughput</strong> = work in progress ÷ time: 30 ÷ 7.5 = 4 quotes per working day.</li></ul><p>So the average customer waits a week and a half, even if writing a quote takes only an hour or two. The rest is queueing.</p><h2>How do you use it?</h2><h3>To promise realistic dates</h3><p>A busy spell leaves 44 quotes open when a new request arrives. At 4 per working day, clearing them takes about 44 ÷ 4 = 11 working days, so promising the usual 7.5 would be optimistic. This estimate assumes that the pace holds and that quotes are handled in order of arrival. Treat it as a midpoint, not a guarantee: look at how far past quotes strayed from the average, and add a margin before you give the customer a date.</p><h3>To decide how much work to have open</h3><p>Suppose you want an average of 5 working days. At the same pace, you can have 4 × 5 = 20 quotes open, not 30. That is a target to test, not a promise. Our guide to WIP limits explains how to introduce one.</p><h3>To sanity-check your data</h3><p>A report shows 30 open quotes, 4 sent per working day and an average time of 3 working days. But 4 × 3 = 12, not 30, so the figures do not fit together. Perhaps old quotes were never closed, or the clock starts only when someone picks up the request. Find the reason before you act on any of the three numbers.</p><h2>When does the law hold?</h2><ul><li><strong>The period is stable:</strong> about as much work enters as leaves. If 5 requests arrive per day and 4 quotes go out, the backlog grows by 1 a day, and last month's average time is out of date.</li><li><strong>The boundary is the same:</strong> all three figures use the same start point, end point and type of work.</li><li><strong>Everything that enters leaves:</strong> cancelled requests must be closed and counted as leaving, not left open forever.</li><li><strong>You use averages:</strong> all three are averages over the same period, not one day's snapshot.</li></ul><h2>What does it not tell you?</h2><ul><li><strong>When one item will be done:</strong> an average of 7.5 days can hide quotes that take 2 days and others that take 20.</li><li><strong>Why work is slow:</strong> it shows that items wait, not where or for what reason.</li><li><strong>What happens if you change something:</strong> cutting open work shortens the time only if throughput holds up.</li></ul><p>The last point matters most. Suppose the team goes down to 20 open quotes, but people now sit idle waiting for customer answers and throughput falls to 2.5 per day. Then the average time is 20 ÷ 2.5 = 8 working days, slightly worse than before. Reduce in small steps and watch throughput as you go.</p><h2>How do you measure it in a month?</h2><ul><li><strong>Before you start:</strong> write down what counts as entering and leaving, and close items that are already dead.</li><li><strong>Every working day:</strong> count the open items at the same hour. If 20 daily counts add up to 600, the average is 600 ÷ 20 = 30.</li><li><strong>For every item:</strong> record the date it entered and the date it left.</li><li><strong>At the end:</strong> count what left. 80 quotes in 20 working days is 80 ÷ 20 = 4 per day.</li><li><strong>Then compare:</strong> the law gives 30 ÷ 4 = 7.5 days. Check it against the recorded average time of the quotes that left.</li></ul><p>Expect a close match, not a perfect one. If the number of open items was very different at the start and the end, measure for longer.</p><p>A spreadsheet is enough for this. If you want the figures next to your other KPIs, FulcrumGrid Command Center can import them from CSV and alert you when one crosses a threshold you set.</p><h2>What are the common mistakes?</h2><ul><li><strong>Using today's count as the average:</strong> one unusually busy Monday distorts everything.</li><li><strong>Mixing very different work:</strong> calculate simple quotes and large tenders separately.</li><li><strong>Leaving out the waiting:</strong> an item waiting for a customer is still open unless your boundary clearly excludes it.</li><li><strong>Judging individuals by it:</strong> the law describes a system, not a person's effort.</li></ul>
+
+        <h2>Frequently asked questions</h2>
+        <details class="faq-item"><summary>Who is Little's Law named after?</summary><p>John Little, a professor at MIT, who published a proof of it in 1961. The idea comes from the study of queues, but it applies to any stable flow of items, such as tickets, orders or quotes.</p></details>
+        <details class="faq-item"><summary>Is time in the system the same as cycle time or lead time?</summary><p>It depends on where you draw the boundary. Start the clock when the request arrives and you get something close to lead time. Start it when work begins and you get cycle time. Count the open items with the same boundary.</p></details>
+        <details class="faq-item"><summary>Does work have to be handled in order of arrival?</summary><p>Not for the law itself: the averages fit together whatever the order. Order does matter when you use the queue to estimate a date for one item, because urgent work that jumps ahead pushes the others back.</p></details>
+        <details class="faq-item"><summary>Does it work for a team with only a few items?</summary><p>Yes, but the averages move a lot. If you finish only a handful of items a month, measure over a quarter instead, and treat the result as a rough guide rather than a precise figure.</p></details>
+
+        <p style="margin-top:32px"><a href="/blog/"><span aria-hidden="true">←</span> Back to the blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Command Center</p>
+        <h2>See open work build up before dates slip</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Command Center brings your KPIs, threshold alerts and a kanban board into one place, so you can act on a growing queue early.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/products/command-center/">Explore Command Center</a>
+          <a class="btn btn-secondary" href="/blog/">Back to the blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>The operational backbone for modern teams.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Products</h5>
+          <a href="/products/">All products</a>
+          <a href="/products/hr-suite/">HR Suite</a>
+          <a href="/products/command-center/">Command Center</a>
+          <a href="/products/collection/">Collection</a>
+          <a href="/products/tms/">TMS</a>
+          <a href="/products/assure/">Assure</a>
+          <a href="/products/close/">Close</a>
+          <a href="/products/consolidate/">Consolidate</a>
+          <a href="/products/connect/">Connect</a>
+          <a href="/custom-apps/">Custom apps</a>
+        </div>
+        <div class="foot-col">
+          <h5>Grid</h5>
+          <a href="/features/">Features</a>
+          <a href="/integrations/">Integrations</a>
+          <a href="/how-it-works/">How it works</a>
+          <a href="/pricing/">Pricing</a>
+          <a href="/regions/">Regions</a>
+          <a href="/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Company</h5>
+          <a href="/about/">About</a>
+          <a href="/faq/">FAQ</a>
+          <a href="/contact/">Contact</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. All rights reserved.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>

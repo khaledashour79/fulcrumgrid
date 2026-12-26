@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>¿Qué es la ley de Little y cómo se usa en operaciones? — FulcrumGrid</title>
+  <meta name="description" content="Qué dice la ley de Little, cómo encajan sus tres promedios y cómo un equipo pequeño puede usarla para estimar fechas, limitar el trabajo y revisar datos." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="¿Qué es la ley de Little y cómo se usa en operaciones?" />
+  <meta property="og:description" content="Qué dice la ley de Little, cómo encajan sus tres promedios y cómo un equipo pequeño puede usarla para estimar fechas, limitar el trabajo y revisar datos." />
+  <meta property="og:url" content="https://fulcrumgrid.com/es/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-26" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Command Center — operations at a glance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="¿Qué es la ley de Little y cómo se usa en operaciones?" />
+  <meta name="twitter:description" content="Qué dice la ley de Little, cómo encajan sus tres promedios y cómo un equipo pequeño puede usarla para estimar fechas, limitar el trabajo y revisar datos." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/es/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-littles-law-and-how-do-you-use-it/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "¿Qué es la ley de Little y cómo se usa en operaciones?",
+    "description": "Qué dice la ley de Little, cómo encajan sus tres promedios y cómo un equipo pequeño puede usarla para estimar fechas, limitar el trabajo y revisar datos.",
+    "datePublished": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/es/blog/what-is-littles-law-and-how-do-you-use-it/"
+    },
+    "inLanguage": "es"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Inicio",
+        "item": "https://fulcrumgrid.com/es/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/es/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Ley de Little",
+        "item": "https://fulcrumgrid.com/es/blog/what-is-littles-law-and-how-do-you-use-it/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿De dónde viene el nombre de la ley de Little?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "De John Little, profesor del MIT, que publicó una demostración en 1961. La idea procede del estudio de las colas, pero se aplica a cualquier flujo estable de elementos, como tickets, pedidos o presupuestos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿El tiempo en el sistema es lo mismo que el tiempo de ciclo o el lead time?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Depende de dónde pongas el límite. Si el reloj empieza cuando llega la solicitud, obtienes algo parecido al lead time. Si empieza cuando arranca el trabajo, obtienes el tiempo de ciclo. Cuenta los elementos abiertos con el mismo límite."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Hay que atender el trabajo por orden de llegada?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Para la ley en sí, no: los promedios encajan sea cual sea el orden. El orden sí importa cuando usas la cola para estimar la fecha de un elemento concreto, porque lo urgente que se adelanta retrasa a los demás."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Sirve para un equipo con pocos elementos?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí, pero los promedios varían mucho. Si solo terminas unos pocos elementos al mes, mide mejor durante un trimestre y toma el resultado como una orientación aproximada, no como una cifra exacta."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/es/" aria-label="Inicio de FulcrumGrid">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/es/products/">Productos</a>
+        <a href="/es/features/">Cuadrícula</a>
+        <a href="/es/pricing/">Precios</a>
+        <a href="/es/regions/">Regiones</a>
+        <a href="/es/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/es/contact/">Contacto</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Idioma">ES ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" class="active" hreflang="es" lang="es">Español</a>
+            <a href="/it/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/es/contact/">Solicitar una demo</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/es/">Inicio</a> / <a href="/es/blog/">Blog</a> / Ley de Little</p>
+        <span class="tag tag-accent">Operaciones</span>
+        <h1>¿Qué es la ley de Little y cómo se usa en operaciones?</h1>
+        <p class="hero-intro">Qué dice la ley de Little, cómo encajan sus tres promedios y cómo un equipo pequeño puede usarla para estimar fechas, limitar el trabajo y revisar datos.</p>
+        <p class="mono"><time datetime="2026-12-26">26 de diciembre de 2026</time> · 6 min de lectura</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>La ley de Little dice que <strong>trabajo en curso medio = ritmo de salida medio × tiempo medio en el sistema</strong>. Si conoces dos de los tres valores, puedes calcular el tercero. Un equipo de operaciones puede usarla para estimar fechas, decidir cuánto trabajo tener abierto y detectar cifras que no pueden ser todas ciertas.</p><h2>¿Qué significan los tres términos?</h2><ul><li><strong>Trabajo en curso:</strong> cuántos elementos han entrado y aún no han salido, de media. Los que están esperando también cuentan.</li><li><strong>Ritmo de salida (throughput):</strong> cuántos elementos salen al día o a la semana, de media.</li><li><strong>Tiempo en el sistema:</strong> cuánto tarda un elemento desde que entra hasta que sale, de media, con todas las esperas incluidas.</li></ul><p>Las unidades deben coincidir. Si el ritmo de salida es por día laborable, el tiempo debe estar en días laborables. Si mezclas un ritmo semanal con un tiempo en días, en una semana de 5 días laborables el resultado se desvía por un factor de 5.</p><h2>¿Cómo se ve en la práctica?</h2><p>Un equipo pequeño prepara presupuestos para clientes. Un elemento entra cuando llega la solicitud y sale cuando se envía el presupuesto. Durante el último mes, el equipo tuvo de media 30 presupuestos abiertos y envió 4 por día laborable. La fórmula se puede escribir de tres maneras:</p><ul><li><strong>Tiempo</strong> = trabajo en curso ÷ ritmo de salida: 30 ÷ 4 = 7,5 días laborables.</li><li><strong>Trabajo en curso</strong> = ritmo de salida × tiempo: 4 × 7,5 = 30 presupuestos.</li><li><strong>Ritmo de salida</strong> = trabajo en curso ÷ tiempo: 30 ÷ 7,5 = 4 presupuestos por día laborable.</li></ul><p>Así que el cliente espera de media una semana y media, aunque redactar un presupuesto lleve solo una o dos horas. El resto es cola.</p><h2>¿Cómo se usa?</h2><h3>Para prometer fechas realistas</h3><p>Tras una racha de mucho trabajo hay 44 presupuestos abiertos cuando llega una nueva solicitud. A 4 por día laborable, sacarlos adelante lleva unos 44 ÷ 4 = 11 días laborables, así que prometer los 7,5 habituales sería optimista. Esta estimación supone que el ritmo se mantiene y que los presupuestos se atienden por orden de llegada. Tómala como un punto medio, no como una garantía: mira cuánto se desviaron de la media los presupuestos anteriores y añade un margen antes de dar una fecha al cliente.</p><h3>Para decidir cuánto trabajo tener abierto</h3><p>Supón que quieres una media de 5 días laborables. Al mismo ritmo, puedes tener 4 × 5 = 20 presupuestos abiertos, no 30. Es un objetivo que conviene probar, no una promesa. Nuestra guía sobre los límites de WIP explica cómo implantar uno.</p><h3>Para comprobar si tus datos cuadran</h3><p>Un informe muestra 30 presupuestos abiertos, 4 enviados por día laborable y un tiempo medio de 3 días laborables. Pero 4 × 3 = 12, no 30, así que las cifras no cuadran. Quizá haya presupuestos antiguos que nunca se cerraron, o el reloj solo empieza cuando alguien se hace cargo de la solicitud. Averigua el motivo antes de actuar a partir de cualquiera de las tres cifras.</p><h2>¿Cuándo se cumple la ley?</h2><ul><li><strong>El periodo es estable:</strong> entra más o menos tanto trabajo como sale. Si llegan 5 solicitudes al día y salen 4 presupuestos, el atraso crece en 1 al día y el tiempo medio del mes pasado ya no sirve.</li><li><strong>El límite es el mismo:</strong> las tres cifras usan el mismo punto de inicio, el mismo punto final y el mismo tipo de trabajo.</li><li><strong>Todo lo que entra sale:</strong> las solicitudes canceladas deben cerrarse y contarse como salidas, no quedarse abiertas para siempre.</li><li><strong>Usas promedios:</strong> los tres corresponden al mismo periodo, no a la foto de un solo día.</li></ul><h2>¿Qué no te dice?</h2><ul><li><strong>Cuándo estará listo un elemento concreto:</strong> una media de 7,5 días puede ocultar presupuestos que tardan 2 días y otros que tardan 20.</li><li><strong>Por qué el trabajo va lento:</strong> muestra que los elementos esperan, no dónde ni por qué motivo.</li><li><strong>Qué pasará si cambias algo:</strong> reducir el trabajo abierto solo acorta el tiempo si el ritmo de salida se mantiene.</li></ul><p>El último punto es el más importante. Supón que el equipo baja a 20 presupuestos abiertos, pero ahora hay personas paradas a la espera de respuestas de los clientes y el ritmo de salida cae a 2,5 al día. Entonces el tiempo medio es 20 ÷ 2,5 = 8 días laborables, algo peor que antes. Reduce poco a poco y vigila el ritmo de salida mientras lo haces.</p><h2>¿Cómo se mide en un mes?</h2><ul><li><strong>Antes de empezar:</strong> escribe qué cuenta como entrada y como salida, y cierra los elementos que ya no siguen adelante.</li><li><strong>Cada día laborable:</strong> cuenta, siempre a la misma hora, los elementos abiertos. Si 20 recuentos diarios suman 600, la media es 600 ÷ 20 = 30.</li><li><strong>En cada elemento:</strong> anota la fecha en que entró y la fecha en que salió.</li><li><strong>Al final:</strong> cuenta lo que ha salido. 80 presupuestos en 20 días laborables son 80 ÷ 20 = 4 al día.</li><li><strong>Después compara:</strong> la ley da 30 ÷ 4 = 7,5 días. Contrástalo con el tiempo medio registrado de los presupuestos que salieron.</li></ul><p>Espera un resultado parecido, no idéntico. Si el número de elementos abiertos era muy distinto al principio y al final, mide durante más tiempo.</p><p>Para esto basta una hoja de cálculo. Si quieres ver las cifras junto a tus otros KPI, FulcrumGrid Command Center puede importarlas desde CSV y avisarte cuando una cruce el umbral que hayas fijado.</p><h2>¿Cuáles son los errores habituales?</h2><ul><li><strong>Usar el recuento de hoy como media:</strong> un solo lunes con más trabajo de lo normal lo distorsiona todo.</li><li><strong>Mezclar trabajos muy distintos:</strong> calcula por separado los presupuestos sencillos y las grandes licitaciones.</li><li><strong>Dejar fuera las esperas:</strong> un elemento que espera al cliente sigue abierto, salvo que tu límite lo excluya con claridad.</li><li><strong>Juzgar a personas con ella:</strong> la ley describe un sistema, no el esfuerzo de alguien.</li></ul>
+
+        <h2>Preguntas frecuentes</h2>
+        <details class="faq-item"><summary>¿De dónde viene el nombre de la ley de Little?</summary><p>De John Little, profesor del MIT, que publicó una demostración en 1961. La idea procede del estudio de las colas, pero se aplica a cualquier flujo estable de elementos, como tickets, pedidos o presupuestos.</p></details>
+        <details class="faq-item"><summary>¿El tiempo en el sistema es lo mismo que el tiempo de ciclo o el lead time?</summary><p>Depende de dónde pongas el límite. Si el reloj empieza cuando llega la solicitud, obtienes algo parecido al lead time. Si empieza cuando arranca el trabajo, obtienes el tiempo de ciclo. Cuenta los elementos abiertos con el mismo límite.</p></details>
+        <details class="faq-item"><summary>¿Hay que atender el trabajo por orden de llegada?</summary><p>Para la ley en sí, no: los promedios encajan sea cual sea el orden. El orden sí importa cuando usas la cola para estimar la fecha de un elemento concreto, porque lo urgente que se adelanta retrasa a los demás.</p></details>
+        <details class="faq-item"><summary>¿Sirve para un equipo con pocos elementos?</summary><p>Sí, pero los promedios varían mucho. Si solo terminas unos pocos elementos al mes, mide mejor durante un trimestre y toma el resultado como una orientación aproximada, no como una cifra exacta.</p></details>
+
+        <p style="margin-top:32px"><a href="/es/blog/"><span aria-hidden="true">←</span> Volver al blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Command Center</p>
+        <h2>Ve cómo se acumula el trabajo antes de que fallen las fechas</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Command Center reúne tus KPI, alertas por umbral y un tablero kanban en un solo lugar, para que actúes pronto cuando crece la cola.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/es/products/command-center/">Explorar Command Center</a>
+          <a class="btn btn-secondary" href="/es/blog/">Volver al blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>La columna vertebral operativa de los equipos modernos.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Productos</h5>
+          <a href="/es/products/">Todos los productos</a>
+          <a href="/es/products/hr-suite/">HR Suite</a>
+          <a href="/es/products/command-center/">Command Center</a>
+          <a href="/es/products/collection/">Collection</a>
+          <a href="/es/products/tms/">TMS</a>
+          <a href="/es/products/assure/">Assure</a>
+          <a href="/es/products/close/">Close</a>
+          <a href="/es/products/consolidate/">Consolidate</a>
+          <a href="/es/products/connect/">Connect</a>
+          <a href="/es/custom-apps/">Apps a medida</a>
+        </div>
+        <div class="foot-col">
+          <h5>Cuadrícula</h5>
+          <a href="/es/features/">Funciones</a>
+          <a href="/es/integrations/">Integraciones</a>
+          <a href="/es/how-it-works/">Cómo funciona</a>
+          <a href="/es/pricing/">Precios</a>
+          <a href="/es/regions/">Regiones</a>
+          <a href="/es/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Empresa</h5>
+          <a href="/es/about/">Acerca de</a>
+          <a href="/es/faq/">FAQ</a>
+          <a href="/es/contact/">Contacto</a>
+          <a href="/es/privacy/">Privacidad</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Todos los derechos reservados.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>

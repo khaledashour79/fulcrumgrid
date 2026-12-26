@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://ipapi.co https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://api.web3forms.com https://fg-concierge.khaled-ashour.workers.dev; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src https://td.doubleclick.net; media-src 'self' blob: data:;" />
+
+  <!-- Google tag (gtag.js) — FulcrumGrid GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YJDJ643CY3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+    try{if(localStorage.getItem('fg_consent')==='granted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}}catch(e){}
+    gtag('config', 'G-YJDJ643CY3');
+  </script>
+
+  <title>Qu'est-ce que la loi de Little et comment l'utiliser ? — FulcrumGrid</title>
+  <meta name="description" content="Ce que dit la loi de Little, comment ses trois moyennes s'articulent et comment une petite équipe s'en sert pour estimer ses délais et vérifier ses données." />
+  <meta name="theme-color" content="#f2f2f3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Qu'est-ce que la loi de Little et comment l'utiliser ?" />
+  <meta property="og:description" content="Ce que dit la loi de Little, comment ses trois moyennes s'articulent et comment une petite équipe s'en sert pour estimer ses délais et vérifier ses données." />
+  <meta property="og:url" content="https://fulcrumgrid.com/fr/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <meta property="og:site_name" content="FulcrumGrid" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:locale:alternate" content="nl_NL" />
+  <meta property="article:published_time" content="2026-12-26" />
+  <meta property="og:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="FulcrumGrid Command Center — operations at a glance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Qu'est-ce que la loi de Little et comment l'utiliser ?" />
+  <meta name="twitter:description" content="Ce que dit la loi de Little, comment ses trois moyennes s'articulent et comment une petite équipe s'en sert pour estimer ses délais et vérifier ses données." />
+  <meta name="twitter:image" content="https://fulcrumgrid.com/assets/og/og-command-center.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://fulcrumgrid.com/fr/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="en" href="https://fulcrumgrid.com/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="ar" href="https://fulcrumgrid.com/ar/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="fr" href="https://fulcrumgrid.com/fr/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="de" href="https://fulcrumgrid.com/de/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="es" href="https://fulcrumgrid.com/es/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="it" href="https://fulcrumgrid.com/it/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="nl" href="https://fulcrumgrid.com/nl/blog/what-is-littles-law-and-how-do-you-use-it/" />
+  <link rel="alternate" hreflang="x-default" href="https://fulcrumgrid.com/blog/what-is-littles-law-and-how-do-you-use-it/" />
+
+  <link rel="preload" href="/assets/fonts/barlowcond-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fg2.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Qu'est-ce que la loi de Little et comment l'utiliser ?",
+    "description": "Ce que dit la loi de Little, comment ses trois moyennes s'articulent et comment une petite équipe s'en sert pour estimer ses délais et vérifier ses données.",
+    "datePublished": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "author": {
+      "@type": "Organization",
+      "name": "FulcrumGrid",
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://fulcrumgrid.com/#organization"
+    },
+    "image": "https://fulcrumgrid.com/assets/og/og-command-center.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fulcrumgrid.com/fr/blog/what-is-littles-law-and-how-do-you-use-it/"
+    },
+    "inLanguage": "fr"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://fulcrumgrid.com/fr/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://fulcrumgrid.com/fr/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Loi de Little",
+        "item": "https://fulcrumgrid.com/fr/blog/what-is-littles-law-and-how-do-you-use-it/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "D'où vient le nom de la loi de Little ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "De John Little, professeur au MIT, qui en a publié une démonstration en 1961. L'idée vient de l'étude des files d'attente, mais elle s'applique à tout flux stable d'éléments : tickets, commandes ou devis."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Le temps de passage est-il la même chose que le temps de cycle ou le lead time ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Cela dépend du périmètre choisi. Si le décompte commence à l'arrivée de la demande, vous obtenez une valeur proche du lead time. S'il commence au début du travail, vous obtenez le temps de cycle. Comptez les éléments ouverts selon le même périmètre."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Faut-il traiter le travail dans l'ordre d'arrivée ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pas pour la loi elle-même : les moyennes concordent quel que soit l'ordre. L'ordre compte en revanche quand vous partez de la file pour estimer la date d'un élément précis, car une urgence qui passe devant retarde les autres."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Est-elle utile à une équipe qui traite peu d'éléments ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui, mais les moyennes varient beaucoup. Si vous ne terminez que quelques éléments par mois, mesurez plutôt sur un trimestre et considérez le résultat comme un ordre de grandeur, pas comme un chiffre précis."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/concierge.css?v=8f3d30d5">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap row">
+      <a class="brand" href="/fr/" aria-label="Accueil FulcrumGrid">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fulcrum<b>Grid</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/fr/products/">Produits</a>
+        <a href="/fr/features/">Grille</a>
+        <a href="/fr/pricing/">Tarifs</a>
+        <a href="/fr/regions/">Régions</a>
+        <a href="/fr/blog/" class="active" aria-current="page">Blog</a>
+        <a href="/fr/contact/">Contact</a>
+      </nav>
+      <div class="head-cta">
+                <details class="lang-dd">
+          <summary aria-label="Langue">FR ▾</summary>
+          <div class="lang-dd-menu">
+            <a href="/" hreflang="en" lang="en">English</a>
+            <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+            <a href="/fr/" class="active" hreflang="fr" lang="fr">Français</a>
+            <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+            <a href="/es/" hreflang="es" lang="es">Español</a>
+            <a href="/it/" hreflang="it" lang="it">Italiano</a>
+            <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
+          </div>
+        </details>
+        <a class="btn btn-primary btn-sm" href="/fr/contact/">Demander une démo</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span>≡</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap pad">
+        <p class="mono"><a href="/fr/">Accueil</a> / <a href="/fr/blog/">Blog</a> / Loi de Little</p>
+        <span class="tag tag-accent">Opérations</span>
+        <h1>Qu'est-ce que la loi de Little et comment l'utiliser ?</h1>
+        <p class="hero-intro">Ce que dit la loi de Little, comment ses trois moyennes s'articulent et comment une petite équipe s'en sert pour estimer ses délais et vérifier ses données.</p>
+        <p class="mono"><time datetime="2026-12-26">26 décembre 2026</time> · 6 min de lecture</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap pad" style="max-width:760px">
+<p>Selon la loi de Little, <strong>encours moyen = débit moyen × temps de passage moyen</strong>. Si vous connaissez deux de ces valeurs, vous pouvez en déduire la troisième. Une équipe opérationnelle peut s'en servir pour estimer des dates, décider combien de travail garder ouvert et repérer des chiffres qui ne peuvent pas être tous exacts.</p><h2>Que signifient les trois termes ?</h2><ul><li><strong>Encours :</strong> nombre moyen d'éléments entrés mais pas encore sortis. Ceux qui attendent comptent aussi.</li><li><strong>Débit :</strong> nombre moyen d'éléments qui sortent par jour ou par semaine.</li><li><strong>Temps de passage :</strong> durée moyenne entre l'entrée et la sortie d'un élément, toutes les attentes comprises.</li></ul><p>Les unités doivent concorder. Si le débit est exprimé par jour ouvré, le temps doit l'être en jours ouvrés. Mélangez un débit hebdomadaire et un temps en jours et, pour une semaine de 5 jours ouvrés, le résultat est faux d'un facteur 5.</p><h2>Qu'est-ce que cela donne en pratique ?</h2><p>Une petite équipe prépare des devis. Un élément entre à l'arrivée de la demande et sort à l'envoi du devis. Le mois dernier, l'équipe avait en moyenne 30 devis ouverts et en envoyait 4 par jour ouvré. La formule peut s'écrire de trois façons :</p><ul><li><strong>Temps</strong> = encours ÷ débit : 30 ÷ 4 = 7,5 jours ouvrés.</li><li><strong>Encours</strong> = débit × temps : 4 × 7,5 = 30 devis.</li><li><strong>Débit</strong> = encours ÷ temps : 30 ÷ 7,5 = 4 devis par jour ouvré.</li></ul><p>Le client attend donc en moyenne une semaine et demie, même si la rédaction d'un devis ne prend qu'une heure ou deux. Le reste, c'est de la file d'attente.</p><h2>Comment l'utiliser ?</h2><h3>Pour annoncer des dates réalistes</h3><p>Après une période chargée, 44 devis sont ouverts lorsqu'une nouvelle demande arrive. À raison de 4 par jour ouvré, il faut environ 44 ÷ 4 = 11 jours ouvrés pour les écouler : annoncer les 7,5 jours habituels serait optimiste. Cette estimation suppose que le rythme se maintient et que les devis sont traités dans l'ordre d'arrivée. Prenez-la comme un point central, pas comme une garantie : regardez de combien les devis passés se sont écartés de la moyenne et ajoutez une marge avant de donner une date au client.</p><h3>Pour décider combien de travail garder ouvert</h3><p>Supposons que vous visiez une moyenne de 5 jours ouvrés. Au même rythme, vous pouvez avoir 4 × 5 = 20 devis ouverts, et non 30. C'est un objectif à tester, pas une promesse. Notre guide sur les limites de WIP explique comment en mettre une en place.</p><h3>Pour vérifier la cohérence de vos données</h3><p>Un rapport affiche 30 devis ouverts, 4 envois par jour ouvré et un temps moyen de 3 jours ouvrés. Or 4 × 3 = 12, et non 30 : les chiffres ne concordent pas. Peut-être d'anciens devis n'ont-ils jamais été clôturés, ou le décompte ne commence-t-il que lorsque quelqu'un prend la demande en charge. Trouvez la raison avant de vous appuyer sur l'un des trois chiffres.</p><h2>Quand la loi est-elle valable ?</h2><ul><li><strong>La période est stable :</strong> il entre à peu près autant de travail qu'il en sort. Si 5 demandes arrivent par jour et que 4 devis partent, le retard augmente de 1 par jour, et le temps moyen du mois dernier n'est plus d'actualité.</li><li><strong>Le périmètre est le même :</strong> les trois chiffres reposent sur le même point de départ, le même point d'arrivée et le même type de travail.</li><li><strong>Tout ce qui entre finit par sortir :</strong> les demandes annulées doivent être clôturées et comptées comme sorties, pas laissées ouvertes indéfiniment.</li><li><strong>Vous utilisez des moyennes :</strong> toutes trois portent sur la même période, et non sur la photo d'une seule journée.</li></ul><h2>Que ne vous dit-elle pas ?</h2><ul><li><strong>Quand un élément précis sera terminé :</strong> une moyenne de 7,5 jours peut cacher des devis qui prennent 2 jours et d'autres qui en prennent 20.</li><li><strong>Pourquoi le travail est lent :</strong> elle montre que les éléments attendent, pas où ni pour quelle raison.</li><li><strong>Ce qui se passera si vous changez quelque chose :</strong> réduire le travail ouvert ne raccourcit le délai que si le débit se maintient.</li></ul><p>Ce dernier point est le plus important. Supposons que l'équipe descende à 20 devis ouverts, mais que des personnes se retrouvent inoccupées en attendant les réponses des clients et que le débit tombe à 2,5 par jour. Le temps moyen est alors de 20 ÷ 2,5 = 8 jours ouvrés, un peu moins bien qu'avant. Réduisez par petites étapes et surveillez le débit au fur et à mesure.</p><h2>Comment faire la mesure en un mois ?</h2><ul><li><strong>Avant de commencer :</strong> notez ce qui compte comme une entrée et une sortie, et clôturez les éléments déjà abandonnés.</li><li><strong>Chaque jour ouvré :</strong> comptez, toujours à la même heure, les éléments ouverts. Si 20 relevés quotidiens totalisent 600, la moyenne est de 600 ÷ 20 = 30.</li><li><strong>Pour chaque élément :</strong> notez la date d'entrée et la date de sortie.</li><li><strong>À la fin :</strong> comptez ce qui est sorti. 80 devis en 20 jours ouvrés, cela fait 80 ÷ 20 = 4 par jour.</li><li><strong>Puis comparez :</strong> la loi donne 30 ÷ 4 = 7,5 jours. Rapprochez ce résultat du temps moyen relevé pour les devis sortis.</li></ul><p>Attendez-vous à des valeurs proches, pas identiques. Si le nombre d'éléments ouverts était très différent au début et à la fin, mesurez plus longtemps.</p><p>Un tableur suffit. Si vous voulez voir ces chiffres à côté de vos autres KPI, FulcrumGrid Command Center peut les importer depuis un fichier CSV et vous alerter lorsque l'un d'eux franchit un seuil que vous avez fixé.</p><h2>Quelles sont les erreurs fréquentes ?</h2><ul><li><strong>Prendre le chiffre du jour pour la moyenne :</strong> un seul lundi exceptionnellement chargé fausse tout.</li><li><strong>Mélanger des travaux très différents :</strong> calculez séparément les devis simples et les gros appels d'offres.</li><li><strong>Oublier les attentes :</strong> un élément en attente d'un client reste ouvert, sauf si votre périmètre l'exclut clairement.</li><li><strong>Juger des personnes avec elle :</strong> la loi décrit un système, pas l'effort de quelqu'un.</li></ul>
+
+        <h2>Questions fréquentes</h2>
+        <details class="faq-item"><summary>D'où vient le nom de la loi de Little ?</summary><p>De John Little, professeur au MIT, qui en a publié une démonstration en 1961. L'idée vient de l'étude des files d'attente, mais elle s'applique à tout flux stable d'éléments : tickets, commandes ou devis.</p></details>
+        <details class="faq-item"><summary>Le temps de passage est-il la même chose que le temps de cycle ou le lead time ?</summary><p>Cela dépend du périmètre choisi. Si le décompte commence à l'arrivée de la demande, vous obtenez une valeur proche du lead time. S'il commence au début du travail, vous obtenez le temps de cycle. Comptez les éléments ouverts selon le même périmètre.</p></details>
+        <details class="faq-item"><summary>Faut-il traiter le travail dans l'ordre d'arrivée ?</summary><p>Pas pour la loi elle-même : les moyennes concordent quel que soit l'ordre. L'ordre compte en revanche quand vous partez de la file pour estimer la date d'un élément précis, car une urgence qui passe devant retarde les autres.</p></details>
+        <details class="faq-item"><summary>Est-elle utile à une équipe qui traite peu d'éléments ?</summary><p>Oui, mais les moyennes varient beaucoup. Si vous ne terminez que quelques éléments par mois, mesurez plutôt sur un trimestre et considérez le résultat comme un ordre de grandeur, pas comme un chiffre précis.</p></details>
+
+        <p style="margin-top:32px"><a href="/fr/blog/"><span aria-hidden="true">←</span> Retour au blog</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="wrap">
+        <p class="mono mono-accent">FulcrumGrid Command Center</p>
+        <h2>Voyez le travail s'accumuler avant que les délais ne dérapent</h2>
+        <p class="section-lead" style="margin:0 auto 26px">FulcrumGrid Command Center réunit vos KPI, vos alertes de seuil et un tableau kanban au même endroit, pour réagir tôt quand la file s'allonge.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/fr/products/command-center/">Découvrir Command Center</a>
+          <a class="btn btn-secondary" href="/fr/blog/">Retour au blog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <span class="brand-name">Fulcrum<b>Grid</b></span>
+          <p>L'épine dorsale opérationnelle des équipes modernes.</p>
+        </div>
+        <div class="foot-col">
+          <h5>Produits</h5>
+          <a href="/fr/products/">Tous les produits</a>
+          <a href="/fr/products/hr-suite/">HR Suite</a>
+          <a href="/fr/products/command-center/">Command Center</a>
+          <a href="/fr/products/collection/">Collection</a>
+          <a href="/fr/products/tms/">TMS</a>
+          <a href="/fr/products/assure/">Assure</a>
+          <a href="/fr/products/close/">Close</a>
+          <a href="/fr/products/consolidate/">Consolidate</a>
+          <a href="/fr/products/connect/">Connect</a>
+          <a href="/fr/custom-apps/">Applications sur mesure</a>
+        </div>
+        <div class="foot-col">
+          <h5>Grille</h5>
+          <a href="/fr/features/">Fonctionnalités</a>
+          <a href="/fr/integrations/">Intégrations</a>
+          <a href="/fr/how-it-works/">Comment ça marche</a>
+          <a href="/fr/pricing/">Tarifs</a>
+          <a href="/fr/regions/">Régions</a>
+          <a href="/fr/blog/">Blog</a>
+        </div>
+        <div class="foot-col">
+          <h5>Entreprise</h5>
+          <a href="/fr/about/">À propos</a>
+          <a href="/fr/faq/">FAQ</a>
+          <a href="/fr/contact/">Contact</a>
+          <a href="/fr/privacy/">Confidentialité</a>
+          <a href="https://avenlorconsulting.com" target="_blank" rel="noopener">Avenlor Consulting ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="yr">2026</span> FulcrumGrid. Tous droits réservés.</span>
+        <span class="mono">fulcrumgrid.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/consent.js" defer></script>
+<!-- fg-concierge:start -->
+<div id="fg-concierge" data-fg-concierge hidden></div>
+<script>window.FG_CONCIERGE={endpoint:'https://fg-concierge.khaled-ashour.workers.dev',riveSrc:'/assets/brand/concierge.riv',langs:['en','ar','fr','de','es','it','nl']};</script>
+<script src="/assets/js/concierge.js?v=96bfc087" defer></script>
+<!-- fg-concierge:end -->
+</body>
+</html>
